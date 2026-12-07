@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Med Pulse — Clinical Guidelines</title>
+<style>
+  :root{
+    --gold:#FACC15;
+    --text:#F3F4F6;
+    --muted:#9CA3AF;
+    --dim:#6B7280;
+    --line:#1F2937;
+    --card:#0A0A0A;
+    --red:#F87171;
+    --sky:#38BDF8;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:#000;color:var(--text);
+    font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai",sans-serif;
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  a{color:var(--gold)}
+  header{
+    position:sticky;top:0;z-index:20;
+    background:rgba(0,0,0,.94);
+    -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+    padding:14px 16px 12px;
+  }
+  .wrap{max-width:880px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:9px;margin-bottom:12px}
+  .pulse{width:11px;height:11px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(250,204,21,.14)}
+  .brand h1{font-size:1.1rem;margin:0;letter-spacing:.02em;font-weight:800}
+  .brand h1 span{color:var(--gold)}
+  .brand .count{margin-left:auto;font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}
+  .searchbar{position:relative;display:flex;gap:8px}
+  #search{
+    flex:1;min-width:0;background:var(--card);color:var(--text);
+    border:1px solid #262626;border-radius:12px;
+    padding:12px 42px 12px 40px;font-size:16px;outline:none;
+    transition:border-color .15s;
+  }
+  #search::placeholder{color:var(--dim)}
+  #search:focus{border-color:var(--gold)}
+  .sicon{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--dim);pointer-events:none;font-size:1rem}
+  #clear{
+    position:absolute;right:8px;top:50%;transform:translateY(-50%);
+    background:#171717;color:var(--muted);border:0;border-radius:8px;
+    width:30px;height:30px;font-size:1.15rem;line-height:1;cursor:pointer;display:none;
+  }
+  #clear:hover{color:var(--text)}
+  .row{display:flex;align-items:center;gap:10px;margin-top:9px;min-height:26px}
+  .hint{font-size:.72rem;color:var(--dim);flex:1;min-width:0}
+  button{font:inherit}
+  .ext{
+    flex:0 0 auto;background:transparent;color:var(--gold);
+    border:1px solid rgba(250,204,21,.4);border-radius:9px;
+    padding:6px 11px;font-size:.75rem;font-weight:600;cursor:pointer;white-space:nowrap;
+  }
+  .ext:hover{background:rgba(250,204,21,.1)}
+  main{max-width:880px;margin:0 auto;padding:18px 16px 40px}
+  .cat{
+    display:flex;align-items:center;gap:9px;
+    margin:26px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line);
+    font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#fff;
+  }
+  .cat:first-child{margin-top:4px}
+  .cat .dot{width:9px;height:9px;border-radius:2px;background:var(--gold)}
+  .cat.acute .dot{background:var(--sky)}
+  .cat .cat-count{margin-left:auto;color:var(--dim);letter-spacing:0;font-weight:600;font-size:.72rem}
+  .grid{display:grid;gap:12px}
+  .card{
+    background:var(--card);border:1px solid #1f1f1f;border-radius:14px;
+    padding:15px 16px;overflow:hidden;
+  }
+  .card:hover{border-color:#333}
+  .card-head{display:flex;align-items:flex-start;gap:10px}
+  .card h3{margin:0;font-size:1.06rem;line-height:1.3;color:var(--gold);font-weight:750;flex:1}
+  .abbr{
+    flex:0 0 auto;font-size:.64rem;font-weight:800;letter-spacing:.06em;
+    color:var(--gold);border:1px solid rgba(250,204,21,.4);border-radius:6px;
+    padding:2px 6px;margin-top:2px;
+  }
+  .th{color:var(--text);font-size:.92rem;margin-top:3px}
+  .meta{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:.7rem;color:var(--muted)}
+  .meta span{position:relative}
+  .meta span+span::before{content:"·";position:absolute;left:-8px;color:var(--dim)}
+  .body{margin-top:12px;display:grid;gap:11px}
+  .body section h4{
+    margin:0 0 4px;font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--muted);font-weight:700;
+  }
+  .list{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+  .list li{position:relative;padding-left:14px;font-size:.85rem;color:var(--text)}
+  .list li::before{content:"";position:absolute;left:2px;top:.62em;width:4px;height:4px;border-radius:50%;background:#4B5563}
+  .list.red li{color:#FCA5A5}
+  .list.red li::before{background:var(--red);width:5px;height:2px;border-radius:1px;top:.78em}
+  .latest{
+    border-left:2px solid var(--gold);background:rgba(250,204,21,.06);
+    border-radius:0 8px 8px 0;padding:7px 10px;font-size:.76rem;color:#E5E7EB;
+  }
+  .latest span{display:block;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:2px}
+  .empty{
+    text-align:center;padding:42px 18px;border:1px dashed #262626;border-radius:14px;color:var(--muted);
+  }
+  .empty strong{display:block;color:var(--text);margin-bottom:6px}
+  .empty button{margin-top:14px}
+  .err{color:var(--red);font-size:.85rem}
+  #external{margin-top:24px;border-top:1px solid var(--line);padding-top:18px}
+  .ext-head{display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
+  .eyebrow{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sky);font-weight:700}
+  .ext-head h2{font-size:1rem;margin:2px 0 0;line-height:1.35}
+  .ghost{margin-left:auto;background:#171717;color:var(--muted);border:1px solid #262626;border-radius:8px;padding:5px 10px;font-size:.72rem;cursor:pointer}
+  .ext-card{background:var(--card);border:1px solid #1f1f1f;border-radius:12px;padding:13px 14px;margin-bottom:10px}
+  .ext-card a{font-weight:650;font-size:.9rem;text-decoration:none;line-height:1.4}
+  .ext-card a:hover{text-decoration:underline}
+  .ext-card p{margin:8px 0 0;font-size:.78rem;color:var(--muted)}
+  .ext-foot{margin-top:6px}
+  .ext-foot a{font-size:.76rem;text-decoration:none}
+  .loading{color:var(--muted);font-size:.85rem;padding:16px 0}
+  footer{max-width:880px;margin:0 auto;padding:0 16px 28px;color:var(--dim);font-size:.68rem;line-height:1.6}
+  footer code{color:var(--muted)}
+  @media (min-width:720px){
+    .grid{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <span class="pulse" aria-hidden="true"></span>
+      <h1>Med<span>Pulse</span></h1>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+    <div class="searchbar">
+      <span class="sicon" aria-hidden="true">⌕</span>
+      <input id="search" type="search" inputmode="search" autocomplete="off" spellcheck="false"
+             placeholder="ค้นหาโรค, abbr, อาการ, ชื่อยา…" aria-label="ค้นหาแนวทางเวชปฏิบัติ">
+      <button id="clear" type="button" aria-label="ล้างคำค้น">×</button>
+    </div>
+    <div class="row">
+      <span class="hint" id="hint">Instant search in 11 conditions</span>
+      <button class="ext" id="epmc" type="button">Europe PMC ↗</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div id="results"><div class="loading">กำลังโหลดข้อมูล…</div></div>
+  <section id="external" hidden aria-live="polite"></section>
+</main>
+
+<footer>
+  Clinical decision support only — verify with current guidelines before prescribing.
+  Data: <code>data/guidelines.json</code> · External: Europe PMC REST.
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var results = $("results"), countEl = $("count"), hint = $("hint"),
+      input = $("search"), clearBtn = $("clear"), external = $("external"),
+      epmcBtn = $("epmc");
+  var DATA = [], INDEX = [], extCtrl = null;
+
+  function asArr(v){ return Array.isArray(v) ? v : (v == null || v === "" ? [] : [v]); }
+  function esc(v){
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function haystack(d){
+    return [
+      d.id, d.category, d.title_en, d.title_th, d.abbr, d.source, d.latest_update
+    ].concat(asArr(d.first_line_rx), asArr(d.non_pharm), asArr(d.red_flags))
+      .join(" ").toLowerCase();
+  }
+  function groupClass(cat){
+    return String(cat).toLowerCase().indexOf("ncd") > -1 ? "ncd" : "acute";
+  }
+  function listHtml(items, cls){
+    var a = asArr(items);
+    if (!a.length) return "";
+    return '<ul class="list ' + (cls || "") + '">' + a.map(function(i){
+      return "<li>" + esc(i) + "</li>";
+    }).join("") + "</ul>";
+  }
+  function cardHtml(d){
+    var latest = d.latest_update
+      ? '<div class="latest"><span>Latest update</span>' + esc(d.latest_update) + "</div>" : "";
+    return '<article class="card">' +
+      '<div class="card-head"><h3>' + esc(d.title_en) + '</h3>' +
+        '<span class="abbr">' + esc(d.abbr) + "</span></div>" +
+      '<div class="th">' + esc(d.title_th) + "</div>" +
+      '<div class="meta"><span>' + esc(d.updated) + '</span><span>' + esc(d.source) + "</span></div>" +
+      '<div class="body">' +
+        "<section><h4>First-line Rx</h4>" + listHtml(d.first_line_rx) + "</section>" +
+        "<section><h4>Non-pharmacologic</h4>" + listHtml(d.non_pharm) + "</section>" +
+        "<section><h4>Red flags</h4>" + listHtml(d.red_flags, "red") + "</section>" +
+        latest +
+      "</div></article>";
+  }
+  function render(query){
+    var q = String(query || "").trim().toLowerCase();
+    var tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    var t0 = performance.now();
+    var rows = tokens.length
+      ? INDEX.filter(function(x){
+          return tokens.every(function(t){ return x.hay.indexOf(t) > -1; });
+        }).map(function(x){ return x.d; })
+      : DATA;
+    var ms = performance.now() - t0;
+
+    countEl.textContent = rows.length + " / " + DATA.length;
+    hint.textContent = DATA.length
+      ? rows.length + " result" + (rows.length === 1 ? "" : "s") + " · " + ms.toFixed(2) + " ms"
+      : "Data unavailable";
+
+    if (!rows.length) {
+      results.innerHTML = '<div class="empty"><strong>ไม่พบแนวทางที่ตรงกับ “' + esc(query) +
+        '”</strong>ลองค้นด้วยชื่อโรค, abbr, อาการ หรือชื่อยา' +
+        (q ? '<br><button class="ext" type="button" data-ext="1">ค้นหา “' + esc(query) + '” ใน Europe PMC ↗</button>' : "") +
+        "</div>";
+      return;
+    }
+
+    var groups = new Map();
+    rows.forEach(function(d){
+      if (!groups.has(d.category)) groups.set(d.category, []);
+      groups.get(d.category).push(d);
+    });
+    var html = "";
+    groups.forEach(function(items, cat){
+      html += '<div class="cat ' + groupClass(cat) + '"><span class="dot"></span>' +
+        esc(cat) + '<span class="cat-count">' + items.length + "</span></div>" +
+        '<div class="grid">' + items.map(cardHtml).join("") + "</div>";
+    });
+    results.innerHTML = html;
+  }
+
+  function setExtOpen(open){
+    external.hidden = !open;
+    if (open) external.scrollIntoView({behavior:"smooth", block:"nearest"});
+  }
+
+  function externalSearch(raw){
+    var q = String(raw || "").trim();
+    if (!q) {
+      hint.textContent = "พิมพ์คำค้นก่อนค้นหา Europe PMC";
+      input.focus();
+      return;
+    }
+    setExtOpen(true);
+    external.innerHTML = '<div class="ext-head"><div><span class="eyebrow">Europe PMC</span>' +
+      '<h2>ผลลัพธ์ภายนอก: ' + esc(q) + '</h2></div><button class="ghost" type="button" id="ext-close">ปิด</button></div>' +
+      '<div class="loading" id="ext-body">กำลังค้นหา Europe PMC…</div>';
+    $("ext-close").onclick = function(){ setExtOpen(false); };
+
+    if (extCtrl) extCtrl.abort();
+    extCtrl = new AbortController();
+
+    var query = "(" + q + ') AND (guideline OR "clinical guideline" OR recommendation)';
+    var params = new URLSearchParams({
+      query: query, format: "json", pageSize: "10",
+      resultType: "core", sort: "P_PDATE_D desc"
+    });
+    var url = "https://www.ebi.ac.uk/europepmc/webservices/rest/search?" + params.toString();
+
+    fetch(url, {signal: extCtrl.signal})
+      .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(j){
+        var items = (j.resultList && j.resultList.result) || [];
+        if (!items.length) {
+          $("ext-body").innerHTML = '<p class="err">ไม่พบผลลัพธ์ใน Europe PMC สำหรับ “' + esc(q) + '”</p>';
+          return;
+        }
+        var cards = items.map(function(it){
+          var link = it.pmid
+            ? "https://europepmc.org/article/MED/" + encodeURIComponent(it.pmid)
+            : (it.doi ? "https://doi.org/" + encodeURIComponent(it.doi)
+                      : "https://europepmc.org/search?query=" + encodeURIComponent(it.title || q));
+          var abs = String(it.abstractText || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+          var meta = [it.journalTitle, it.pubYear, it.pmid ? "PMID " + it.pmid : ""]
+            .filter(Boolean).map(function(v){ return "<span>" + esc(v) + "</span>"; }).join("");
+          return '<article class="ext-card"><a href="' + link + '" target="_blank" rel="noopener noreferrer">' +
+            esc(it.title || "Untitled") + '</a><div class="meta">' + meta + "</div>" +
+            (abs ? "<p>" + esc(abs.slice(0, 320)) + (abs.length > 320 ? "…" : "") + "</p>" : "") +
+            "</article>";
+        }).join("");
+        $("ext-body").innerHTML = cards +
+          '<div class="ext-foot"><a href="https://europepmc.org/search?query=' +
+          encodeURIComponent(query) + '" target="_blank" rel="noopener noreferrer">เปิดผลทั้งหมดใน Europe PMC ↗</a></div>';
+      })
+      .catch(function(e){
+        if (e && e.name === "AbortError") return;
+        var body = $("ext-body");
+        if (body) body.innerHTML = '<p class="err">ค้นหาไม่สำเร็จ: ' + esc(e.message) +
+          ' — ตรวจสอบการเชื่อมต่อ</p><p class="ext-foot"><a href="https://europepmc.org/search?query=' +
+          encodeURIComponent(query) + '" target="_blank" rel="noopener noreferrer">เปิดใน Europe PMC ↗</a></p>';
+      });
+  }
+
+  function updateClear(){ clearBtn.style.display = input.value ? "block" : "none"; }
+
+  input.addEventListener("input", function(){ updateClear(); render(input.value); });
+  input.addEventListener("keydown", function(e){
+    if (e.key === "Enter") { e.preventDefault(); externalSearch(input.value); }
+  });
+  clearBtn.addEventListener("click", function(){
+    input.value = ""; updateClear(); render(""); input.focus(); setExtOpen(false);
+  });
+  epmcBtn.addEventListener("click", function(){ externalSearch(input.value); });
+  results.addEventListener("click", function(e){
+    if (e.target && e.target.matches("[data-ext]")) externalSearch(input.value);
+  });
+
+  fetch("data/guidelines.json", {cache: "no-store"})
+    .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function(data){
+      if (!Array.isArray(data)) throw new Error("Invalid data format");
+      DATA = data;
+      INDEX = DATA.map(function(d){ return {d: d, hay: haystack(d)}; });
+      render("");
+    })
+    .catch(function(e){
+      results.innerHTML = '<div class="empty"><strong>โหลดข้อมูลไม่สำเร็จ</strong>' +
+        esc(e.message) + "<br>เปิดผ่าน HTTP server เช่น <code>python3 -m http.server</code></div>";
+      hint.textContent = "Data unavailable";
+    });
+})();
+</script>
+</body>
+</html>

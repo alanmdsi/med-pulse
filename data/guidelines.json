@@ -1,0 +1,288 @@
+[
+  {
+    "id": "dm",
+    "category": "NCDs & Metabolic",
+    "title_en": "Diabetes Mellitus",
+    "title_th": "โรคเบาหวาน",
+    "abbr": "DM",
+    "updated": "2026-12-07",
+    "source": "ADA Standards of Care 2025",
+    "first_line_rx": [
+      "Metformin 500 mg PO วันละ 1-2 ครั้ง หลังอาหาร (start 500 mg daily, titrate ถึง 1000 mg BID)",
+      "ถ้า HbA1c ≥9% หรือมี symptoms ชัด: พิจารณา basal insulin 0.1-0.2 U/kg/day ร่วม",
+      "ผู้มี ASCVD/CKD/HF: เพิ่ม SGLT2 inhibitor หรือ GLP-1 RA แม้คุมน้ำตาลได้"
+    ],
+    "non_pharm": [
+      "ลดน้ำหนัก 5-10% ของน้ำหนักตัว",
+      "คุมอาหาร low glycemic index, เพิ่ม fiber",
+      "ออกกำลังกาย aerobic 150 นาที/สัปดาห์ + resistance 2-3 วัน/สัปดาห์",
+      "ตรวจ HbA1c ทุก 3-6 เดือน"
+    ],
+    "red_flags": [
+      "DKA/HHS: glucose สูงมาก, ketones, ซึม/altered consciousness",
+      "Hypoglycemia <70 mg/dL โดยเฉพาะร่วม insulin/sulfonylurea",
+      "แผลเท้า ติดเชื้อ หรือน้ำตาลคุมไม่ได้เรื้อรัง"
+    ],
+    "latest_update": "2026-12-07 · 2026 EASD evidence-based clinical practice guideline for assessing and managing diabetes distress among adults with type 1 diabetes or type 2 diabetes. (Europe PMC, 2026)"
+  },
+  {
+    "id": "ht",
+    "category": "NCDs & Metabolic",
+    "title_en": "Hypertension",
+    "title_th": "ความดันโลหิตสูง",
+    "abbr": "HT",
+    "updated": "2026-12-07",
+    "source": "ESC/ESH 2024, AHA/ACC 2025",
+    "first_line_rx": [
+      "ACEi/ARB หรือ CCB (amlodipine 5-10 mg OD) หรือ thiazide (HCTZ 12.5-25 mg OD)",
+      "เริ่ม combination ได้เมื่อ BP ≥140/90 หรือ high risk",
+      "Target <130/80 mmHg สำหรับผู้ป่วยส่วนใหญ่ที่ tolerate ได้"
+    ],
+    "non_pharm": [
+      "DASH diet, โซเดียม <5 g/day",
+      "ออกกำลังกาย aerobic 150 นาที/สัปดาห์",
+      "ลดน้ำหนัก, จำกัดแอลกอฮอล์, หยุดบุหรี่",
+      "วัด BP ที่บ้านและบันทึกค่า"
+    ],
+    "red_flags": [
+      "BP ≥180/120 ร่วม chest pain, dyspnea, neuro deficit",
+      "Hypertensive emergency: organ damage (papilledema, AKI, stroke)",
+      "Secondary HT ที่สงสัย: hypokalemia, adrenal mass, young onset"
+    ],
+    "latest_update": "2026-12-07 · 2026 ISH guidelines for the management of hypertension in Africa: the International Society of Hypertension (ISH) African Regional Advisory Group and the Pan African Society of Cardiology (PASCAR). (Europe PMC, 2026)"
+  },
+  {
+    "id": "dlp",
+    "category": "NCDs & Metabolic",
+    "title_en": "Dyslipidemia",
+    "title_th": "ไขมันในเลือดผิดปกติ",
+    "abbr": "DLP",
+    "updated": "2026-12-07",
+    "source": "ESC/EAS 2025, AHA/ACC",
+    "first_line_rx": [
+      "High-intensity statin: atorvastatin 40-80 mg หรือ rosuvastatin 20-40 mg OD",
+      "ถ้ายังไม่ถึง target: เพิ่ม ezetimibe 10 mg OD",
+      "Very high risk: LDL target <55 mg/dL และลด ≥50% จาก baseline"
+    ],
+    "non_pharm": [
+      "ลด saturated fat และ trans fat",
+      "เพิ่ม soluble fiber, plant sterols",
+      "ออกกำลังกาย 150 นาที/สัปดาห์, ลดน้ำหนัก",
+      "หยุดบุหรี่"
+    ],
+    "red_flags": [
+      "TG >1000 mg/dL เสี่ยง acute pancreatitis",
+      "Myopathy/rhabdomyolysis ขณะใช้ statin (CK สูง, ปัสสาวะเข้ม)",
+      "สงสัย familial hypercholesterolemia (LDL สูงมากตั้งแต่young)"
+    ],
+    "latest_update": "2026-12-07 · A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for Lipid Management for Cardiovascular Disease Risk Reduction. (Europe PMC, 2026)"
+  },
+  {
+    "id": "obesity",
+    "category": "NCDs & Metabolic",
+    "title_en": "Obesity",
+    "title_th": "โรคอ้วน",
+    "abbr": "OB",
+    "updated": "2026-12-07",
+    "source": "ADA/AACE 2025, WHO",
+    "first_line_rx": [
+      "Lifestyle modification เป็นพื้นฐานทุกราย",
+      "BMI ≥30 หรือ ≥27 ร่วม comorbidity: GLP-1 RA (semaglutide 2.4 mg SC weekly หรือ liraglutide 3.0 mg OD)",
+      "Orlistat 120 mg PO TID กับมื้ออาหาร (ทางเลือก)",
+      "BMI ≥40 หรือ ≥35 ร่วม comorbidity: พิจารณา bariatric surgery"
+    ],
+    "non_pharm": [
+      "Caloric deficit 500-750 kcal/day",
+      "ออกกำลังกาย 150-300 นาที/สัปดาห์",
+      "Behavioral therapy, นอนหลับเพียงพอ",
+      "ติดตามน้ำหนักและ waist circumference"
+    ],
+    "red_flags": [
+      "น้ำหนักลดเร็วโดยไม่ได้ตั้งใจ (สงสัย malignancy/endocrine)",
+      "OSA หรือ obesity hypoventilation",
+      "BMI ≥40 ร่วม uncontrolled comorbidity"
+    ],
+    "latest_update": "2026-12-07 · Update of Korean Medicine Clinical Practice Guidelines for Obesity Management: An Evidence-Based GRADE Approach. (Europe PMC, 2026)"
+  },
+  {
+    "id": "insomnia",
+    "category": "Acute/OPD",
+    "title_en": "Insomnia",
+    "title_th": "นอนไม่หลับ",
+    "abbr": "INS",
+    "updated": "2026-12-07",
+    "source": "AASM 2024, NICE",
+    "first_line_rx": [
+      "CBT-I (cognitive behavioral therapy for insomnia) เป็น first-line",
+      "ระยะสั้น: zolpidem 5-10 mg ก่อนนอน (≤4 สัปดาห์, ผู้สูงอายุเริ่ม 5 mg)",
+      "Melatonin 2-5 mg ก่อนนอน 30-60 นาที (adjunct, โดยเฉพาะ circadian delay)"
+    ],
+    "non_pharm": [
+      "Sleep hygiene: เวลานอน-ตื่นสม่ำเสมอ",
+      "Stimulus control: ใช้เตียงเฉพาะนอน",
+      "จำกัด caffeine/แอลกอฮอล์ช่วงเย็น",
+      "ผ่อนคลายก่อนนอน, จำกัด screen"
+    ],
+    "red_flags": [
+      "สงสัย OSA: loud snoring, apnea, daytime sleepiness",
+      "Restless legs, periodic limb movements",
+      "Depression/suicidal ideation, ใช้ sedative เรื้อรัง"
+    ],
+    "latest_update": "2026-12-07 · Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. (Europe PMC, 2026)"
+  },
+  {
+    "id": "diarrhea",
+    "category": "Acute/OPD",
+    "title_en": "Acute Diarrhea",
+    "title_th": "ท้องเสียเฉียบพลัน",
+    "abbr": "DIAR",
+    "updated": "2026-12-07",
+    "source": "WGO/ACG 2024, WHO",
+    "first_line_rx": [
+      "ORS (oral rehydration salts) เป็นหลัก; เด็กเพิ่ม zinc 10-20 mg/day 10-14 วัน",
+      "Loperamide 4 mg ครั้งแรก แล้ว 2 mg หลังถ่ายทุกครั้ง (ผู้ใหญ่, ไม่มีไข้/เลือด)",
+      "Dysentery หรือ severe traveler's diarrhea: azithromycin 1 g single dose หรือ ciprofloxacin 500 mg BID 3 วัน"
+    ],
+    "non_pharm": [
+      "ชดเชยน้ำและ electrolytes",
+      "รับประทานอาหารต่อได้, หลีกเลี่ยงอาหารเสี่ยง",
+      "ล้างมือและสุขอนามัยอาหาร"
+    ],
+    "red_flags": [
+      "Bloody stool, high fever, severe dehydration",
+      "Diarrhea >7 วัน หรือ persistent",
+      "Immunocompromised, pregnancy, toxic appearance"
+    ],
+    "latest_update": "2026-12-07 · Clinical practice guidelines for acute infectious diarrhea in children in China (2024). (Europe PMC, 2025)"
+  },
+  {
+    "id": "asthma",
+    "category": "Acute/OPD",
+    "title_en": "Asthma",
+    "title_th": "โรคหอบหืด",
+    "abbr": "AST",
+    "updated": "2026-12-07",
+    "source": "GINA 2025",
+    "first_line_rx": [
+      "ICS-formoterol เป็น reliever แทน SABA: budesonide-formoterol 160/4.5 µg 1-2 puffs PRN",
+      "MART regimen: ICS-formoterol เป็นทั้ง maintenance และ reliever",
+      "ห้ามใช้ SABA เดี่ยวเป็น long-term treatment",
+      "Severe exacerbation: SABA nebulization + systemic corticosteroid + oxygen"
+    ],
+    "non_pharm": [
+      "หลีกเลี่ยง triggers (allergen, smoke, dust)",
+      "ตรวจ inhaler technique ทุก visit",
+      "Vaccination (influenza, pneumococcal)",
+      "เขียน asthma action plan"
+    ],
+    "red_flags": [
+      "พูดไม่ได้, cyanosis, SpO2 <90%, silent chest",
+      "PEF <50% predicted หรือไม่ตอบสนอง bronchodilator",
+      "ต้อง admission หรือ ICU"
+    ],
+    "latest_update": "2026-12-07 · Recommendations for quality care indicators in severe asthma multidisciplinary units in Portugal (PRECISION project): A nationwide consensus. (Europe PMC, 2026)"
+  },
+  {
+    "id": "uri",
+    "category": "Acute/OPD",
+    "title_en": "Upper Respiratory Infection",
+    "title_th": "ติดเชื้อทางเดินหายใจส่วนบน",
+    "abbr": "URI",
+    "updated": "2026-12-07",
+    "source": "NICE, WHO",
+    "first_line_rx": [
+      "Symptomatic: paracetamol 500-1000 mg q6h (max 4 g/day) หรือ ibuprofen 400 mg TID",
+      "ไม่ให้ antibiotic routine ใน viral URI",
+      "Suspected streptococcal pharyngitis: penicillin V 500 mg BID 10 วัน หรือ amoxicillin"
+    ],
+    "non_pharm": [
+      "พักผ่อน ดื่มน้ำเพียงพอ",
+      "Saline nasal rinse, steam inhalation",
+      "น้ำผึ้งสำหรับไอ (ผู้ใหญ่และเด็ก >1 ปี)",
+      "ล้างมือ ป้องกันการแพร่เชื้อ"
+    ],
+    "red_flags": [
+      "Dyspnea, SpO2 ต่ำ, chest pain",
+      "ไข้สูง >3 วัน หรือ worsening หลังดีขึ้น",
+      "Unilateral facial pain, stiff neck, severe headache"
+    ],
+    "latest_update": "2026-12-07 · Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults: Advice for High-Value Care From the American College of Physicians and the Centers for Disease Control and Prevention. (Europe PMC, 2016)"
+  },
+  {
+    "id": "anorexia",
+    "category": "Acute/OPD",
+    "title_en": "Anorexia (Appetite Loss)",
+    "title_th": "เบื่ออาหาร",
+    "abbr": "ANR",
+    "updated": "2026-12-07",
+    "source": "WHO, ESPEN",
+    "first_line_rx": [
+      "รักษาสาเหตุหลักก่อน (infection, depression, GI disease)",
+      "Nutrition support: oral nutritional supplements (ONS)",
+      "Megestrol acetate 160-480 mg/day หรือ mirtazapine 15-30 mg OD (off-label appetite stimulant)"
+    ],
+    "non_pharm": [
+      "มื้อเล็กแต่บ่อย, อาหารพลังงานสูง",
+      "เพิ่ม flavor และความหลากหลาย",
+      "ติดตามน้ำหนักและ intake",
+      "แก้ไขปัญหาฟัน/การกลืน"
+    ],
+    "red_flags": [
+      "น้ำหนักลด >10% ใน 6 เดือน",
+      "Cachexia, dysphagia, GI bleed",
+      "สงสัย malignancy หรือ chronic infection"
+    ],
+    "latest_update": "2026-12-07 · SEOM clinical guidelines for cancer anorexia-cachexia syndrome (2023). (Europe PMC, 2024)"
+  },
+  {
+    "id": "hyperventilation",
+    "category": "Acute/OPD",
+    "title_en": "Hyperventilation Syndrome",
+    "title_th": "ภาวะหายใจเร็วเกิน",
+    "abbr": "HVS",
+    "updated": "2026-12-07",
+    "source": "NICE, WHO",
+    "first_line_rx": [
+      "Reassurance และ controlled breathing",
+      "ไม่ใช้ sedative routine",
+      "รักษา anxiety disorder ร่วม: CBT/SSRI เมื่อมีข้อบ่งชี้"
+    ],
+    "non_pharm": [
+      "Diaphragmatic breathing training",
+      "ผ่อนคลายกล้ามเนื้อและลด stress",
+      "ไม่แนะนำ paper bag rebreathing (เสี่ยง hypoxia)",
+      "ให้ความรู้เรื่อง panic symptoms"
+    ],
+    "red_flags": [
+      "ต้อง exclude hypoxia, PE, DKA, sepsis, ACS, pneumothorax",
+      "SpO2 ต่ำ, chest pain, syncope",
+      "อาการใหม่หรือผิดปกติจากเดิม"
+    ],
+    "latest_update": ""
+  },
+  {
+    "id": "muscle_cramps",
+    "category": "Acute/OPD",
+    "title_en": "Muscle Cramps",
+    "title_th": "ตะคริวกล้ามเนื้อ",
+    "abbr": "MC",
+    "updated": "2026-12-07",
+    "source": "AAFP, NICE",
+    "first_line_rx": [
+      "Stretching กล้ามเนื้อที่เป็นตะคริวเป็น first-line",
+      "Magnesium 300-400 mg/day (โดยเฉพาะตั้งครรภ์) หรือ electrolytes ตามผลเลือด",
+      "Quinine ใช้ด้วยความระมัดระวัง (ข้อบ่งชี้จำกัด, เสี่ยง thrombocytopenia)"
+    ],
+    "non_pharm": [
+      "ยืดกล้ามเนื้อน่อง 30-60 วินาทีก่อนนอน",
+      "ดื่มน้ำเพียงพอ, หลีกเลี่ยง overexertion",
+      "ปรับยา/สารที่กระตุ้น (diuretic, statin)"
+    ],
+    "red_flags": [
+      "Cramps ร่วม weakness, atrophy, fasciculations",
+      "Rhabdomyolysis: ปัสสาวะเข้ม, ปวดกล้ามเนื้อรุนแรง",
+      "Vascular claudication หรือ neurogenic cause"
+    ],
+    "latest_update": ""
+  }
+]

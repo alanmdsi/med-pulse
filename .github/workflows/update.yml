@@ -1,0 +1,40 @@
+name: Update medical guidelines
+
+on:
+  schedule:
+    - cron: "0 0 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: med-pulse-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Fetch latest guideline updates
+        run: python update_med.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/guidelines.json
+          if git diff --staged --quiet; then
+            echo "No guideline updates found."
+          else
+            git commit -m "chore: update medical guidelines $(date -u +%Y-%m-%d)"
+            git push
+          fi

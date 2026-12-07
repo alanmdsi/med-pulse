@@ -29,11 +29,29 @@ QUERIES = {
     "muscle_cramps": 'TITLE:"muscle cramp" OR TITLE:"muscle cramps" OR TITLE:"leg cramps"',
 }
 
+CUSTOM_QUERIES = {
+    "muscle_cramps": '"muscle cramps" AND (guideline OR treatment OR management)',
+    "hyperventilation": '("hyperventilation syndrome" OR "dysfunctional breathing") AND (guideline OR management OR treatment)',
+}
+
 GUIDELINE_TYPES = (
     'PUB_TYPE:"Guideline" OR PUB_TYPE:"Practice Guideline" '
     'OR PUB_TYPE:"Consensus Development Conference" '
     'OR TITLE:guideline OR TITLE:recommendations'
 )
+
+
+def build_query(cid, term):
+    if cid in CUSTOM_QUERIES:
+        return f"({CUSTOM_QUERIES[cid]}) AND SRC:MED"
+    return f"({term}) AND ({GUIDELINE_TYPES}) AND SRC:MED"
+
+
+def europe_pmc_url(item):
+    pmid = item.get("pmid")
+    if not pmid and item.get("source") == "MED":
+        pmid = item.get("id")
+    return f"https://europepmc.org/article/MED/{pmid}" if pmid else ""
 
 
 def data_path():
@@ -42,16 +60,16 @@ def data_path():
     return base + "/data/guidelines.json"
 
 
-def fetch_latest(term):
-    query = f"({term}) AND ({GUIDELINE_TYPES}) AND SRC:MED"
-    params = urllib.parse.urlencode({
+def fetch_latest(query, sort_by_date=True):
+    params = {
         "query": query,
         "format": "json",
         "pageSize": "40",
         "resultType": "core",
-        "sort": "P_PDATE_D desc",
-    })
-    url = API + "?" + params
+    }
+    if sort_by_date:
+        params["sort"] = "P_PDATE_D desc"
+    url = API + "?" + urllib.parse.urlencode(params)
 
     last_error = None
     for attempt in range(2):
@@ -60,7 +78,7 @@ def fetch_latest(term):
             with urllib.request.urlopen(request, timeout=20) as response:
                 payload = json.loads(response.read().decode("utf-8"))
             results = payload.get("resultList", {}).get("result", [])
-            return pick_best(results)
+            return pick_best(results, prefer_guideline=sort_by_date)
         except Exception as exc:  # retry transient timeouts / resets
             last_error = exc
             if attempt == 0:
@@ -72,8 +90,8 @@ NOISE_TYPES = ("erratum", "editorial", "comment", "letter", "retract")
 NOISE_TITLE = ("correction", "erratum", "comment", "letter to", "reply to", "interpretation of")
 
 
-def pick_best(results):
-    """Prefer actual guideline records over editorials/errata, newest first."""
+def pick_best(results, prefer_guideline=True):
+    """Pick the newest clean record, preferring indexed guideline documents."""
     fallback = None
     hinted = None
     for item in results:
@@ -85,17 +103,19 @@ def pick_best(results):
             continue
         if fallback is None:
             fallback = item
-        if any("guideline" in t or "consensus" in t for t in types):
+        if prefer_guideline and any("guideline" in t or "consensus" in t for t in types):
             return item  # indexed as a real guideline / consensus document
-        if hinted is None and any(k in low for k in ("guideline", "consensus", "recommendation")):
+        if prefer_guideline and hinted is None and any(
+            k in low for k in ("guideline", "consensus", "recommendation")
+        ):
             hinted = item
     return hinted or fallback
 
 
 def summarize(item, today):
     title = " ".join(str(item.get("title") or "Untitled").split())
-    if len(title) > 200:
-        title = title[:197] + "..."
+    if len(title) > 140:
+        title = title[:137] + "..."
     journal = item.get("journalTitle") or item.get("bookOrReportSeries") or "Europe PMC"
     year = item.get("pubYear") or str(item.get("firstPublicationDate") or "")[:4] or "n.d."
     return f"{today} · {title} ({journal}, {year})"
@@ -124,11 +144,13 @@ def main():
         if not term:
             continue
         try:
-            item = fetch_latest(term)
+            query = build_query(cid, term)
+            item = fetch_latest(query, sort_by_date=cid not in CUSTOM_QUERIES)
             if not item:
                 print(f"[skip] {cid}: no results", flush=True)
                 continue
             entry["latest_update"] = summarize(item, today)
+            entry["latest_url"] = europe_pmc_url(item)
             entry["updated"] = today
             changed += 1
             print(f"[ok] {cid}: {entry['latest_update'][:110]}", flush=True)
@@ -138,7 +160,7 @@ def main():
 
     if changed:
         with open(path, "w", encoding="utf-8") as handle:
-            json.dump(data, handle, ensure_ascii=False, indent=2)
+            json.dump(data, handle, ensure_ascii=False, separators=(",", ":"))
             handle.write("\n")
 
     print(f"Done. updated={changed} failed={failed} total={len(data)}", flush=True)

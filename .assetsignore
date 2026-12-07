@@ -1,0 +1,8 @@
+*.py
+.github
+.git
+.gitignore
+wrangler.jsonc
+README.md
+AGENTS.md
+CLAUDE.md

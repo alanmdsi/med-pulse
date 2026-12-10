@@ -1,1 +1,368 @@
-[{"id":"dm","category":"NCDs & Metabolic","title_en":"Diabetes Mellitus","title_th":"โรคเบาหวาน","abbr":"DM","updated":"2026-12-07","source":"ADA 2025","first_line_rx":["Adult T2DM: Metformin 500 mg PO BID หลังอาหาร (titrate ถึง 1 g BID; max 2.55 g/day)","HbA1c ≥9% หรือ symptomatic: basal insulin 0.1-0.2 U/kg/day SC, titrate ตาม fasting glucose","ASCVD/CKD/HF: add SGLT2i (empagliflozin 10 mg OD) หรือ GLP-1 RA (semaglutide 1 mg SC weekly)","Pediatric T2DM ≥10 ปี: metformin 500 mg BID (max 2 g/day)"],"contraindications":["Metformin: eGFR <30, metabolic acidosis, severe hypoxia/sepsis, contrast 48 h","SGLT2i: recurrent DKA, volume depletion; หยุดก่อนผ่าตัด 3 วัน"],"non_pharm":["เช็ก capillary glucose + ketones, HbA1c, renal function, urine albumin","ลดน้ำหนัก 5-10%, คุม carb, exercise 150 min/week"],"red_flags":["DKA/HHS: glucose >250/>600, ketones, pH <7.3, altered consciousness → ER IV fluid + insulin infusion, ICU","Hypoglycemia <70 mg/dL + altered consciousness → IV 50% dextrose 25-50 mL หรือ glucagon 1 mg IM","Foot ulcer/infection, eGFR <15, uncontrolled HTN → admit/refer","OPD ได้ถ้ากินได้ ดื่มได้ และไม่มี acidosis"],"pearls":["Sick day rules: หยุด SGLT2i/metformin เมื่อขาดน้ำหรือติดเชื้อรุนแรง","ลด insulin 20% ก่อนออกกำลังกายหนัก"],"latest_update":"2026-12-07 · 2026 EASD evidence-based clinical practice guideline for assessing and managing diabetes distress among adults with type 1 diabetes or type 2 diabetes. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42744915"},{"id":"ht","category":"NCDs & Metabolic","title_en":"Hypertension","title_th":"ความดันโลหิตสูง","abbr":"HT","updated":"2026-12-07","source":"ESC/ESH 2024","first_line_rx":["Adult: ACEi/ARB หรือ CCB (amlodipine 5-10 mg OD) หรือ thiazide (HCTZ 12.5-25 mg OD); combine ถ้า BP ≥140/90","ER severe asymptomatic ≥180/120: oral captopril 25 mg หรือ amlodipine 5 mg; ลด BP ≤25% ใน 1-2 h","Pediatric: lisinopril 0.07 mg/kg OD (max 5 mg start) หรือ amlodipine 0.1-0.2 mg/kg OD"],"contraindications":["ACEi/ARB: pregnancy, bilateral renal artery stenosis, hyperkalemia; ห้ามใช้คู่กัน","CCB: severe aortic stenosis; thiazide: gout, severe hyponatremia"],"non_pharm":["DASH, Na <5 g/day, exercise, weight loss, จำกัดแอลกอฮอล์","Home BP log; screen secondary HT ถ้าอายุน้อย/refractory/hypokalemia"],"red_flags":["Hypertensive emergency: ≥180/120 + chest pain, dyspnea, neuro deficit, AKI, papilledema → ER, IV labetalol/nicardipine","Admit: stroke, ACS, pulmonary edema, aortic dissection, eclampsia","OPD follow-up ได้ถ้า asymptomatic และ BP <180/120"],"pearls":["อย่าลด BP เร็วใน ischemic stroke; target <130/80 ผู้ป่วยส่วนใหญ่","ตรวจ orthostatic BP ในผู้สูงอายุ"],"latest_update":"2026-12-07 · 2026 ISH guidelines for the management of hypertension in Africa: the International Society of Hypertension (ISH) African Regional Advisory Group and the Pan African Society of Cardiology (PASCAR). (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42554264"},{"id":"dlp","category":"NCDs & Metabolic","title_en":"Dyslipidemia","title_th":"ไขมันในเลือดผิดปกติ","abbr":"DLP","updated":"2026-12-07","source":"ESC/EAS 2025","first_line_rx":["High-risk/ASCVD: atorvastatin 40-80 mg OD หรือ rosuvastatin 20-40 mg OD","ไม่ถึง target: add ezetimibe 10 mg OD; very high risk LDL <55 mg/dL และลด ≥50%","Pediatric FH ≥8 ปี: atorvastatin 10 mg OD (max 20 mg) หรือ rosuvastatin 5-10 mg"],"contraindications":["Statin: pregnancy/breastfeeding, active liver disease, transaminase >3x","Ezetimibe: severe hepatic impairment (caution)"],"non_pharm":["ลด saturated/trans fat, เพิ่ม fiber, exercise, weight loss","Baseline lipid, ALT, CK ถ้ามี myalgia"],"red_flags":["TG >1000 mg/dL → เสี่ยง pancreatitis; NPO, IV fluid, fibrate + statin","Rhabdomyolysis: CK >10x, dark urine, weakness → ER, stop statin, IV fluid","LDL ≥190 → สงสัย familial hypercholesterolemia, refer lipid clinic"],"pearls":["Statin กินเวลาใดก็ได้; ถ้า myalgia ให้ stop แล้ว rechallenge หรือสลับ rosuvastatin","ไม่ต้อง fasting lipid panel"],"latest_update":"2026-12-07 · A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for Lipid Management for Cardiovascular Disease Risk Reduction. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42735406"},{"id":"obesity","category":"NCDs & Metabolic","title_en":"Obesity","title_th":"โรคอ้วน","abbr":"OB","updated":"2026-12-07","source":"ADA/AACE 2025","first_line_rx":["Adult BMI ≥30 หรือ ≥27 + comorbidity: lifestyle + GLP-1 RA (semaglutide 2.4 mg SC weekly หรือ liraglutide 3.0 mg OD)","Orlistat 120 mg PO TID กับมื้ออาหาร (max 3 มื้อ)","Pediatric ≥12 ปี: liraglutide 3 mg OD หรือ orlistat 120 mg TID"],"contraindications":["GLP-1 RA: pregnancy, MEN2/medullary thyroid cancer, severe gastroparesis, pancreatitis","Orlistat: chronic malabsorption, cholestasis"],"non_pharm":["Caloric deficit 500-750 kcal/day, exercise 150-300 min/week, behavioral therapy","Sleep, screen OSA/depression; monitor weight และ waist"],"red_flags":["BMI ≥40 + OSA/hypoventilation/DM/HF → refer bariatric surgery","Unexplained rapid weight loss, cachexia → investigate malignancy/endocrine","Admit: obesity hypoventilation, severe OSA with respiratory failure"],"pearls":["GLP-1 RA titrate ช้าเพื่อลด GI side effects","หยุดยาตามคำแนะนำ anesthesia ก่อนผ่าตัด"],"latest_update":"2026-12-07 · Update of Korean Medicine Clinical Practice Guidelines for Obesity Management: An Evidence-Based GRADE Approach. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42881517"},{"id":"insomnia","category":"Acute/OPD","title_en":"Insomnia","title_th":"นอนไม่หลับ","abbr":"INS","updated":"2026-12-07","source":"AASM 2024","first_line_rx":["CBT-I first-line ทุกราย","Short-term: zolpidem 5-10 mg ก่อนนอน (≤4 wk; elderly 5 mg), melatonin 2-5 mg 30-60 min ก่อนนอน","Pediatric: melatonin 1-3 mg 30-60 min ก่อนนอน (≥2 ปี)"],"contraindications":["Z-drugs: severe OSA, respiratory failure, complex sleep behavior, pregnancy","Melatonin: autoimmune disease, epilepsy (caution)"],"non_pharm":["Sleep hygiene, stimulus control, fixed wake time, จำกัด caffeine/แอลกอฮอล์","Screen depression/anxiety, OSA, restless legs"],"red_flags":["Suicidal ideation, psychosis, severe depression → urgent psych","OSA/hypoventilation, COPD exacerbation → ห้าม sedative-hypnotic, refer","Admit: overdose, delirium, severe withdrawal"],"pearls":["ไม่ใช้ benzodiazepine เรื้อรัง; taper 25% ทุก 2 สัปดาห์","Sleep diary 2 สัปดาห์ก่อนปรับยา"],"latest_update":"2026-12-07 · Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/41975142"},{"id":"diarrhea","category":"Acute/OPD","title_en":"Acute Diarrhea","title_th":"ท้องเสียเฉียบพลัน","abbr":"DIAR","updated":"2026-12-07","source":"WGO/ACG 2024","first_line_rx":["Adult: ORS ตาม thirst; loperamide 4 mg then 2 mg after each loose stool (max 16 mg/day)","Pediatric: ORS 50-100 mL/kg over 3-4 h + zinc 10 mg (<6 mo) / 20 mg (≥6 mo) × 10-14 days","Severe/dysentery: azithromycin 1 g single (adult) หรือ 10 mg/kg (ped, max 500 mg)","Ciprofloxacin 500 mg BID ×3 days (adult) เฉพาะ invasive/severe"],"contraindications":["Loperamide: bloody diarrhea, high fever, suspected C. diff, toxic megacolon","Antibiotics: noninvasive watery diarrhea, recent antibiotic use"],"non_pharm":["Continue feeding, hand hygiene, safe water","Monitor urine output, weight, mucus/blood"],"red_flags":["Severe dehydration (lethargy, sunken eyes, no urine), shock → ER IV fluid","Bloody stool, high fever, severe abdominal pain, diarrhea >7 days → stool culture, admit","Admit: unable to hydrate, toxic appearance, immunocompromised, pregnancy"],"pearls":["ห้าม loperamide ในเด็ก <2 ปี","Probiotics อาจช่วยลด duration ใน viral diarrhea"],"latest_update":"2026-12-07 · Clinical practice guidelines for acute infectious diarrhea in children in China (2024). (Europe PMC, 2025)","latest_url":"https://europepmc.org/article/MED/40437180"},{"id":"asthma","category":"Acute/OPD","title_en":"Asthma","title_th":"โรคหอบหืด","abbr":"AST","updated":"2026-12-07","source":"GINA 2025","first_line_rx":["Adult: ICS-formoterol MART; budesonide-formoterol 160/4.5 µg 1-2 puffs PRN, maintenance 1 puff BID","Acute severe: salbutamol 2.5-5 mg neb + ipratropium 0.5 mg ×3 + prednisolone 40-50 mg ×5-7 days","Pediatric: salbutamol 0.15 mg/kg neb (min 2.5 mg) + prednisolone 1-2 mg/kg/day (max 40 mg) ×3-5 days"],"contraindications":["ห้าม SABA เดี่ยว long-term; nonselective beta-blocker","Aspirin/NSAID ใน aspirin-exacerbated respiratory disease"],"non_pharm":["Trigger avoidance, inhaler technique, action plan, vaccination","Peak flow monitoring, spacer ในเด็ก"],"red_flags":["Severe: พูดไม่ได้, cyanosis, SpO2 <90%, silent chest, PEF <50% → ER oxygen + nebulized SABA + steroid","Admit/ICU: ไม่ตอบสนอง bronchodilator, PaCO2 normal/high, exhaustion","OPD discharge: PEF >70%, stable >1 h, มี action plan"],"pearls":["ให้ ICS ทุกครั้งที่ใช้ reliever; ไม่มี SABA-only","ตรวจ adherence และ inhaler technique ก่อน step-up"],"latest_update":"2026-12-07 · Recommendations for quality care indicators in severe asthma multidisciplinary units in Portugal (PRECISION project): A nationwide consensus. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42536117"},{"id":"uri","category":"Acute/OPD","title_en":"Upper Respiratory Infection","title_th":"ติดเชื้อทางเดินหายใจส่วนบน","abbr":"URI","updated":"2026-12-07","source":"NICE/WHO","first_line_rx":["Adult: paracetamol 500-1000 mg q6h (max 4 g/day) หรือ ibuprofen 400 mg TID","Pediatric: paracetamol 10-15 mg/kg q6h (max 75 mg/kg/day), ibuprofen 10 mg/kg q8h (≥6 mo)","Streptococcal pharyngitis: penicillin V 500 mg BID ×10 days (เด็ก 250 mg BID) หรือ amoxicillin 50 mg/kg OD"],"contraindications":["Ibuprofen: peptic ulcer, CKD, pregnancy 3rd trimester, dehydration","Antibiotics ไม่ใช้ใน viral URI"],"non_pharm":["Rest, fluids, saline nasal rinse, honey for cough (>1 ปี)","Hand hygiene, isolate if fever"],"red_flags":["Dyspnea, SpO2 <94%, chest pain, stridor → ER","High fever >3 days, unilateral facial pain, stiff neck, altered mental status → admit","Admit: epiglottitis, peritonsillar abscess, pneumonia, sepsis"],"pearls":["ห้าม aspirin ในเด็ก (Reye syndrome)","Cough >3 สัปดาห์ ต้อง CXR"],"latest_update":"2026-12-07 · Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults: Advice for High-Value Care From the American College of Physicians and the Centers for Disease Control and Prevention. (Europe PMC, 2016)","latest_url":"https://europepmc.org/article/MED/26785402"},{"id":"anorexia","category":"Acute/OPD","title_en":"Anorexia (Appetite Loss)","title_th":"เบื่ออาหาร","abbr":"ANR","updated":"2026-12-07","source":"WHO/ESPEN","first_line_rx":["Treat cause; ONS 2-3 กล่อง/วัน ระหว่างมื้อ","Adult: megestrol 160-480 mg OD หรือ mirtazapine 15-30 mg OD (off-label)","Pediatric: cyproheptadine 0.25 mg/kg/day (max 12 mg/day) หรือ mirtazapine 7.5-15 mg OD"],"contraindications":["Megestrol: history VTE, severe liver disease; mirtazapine: MAOI use","Cyproheptadine: newborn, narrow-angle glaucoma, urinary retention"],"non_pharm":["Small frequent meals, high-energy high-protein, flavor enhancement","Dental/oral care, screen depression, dysphagia"],"red_flags":["Weight loss >10%/6 mo, BMI <18.5, cachexia → investigate malignancy/infection","Dysphagia, GI bleed, severe dehydration → ER/admit","Admit: refeeding risk, severe malnutrition, electrolyte disturbance"],"pearls":["ระวัง refeeding syndrome; เริ่ม Calories ต่ำ และ monitor phosphate/K/Mg","Anorexia ในผู้สูงอายุ = red flag malignancy/depression"],"latest_update":"2026-12-07 · SEOM clinical guidelines for cancer anorexia-cachexia syndrome (2023). (Europe PMC, 2024)","latest_url":"https://europepmc.org/article/MED/38822976"},{"id":"hyperventilation","category":"Acute/OPD","title_en":"Hyperventilation Syndrome","title_th":"ภาวะหายใจเร็วเกิน","abbr":"HVS","updated":"2026-12-07","source":"NICE/WHO","first_line_rx":["Reassurance + controlled breathing; treat anxiety (CBT/SSRI)","ไม่ใช้ sedative routine; benzodiazepine เฉพาะ severe panic ระยะสั้น","Pediatric: same non-drug approach; หลีกเลี่ยง routine sedatives"],"contraindications":["ห้าม paper bag rebreathing (hypoxia risk)","ระวัง benzodiazepine ใน respiratory disease"],"non_pharm":["Diaphragmatic breathing, relaxation, trigger avoidance","Educate panic symptoms; follow-up anxiety"],"red_flags":["Exclude hypoxia, PE, ACS, DKA, sepsis, pneumothorax, asthma → ER","SpO2 <94%, chest pain, syncope, abnormal ECG → admit","New neurologic deficit, fever, hypoxia → ไม่ใช่ HVS"],"pearls":["ตรวจ SpO2 และ ECG ก่อนสรุป HVS","HVS เป็น diagnosis of exclusion"],"latest_update":"2026-12-07 · Prevalence and Characteristics of Breathing Pattern Disorders in Adults With Refractory Chronic Cough or Inducible Laryngeal Obstruction: A Systematic Review. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/43016154"},{"id":"muscle_cramps","category":"Acute/OPD","title_en":"Muscle Cramps","title_th":"ตะคริวกล้ามเนื้อ","abbr":"MC","updated":"2026-12-07","source":"AAFP/NICE","first_line_rx":["Adult: stretch calf 30-60 s; magnesium 300-400 mg/day (pregnancy) หรือ replace electrolytes","Pediatric: magnesium 5-10 mg/kg/day; treat dehydration/electrolyte","Quinine 300 mg HS เฉพาะ refractory (short-term, caution)"],"contraindications":["Quinine: G6PD deficiency, QT prolongation, thrombocytopenia, pregnancy","Magnesium: severe renal failure"],"non_pharm":["Hydration, avoid overexertion, warm-up/stretch before exercise","Review diuretics/statin; screen neuropathy และ PAD"],"red_flags":["Rhabdomyolysis (dark urine, CK >10x), weakness/atrophy, fasciculations → ER","Cramps + claudication, neuro deficit, electrolyte disorder → admit/refer","Admit: severe rhabdo/AKI, compartment syndrome"],"pearls":["Quinine ไม่ใช่ first-line; เสี่ยง thrombocytopenia","ตะคริวกลางคืน: ยืดน่องก่อนนอน"],"latest_update":"2026-12-07 · [Muscle cramps and muscle pain: considerations in diagnosis and treatment]. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/43055318"}]
+[
+  {
+    "id": "dm",
+    "category": "NCDs & Metabolic",
+    "title_en": "Diabetes Mellitus",
+    "title_th": "โรคเบาหวาน",
+    "abbr": "DM",
+    "updated": "2026-12-07",
+    "source": "ADA 2025",
+    "first_line_rx": [
+      "Adult T2DM: Metformin 500 mg PO BID หลังอาหาร (titrate ถึง 1 g BID; max 2.55 g/day)",
+      "HbA1c ≥9% หรือ symptomatic: basal insulin 0.1-0.2 U/kg/day SC, titrate ตาม fasting glucose",
+      "ASCVD/CKD/HF: add SGLT2i (empagliflozin 10 mg OD) หรือ GLP-1 RA (semaglutide 1 mg SC weekly)",
+      "Pediatric T2DM ≥10 ปี: metformin 500 mg BID (max 2 g/day)"
+    ],
+    "contraindications": [
+      "Metformin: eGFR <30, metabolic acidosis, severe hypoxia/sepsis, contrast 48 h",
+      "SGLT2i: recurrent DKA, volume depletion; หยุดก่อนผ่าตัด 3 วัน"
+    ],
+    "non_pharm": [
+      "เช็ก capillary glucose + ketones, HbA1c, renal function, urine albumin",
+      "ลดน้ำหนัก 5-10%, คุม carb, exercise 150 min/week"
+    ],
+    "red_flags": [
+      "DKA/HHS: glucose >250/>600, ketones, pH <7.3, altered consciousness → ER IV fluid + insulin infusion, ICU",
+      "Hypoglycemia <70 mg/dL + altered consciousness → IV 50% dextrose 25-50 mL หรือ glucagon 1 mg IM",
+      "Foot ulcer/infection, eGFR <15, uncontrolled HTN → admit/refer",
+      "OPD ได้ถ้ากินได้ ดื่มได้ และไม่มี acidosis"
+    ],
+    "pearls": [
+      "Sick day rules: หยุด SGLT2i/metformin เมื่อขาดน้ำหรือติดเชื้อรุนแรง",
+      "ลด insulin 20% ก่อนออกกำลังกายหนัก"
+    ],
+    "latest_update": "2026-12-07 · 2026 EASD evidence-based clinical practice guideline for assessing and managing diabetes distress among adults with type 1 diabetes or type 2 diabetes. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42744915"
+  },
+  {
+    "id": "ht",
+    "category": "NCDs & Metabolic",
+    "title_en": "Hypertension",
+    "title_th": "ความดันโลหิตสูง",
+    "abbr": "HT",
+    "updated": "2026-12-07",
+    "source": "ESC/ESH 2024",
+    "first_line_rx": [
+      "Adult: ACEi/ARB หรือ CCB (amlodipine 5-10 mg OD) หรือ thiazide (HCTZ 12.5-25 mg OD); combine ถ้า BP ≥140/90",
+      "Hypertensive urgency (BP ≥180/120 mmHg ไม่มี end-organ damage): ห้ามลด BP เร็วด้วย oral loading/short-acting drugs (เสี่ยงสมอง/ไตขาดเลือด) — พักสงบ 30 นาที วัดซ้ำ ปรับยารับประทานระยะยาว และนัดติดตามใน 24–72 ชม.",
+      "Pediatric: lisinopril 0.07 mg/kg OD (max 5 mg start) หรือ amlodipine 0.1-0.2 mg/kg OD"
+    ],
+    "contraindications": [
+      "ACEi/ARB: pregnancy, bilateral renal artery stenosis, hyperkalemia; ห้ามใช้คู่กัน",
+      "CCB: severe aortic stenosis; thiazide: gout, severe hyponatremia"
+    ],
+    "non_pharm": [
+      "DASH, Na <5 g/day, exercise, weight loss, จำกัดแอลกอฮอล์",
+      "Home BP log; screen secondary HT ถ้าอายุน้อย/refractory/hypokalemia"
+    ],
+    "red_flags": [
+      "Hypertensive emergency: ≥180/120 + chest pain, dyspnea, neuro deficit, AKI, papilledema → ER, IV labetalol/nicardipine",
+      "Admit: stroke, ACS, pulmonary edema, aortic dissection, eclampsia",
+      "OPD follow-up ได้ถ้า asymptomatic และ BP <180/120"
+    ],
+    "pearls": [
+      "อย่าลด BP เร็วใน ischemic stroke; target <130/80 ผู้ป่วยส่วนใหญ่",
+      "ตรวจ orthostatic BP ในผู้สูงอายุ"
+    ],
+    "latest_update": "2026-12-07 · 2026 ISH guidelines for the management of hypertension in Africa: the International Society of Hypertension (ISH) African Regional Advisory Group and the Pan African Society of Cardiology (PASCAR). (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42554264"
+  },
+  {
+    "id": "dlp",
+    "category": "NCDs & Metabolic",
+    "title_en": "Dyslipidemia",
+    "title_th": "ไขมันในเลือดผิดปกติ",
+    "abbr": "DLP",
+    "updated": "2026-12-07",
+    "source": "ESC/EAS 2025",
+    "first_line_rx": [
+      "High-risk/ASCVD: atorvastatin 40-80 mg OD หรือ rosuvastatin 20-40 mg OD",
+      "ไม่ถึง target: add ezetimibe 10 mg OD; very high risk LDL <55 mg/dL และลด ≥50%",
+      "Pediatric FH ≥8 ปี: atorvastatin 10 mg OD (max 20 mg) หรือ rosuvastatin 5-10 mg"
+    ],
+    "contraindications": [
+      "Statin: pregnancy/breastfeeding, active liver disease, transaminase >3x",
+      "Ezetimibe: severe hepatic impairment (caution)"
+    ],
+    "non_pharm": [
+      "ลด saturated/trans fat, เพิ่ม fiber, exercise, weight loss",
+      "Baseline lipid, ALT, CK ถ้ามี myalgia"
+    ],
+    "red_flags": [
+      "TG >1000 mg/dL → เสี่ยง pancreatitis; NPO, IV fluid, fibrate + statin",
+      "Rhabdomyolysis: CK >10x, dark urine, weakness → ER, stop statin, IV fluid",
+      "LDL ≥190 → สงสัย familial hypercholesterolemia, refer lipid clinic"
+    ],
+    "pearls": [
+      "Statin กินเวลาใดก็ได้; ถ้า myalgia ให้ stop แล้ว rechallenge หรือสลับ rosuvastatin",
+      "ไม่ต้อง fasting lipid panel"
+    ],
+    "latest_update": "2026-12-07 · A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for Lipid Management for Cardiovascular Disease Risk Reduction. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42735406"
+  },
+  {
+    "id": "obesity",
+    "category": "NCDs & Metabolic",
+    "title_en": "Obesity",
+    "title_th": "โรคอ้วน",
+    "abbr": "OB",
+    "updated": "2026-12-07",
+    "source": "ADA/AACE 2025",
+    "first_line_rx": [
+      "Adult BMI ≥30 หรือ ≥27 + comorbidity: lifestyle + GLP-1 RA (semaglutide 2.4 mg SC weekly หรือ liraglutide 3.0 mg OD)",
+      "Orlistat 120 mg PO TID กับมื้ออาหาร (max 3 มื้อ)",
+      "Pediatric ≥12 ปี: liraglutide 3 mg OD หรือ orlistat 120 mg TID"
+    ],
+    "contraindications": [
+      "GLP-1 RA: pregnancy, MEN2/medullary thyroid cancer, severe gastroparesis, pancreatitis",
+      "Orlistat: chronic malabsorption, cholestasis"
+    ],
+    "non_pharm": [
+      "Caloric deficit 500-750 kcal/day, exercise 150-300 min/week, behavioral therapy",
+      "Sleep, screen OSA/depression; monitor weight และ waist"
+    ],
+    "red_flags": [
+      "BMI ≥40 + OSA/hypoventilation/DM/HF → refer bariatric surgery",
+      "Unexplained rapid weight loss, cachexia → investigate malignancy/endocrine",
+      "Admit: obesity hypoventilation, severe OSA with respiratory failure"
+    ],
+    "pearls": [
+      "GLP-1 RA titrate ช้าเพื่อลด GI side effects",
+      "หยุดยาตามคำแนะนำ anesthesia ก่อนผ่าตัด"
+    ],
+    "latest_update": "2026-12-07 · Update of Korean Medicine Clinical Practice Guidelines for Obesity Management: An Evidence-Based GRADE Approach. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42881517"
+  },
+  {
+    "id": "insomnia",
+    "category": "Acute/OPD",
+    "title_en": "Insomnia",
+    "title_th": "นอนไม่หลับ",
+    "abbr": "INS",
+    "updated": "2026-12-07",
+    "source": "AASM 2024",
+    "first_line_rx": [
+      "CBT-I first-line ทุกราย",
+      "Short-term: zolpidem 5-10 mg ก่อนนอน (≤4 wk; elderly 5 mg), melatonin 2-5 mg 30-60 min ก่อนนอน",
+      "Pediatric: melatonin 1-3 mg 30-60 min ก่อนนอน (≥2 ปี)"
+    ],
+    "contraindications": [
+      "Z-drugs: severe OSA, respiratory failure, complex sleep behavior, pregnancy",
+      "Melatonin: autoimmune disease, epilepsy (caution)"
+    ],
+    "non_pharm": [
+      "Sleep hygiene, stimulus control, fixed wake time, จำกัด caffeine/แอลกอฮอล์",
+      "Screen depression/anxiety, OSA, restless legs"
+    ],
+    "red_flags": [
+      "Suicidal ideation, psychosis, severe depression → urgent psych",
+      "OSA/hypoventilation, COPD exacerbation → ห้าม sedative-hypnotic, refer",
+      "Admit: overdose, delirium, severe withdrawal"
+    ],
+    "pearls": [
+      "ไม่ใช้ benzodiazepine เรื้อรัง; taper 25% ทุก 2 สัปดาห์",
+      "Sleep diary 2 สัปดาห์ก่อนปรับยา"
+    ],
+    "latest_update": "2026-12-07 · Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/41975142"
+  },
+  {
+    "id": "diarrhea",
+    "category": "Acute/OPD",
+    "title_en": "Acute Diarrhea",
+    "title_th": "ท้องเสียเฉียบพลัน",
+    "abbr": "DIAR",
+    "updated": "2026-12-07",
+    "source": "WGO/ACG 2024",
+    "first_line_rx": [
+      "Adult: ORS ตาม thirst; loperamide 4 mg then 2 mg after each loose stool (max 16 mg/day)",
+      "Pediatric: ORS 50-100 mL/kg over 3-4 h + zinc 10 mg (<6 mo) / 20 mg (≥6 mo) × 10-14 days",
+      "Severe/dysentery: azithromycin 1 g single (adult) หรือ 10 mg/kg (ped, max 500 mg)",
+      "Ciprofloxacin 500 mg BID ×3 days (adult) เฉพาะ invasive/severe"
+    ],
+    "contraindications": [
+      "Loperamide: bloody diarrhea, high fever, suspected C. diff, toxic megacolon",
+      "Antibiotics: noninvasive watery diarrhea, recent antibiotic use"
+    ],
+    "non_pharm": [
+      "Continue feeding, hand hygiene, safe water",
+      "Monitor urine output, weight, mucus/blood"
+    ],
+    "red_flags": [
+      "Severe dehydration (lethargy, sunken eyes, no urine), shock → ER IV fluid",
+      "Bloody stool, high fever, severe abdominal pain, diarrhea >7 days → stool culture, admit",
+      "Admit: unable to hydrate, toxic appearance, immunocompromised, pregnancy"
+    ],
+    "pearls": [
+      "ห้าม loperamide ในเด็ก <2 ปี",
+      "Probiotics อาจช่วยลด duration ใน viral diarrhea"
+    ],
+    "latest_update": "2026-12-07 · Clinical practice guidelines for acute infectious diarrhea in children in China (2024). (Europe PMC, 2025)",
+    "latest_url": "https://europepmc.org/article/MED/40437180"
+  },
+  {
+    "id": "asthma",
+    "category": "Acute/OPD",
+    "title_en": "Asthma",
+    "title_th": "โรคหอบหืด",
+    "abbr": "AST",
+    "updated": "2026-12-07",
+    "source": "GINA 2025",
+    "first_line_rx": [
+      "Adult: ICS-formoterol MART; budesonide-formoterol 160/4.5 µg 1-2 puffs PRN, maintenance 1 puff BID",
+      "Acute severe: salbutamol 2.5-5 mg neb + ipratropium 0.5 mg ×3 + prednisolone 40-50 mg ×5-7 days",
+      "Pediatric: salbutamol 0.15 mg/kg neb (min 2.5 mg) + prednisolone 1-2 mg/kg/day (max 40 mg) ×3-5 days"
+    ],
+    "contraindications": [
+      "ห้าม SABA เดี่ยว long-term; nonselective beta-blocker",
+      "Aspirin/NSAID ใน aspirin-exacerbated respiratory disease"
+    ],
+    "non_pharm": [
+      "Trigger avoidance, inhaler technique, action plan, vaccination",
+      "Peak flow monitoring, spacer ในเด็ก"
+    ],
+    "red_flags": [
+      "Severe: พูดไม่ได้, cyanosis, SpO2 <90%, silent chest, PEF <50% → ER oxygen + nebulized SABA + steroid",
+      "Admit/ICU: ไม่ตอบสนอง bronchodilator, PaCO2 normal/high, exhaustion",
+      "OPD discharge: PEF >70%, stable >1 h, มี action plan"
+    ],
+    "pearls": [
+      "ให้ ICS ทุกครั้งที่ใช้ reliever; ไม่มี SABA-only",
+      "ตรวจ adherence และ inhaler technique ก่อน step-up"
+    ],
+    "latest_update": "2026-12-07 · Recommendations for quality care indicators in severe asthma multidisciplinary units in Portugal (PRECISION project): A nationwide consensus. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42536117"
+  },
+  {
+    "id": "uri",
+    "category": "Acute/OPD",
+    "title_en": "Upper Respiratory Infection",
+    "title_th": "ติดเชื้อทางเดินหายใจส่วนบน",
+    "abbr": "URI",
+    "updated": "2026-12-07",
+    "source": "NICE/WHO",
+    "first_line_rx": [
+      "Adult: paracetamol 500-1000 mg q6h (max 4 g/day) หรือ ibuprofen 400 mg TID",
+      "Pediatric: paracetamol 10-15 mg/kg q6h (max 75 mg/kg/day), ibuprofen 10 mg/kg q8h (≥6 mo)",
+      "Streptococcal pharyngitis: penicillin V 500 mg BID ×10 days (เด็ก 250 mg BID) หรือ amoxicillin 50 mg/kg OD"
+    ],
+    "contraindications": [
+      "Ibuprofen: peptic ulcer, CKD, pregnancy 3rd trimester, dehydration",
+      "Antibiotics ไม่ใช้ใน viral URI"
+    ],
+    "non_pharm": [
+      "Rest, fluids, saline nasal rinse, honey for cough (>1 ปี)",
+      "Hand hygiene, isolate if fever"
+    ],
+    "red_flags": [
+      "Dyspnea, SpO2 <94%, chest pain, stridor → ER",
+      "High fever >3 days, unilateral facial pain, stiff neck, altered mental status → admit",
+      "Admit: epiglottitis, peritonsillar abscess, pneumonia, sepsis"
+    ],
+    "pearls": [
+      "ห้าม aspirin ในเด็ก (Reye syndrome)",
+      "Cough >3 สัปดาห์ ต้อง CXR"
+    ],
+    "latest_update": "2026-12-07 · Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults: Advice for High-Value Care From the American College of Physicians and the Centers for Disease Control and Prevention. (Europe PMC, 2016)",
+    "latest_url": "https://europepmc.org/article/MED/26785402"
+  },
+  {
+    "id": "anorexia",
+    "category": "Acute/OPD",
+    "title_en": "Anorexia (Appetite Loss)",
+    "title_th": "เบื่ออาหาร",
+    "abbr": "ANR",
+    "updated": "2026-12-07",
+    "source": "WHO/ESPEN",
+    "first_line_rx": [
+      "Treat cause; ONS 2-3 กล่อง/วัน ระหว่างมื้อ",
+      "Adult: megestrol 160-480 mg OD หรือ mirtazapine 15-30 mg OD (off-label)",
+      "Pediatric: cyproheptadine 0.25 mg/kg/day (max 12 mg/day) หรือ mirtazapine 7.5-15 mg OD"
+    ],
+    "contraindications": [
+      "Megestrol: history VTE, severe liver disease; mirtazapine: MAOI use",
+      "Cyproheptadine: newborn, narrow-angle glaucoma, urinary retention"
+    ],
+    "non_pharm": [
+      "Small frequent meals, high-energy high-protein, flavor enhancement",
+      "Dental/oral care, screen depression, dysphagia"
+    ],
+    "red_flags": [
+      "Weight loss >10%/6 mo, BMI <18.5, cachexia → investigate malignancy/infection",
+      "Dysphagia, GI bleed, severe dehydration → ER/admit",
+      "Admit: refeeding risk, severe malnutrition, electrolyte disturbance"
+    ],
+    "pearls": [
+      "ระวัง refeeding syndrome; เริ่ม Calories ต่ำ และ monitor phosphate/K/Mg",
+      "Anorexia ในผู้สูงอายุ = red flag malignancy/depression"
+    ],
+    "latest_update": "2026-12-07 · SEOM clinical guidelines for cancer anorexia-cachexia syndrome (2023). (Europe PMC, 2024)",
+    "latest_url": "https://europepmc.org/article/MED/38822976"
+  },
+  {
+    "id": "hyperventilation",
+    "category": "Acute/OPD",
+    "title_en": "Hyperventilation Syndrome",
+    "title_th": "ภาวะหายใจเร็วเกิน",
+    "abbr": "HVS",
+    "updated": "2026-12-07",
+    "source": "NICE/WHO",
+    "first_line_rx": [
+      "Reassurance + controlled breathing; treat anxiety (CBT/SSRI)",
+      "ไม่ใช้ sedative routine; benzodiazepine เฉพาะ severe panic ระยะสั้น",
+      "Pediatric: same non-drug approach; หลีกเลี่ยง routine sedatives"
+    ],
+    "contraindications": [
+      "ห้าม paper bag rebreathing (hypoxia risk)",
+      "ระวัง benzodiazepine ใน respiratory disease"
+    ],
+    "non_pharm": [
+      "Diaphragmatic breathing, relaxation, trigger avoidance",
+      "Educate panic symptoms; follow-up anxiety"
+    ],
+    "red_flags": [
+      "Exclude hypoxia, PE, ACS, DKA, sepsis, pneumothorax, asthma → ER",
+      "SpO2 <94%, chest pain, syncope, abnormal ECG → admit",
+      "New neurologic deficit, fever, hypoxia → ไม่ใช่ HVS"
+    ],
+    "pearls": [
+      "ตรวจ SpO2 และ ECG ก่อนสรุป HVS",
+      "HVS เป็น diagnosis of exclusion"
+    ],
+    "latest_update": "2026-12-07 · Prevalence and Characteristics of Breathing Pattern Disorders in Adults With Refractory Chronic Cough or Inducible Laryngeal Obstruction: A Systematic Review. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/43016154"
+  },
+  {
+    "id": "muscle_cramps",
+    "category": "Acute/OPD",
+    "title_en": "Muscle Cramps",
+    "title_th": "ตะคริวกล้ามเนื้อ",
+    "abbr": "MC",
+    "updated": "2026-12-07",
+    "source": "AAFP/NICE",
+    "first_line_rx": [
+      "Adult: stretch calf 30-60 s; magnesium 300-400 mg/day (pregnancy) หรือ replace electrolytes",
+      "Pediatric: magnesium 5-10 mg/kg/day; treat dehydration/electrolyte",
+      "Quinine 300 mg HS เฉพาะ refractory (short-term, caution)"
+    ],
+    "contraindications": [
+      "Quinine: G6PD deficiency, QT prolongation, thrombocytopenia, pregnancy",
+      "Magnesium: severe renal failure"
+    ],
+    "non_pharm": [
+      "Hydration, avoid overexertion, warm-up/stretch before exercise",
+      "Review diuretics/statin; screen neuropathy และ PAD"
+    ],
+    "red_flags": [
+      "Rhabdomyolysis (dark urine, CK >10x), weakness/atrophy, fasciculations → ER",
+      "Cramps + claudication, neuro deficit, electrolyte disorder → admit/refer",
+      "Admit: severe rhabdo/AKI, compartment syndrome"
+    ],
+    "pearls": [
+      "Quinine ไม่ใช่ first-line; เสี่ยง thrombocytopenia",
+      "ตะคริวกลางคืน: ยืดน่องก่อนนอน"
+    ],
+    "latest_update": "2026-12-07 · [Muscle cramps and muscle pain: considerations in diagnosis and treatment]. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/43055318"
+  }
+]

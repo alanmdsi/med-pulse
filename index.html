@@ -7,8 +7,8 @@
 <meta name="theme-color" content="#000000">
 <title>Med Pulse — ER/OPD Clinical Reference</title>
 <script>
-if(localStorage.getItem("med_v")!=="2"){
-  localStorage.setItem("med_v","2");
+if(localStorage.getItem("med_v")!=="3"){
+  localStorage.setItem("med_v","3");
   if("caches" in window){caches.keys().then(ks=>Promise.all(ks.map(k=>caches.delete(k)))).then(()=>location.reload());}
 }
 </script>
@@ -70,11 +70,13 @@ function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){retur
 function hay(d){return[d.id,d.category,d.title_en,d.title_th,d.abbr,d.source,d.latest_update].concat(asArr(d.first_line_rx),asArr(d.contraindications),asArr(d.non_pharm),asArr(d.red_flags),asArr(d.pearls)).join(" ").toLowerCase();}
 function savedHay(c){return[c.title,c.th,c.journal,c.year].join(" ").toLowerCase();}
 function tokensOf(q){
-  q=String(q||"").replace(/[\/\(\)\[\]\-–—,:;]+/g," ").trim().toLowerCase();
+  q=String(q||"").replace(/\([^)]*\)/g," ").replace(/[\/\[\]\-–—,:;]+/g," ").trim().toLowerCase();
   if(!q)return[];
-  var stop={"and":1,"or":1,"of":1,"the":1,"in":1,"with":1,"acute":1,"chronic":1};
+  var stop={"and":1,"or":1,"of":1,"the":1,"in":1,"with":1,"acute":1,"chronic":1,"syndrome":1,"disease":1};
   var words=q.split(/\s+/).filter(function(w){return w.length>1&&!stop[w];});
-  return words.length?words:q.split(/\s+/).filter(Boolean);
+  if(!words.length)words=q.split(/\s+/).filter(Boolean);
+  var abbr=words.find(function(w){return/^(acs|stemi|nstemi|dka|hhs|htn|dm|ckd|cap|copd|af|hf|pe|dvt|ugi|ugib|sepsis|stroke|anaphylaxis)$/.test(w);});
+  return abbr?[abbr]:words.slice(0,2);
 }
 function hit(text,tokens){return tokens.every(function(t){return text.indexOf(t)>-1;});}
 function inFilter(d){if(FILTER==="saved")return false;if(FILTER==="ncd")return/ncd/i.test(d.category);if(FILTER==="er")return/acute|opd|er/i.test(d.category);return true;}

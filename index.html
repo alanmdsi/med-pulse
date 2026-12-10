@@ -69,7 +69,13 @@ function asArr(v){return Array.isArray(v)?v:(v==null||v===""?[]:[v]);}
 function esc(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
 function hay(d){return[d.id,d.category,d.title_en,d.title_th,d.abbr,d.source,d.latest_update].concat(asArr(d.first_line_rx),asArr(d.contraindications),asArr(d.non_pharm),asArr(d.red_flags),asArr(d.pearls)).join(" ").toLowerCase();}
 function savedHay(c){return[c.title,c.th,c.journal,c.year].join(" ").toLowerCase();}
-function tokensOf(q){q=String(q||"").trim().toLowerCase();return q?q.split(/\s+/).filter(Boolean):[];}
+function tokensOf(q){
+  q=String(q||"").replace(/[\/\(\)\[\]\-–—,:;]+/g," ").trim().toLowerCase();
+  if(!q)return[];
+  var stop={"and":1,"or":1,"of":1,"the":1,"in":1,"with":1,"acute":1,"chronic":1};
+  var words=q.split(/\s+/).filter(function(w){return w.length>1&&!stop[w];});
+  return words.length?words:q.split(/\s+/).filter(Boolean);
+}
 function hit(text,tokens){return tokens.every(function(t){return text.indexOf(t)>-1;});}
 function inFilter(d){if(FILTER==="saved")return false;if(FILTER==="ncd")return/ncd/i.test(d.category);if(FILTER==="er")return/acute|opd|er/i.test(d.category);return true;}
 function epmcLink(it,q){if(it.pmid)return"https://europepmc.org/article/MED/"+encodeURIComponent(it.pmid);if(it.doi)return"https://doi.org/"+encodeURIComponent(it.doi);return"https://europepmc.org/search?query="+encodeURIComponent(it.title||q);}

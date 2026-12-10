@@ -1,1 +1,1126 @@
-[{"id":"dm","category":"NCDs & Metabolic","title_en":"Diabetes Mellitus","title_th":"โรคเบาหวาน","abbr":"DM","updated":"2026-12-07","source":"ADA 2025","first_line_rx":["Adult T2DM: Metformin 500 mg PO BID หลังอาหาร (titrate ถึง 1 g BID; max 2.55 g/day)","HbA1c ≥9% หรือ symptomatic: basal insulin 0.1-0.2 U/kg/day SC, titrate ตาม fasting glucose","ASCVD/CKD/HF: add SGLT2i (empagliflozin 10 mg OD) หรือ GLP-1 RA (semaglutide 1 mg SC weekly)","Pediatric T2DM ≥10 ปี: metformin 500 mg BID (max 2 g/day)"],"contraindications":["Metformin: eGFR <30, metabolic acidosis, severe hypoxia/sepsis, contrast 48 h","SGLT2i: recurrent DKA, volume depletion; หยุดก่อนผ่าตัด 3 วัน"],"non_pharm":["เช็ก capillary glucose + ketones, HbA1c, renal function, urine albumin","ลดน้ำหนัก 5-10%, คุม carb, exercise 150 min/week"],"red_flags":["DKA/HHS: glucose >250/>600, ketones, pH <7.3, altered consciousness → ER IV fluid + insulin infusion, ICU","Hypoglycemia <70 mg/dL + altered consciousness → IV 50% dextrose 25-50 mL หรือ glucagon 1 mg IM","Foot ulcer/infection, eGFR <15, uncontrolled HTN → admit/refer","OPD ได้ถ้ากินได้ ดื่มได้ และไม่มี acidosis"],"pearls":["Sick day rules: หยุด SGLT2i/metformin เมื่อขาดน้ำหรือติดเชื้อรุนแรง","ลด insulin 20% ก่อนออกกำลังกายหนัก"],"latest_update":"2026-12-07 · 2026 EASD evidence-based clinical practice guideline for assessing and managing diabetes distress among adults with type 1 diabetes or type 2 diabetes. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42744915"},{"id":"ht","category":"NCDs & Metabolic","title_en":"Hypertension","title_th":"ความดันโลหิตสูง","abbr":"HT","updated":"2026-12-07","source":"ESC/ESH 2024","first_line_rx":["Adult: ACEi/ARB หรือ CCB (amlodipine 5-10 mg OD) หรือ thiazide (HCTZ 12.5-25 mg OD); combine ถ้า BP ≥140/90","ER severe asymptomatic ≥180/120: oral captopril 25 mg หรือ amlodipine 5 mg; ลด BP ≤25% ใน 1-2 h","Pediatric: lisinopril 0.07 mg/kg OD (max 5 mg start) หรือ amlodipine 0.1-0.2 mg/kg OD"],"contraindications":["ACEi/ARB: pregnancy, bilateral renal artery stenosis, hyperkalemia; ห้ามใช้คู่กัน","CCB: severe aortic stenosis; thiazide: gout, severe hyponatremia"],"non_pharm":["DASH, Na <5 g/day, exercise, weight loss, จำกัดแอลกอฮอล์","Home BP log; screen secondary HT ถ้าอายุน้อย/refractory/hypokalemia"],"red_flags":["Hypertensive emergency: ≥180/120 + chest pain, dyspnea, neuro deficit, AKI, papilledema → ER, IV labetalol/nicardipine","Admit: stroke, ACS, pulmonary edema, aortic dissection, eclampsia","OPD follow-up ได้ถ้า asymptomatic และ BP <180/120"],"pearls":["อย่าลด BP เร็วใน ischemic stroke; target <130/80 ผู้ป่วยส่วนใหญ่","ตรวจ orthostatic BP ในผู้สูงอายุ"],"latest_update":"2026-12-07 · 2026 ISH guidelines for the management of hypertension in Africa: the International Society of Hypertension (ISH) African Regional Advisory Group and the Pan African Society of Cardiology (PASCAR). (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42554264"},{"id":"dlp","category":"NCDs & Metabolic","title_en":"Dyslipidemia","title_th":"ไขมันในเลือดผิดปกติ","abbr":"DLP","updated":"2026-12-07","source":"ESC/EAS 2025","first_line_rx":["High-risk/ASCVD: atorvastatin 40-80 mg OD หรือ rosuvastatin 20-40 mg OD","ไม่ถึง target: add ezetimibe 10 mg OD; very high risk LDL <55 mg/dL และลด ≥50%","Pediatric FH ≥8 ปี: atorvastatin 10 mg OD (max 20 mg) หรือ rosuvastatin 5-10 mg"],"contraindications":["Statin: pregnancy/breastfeeding, active liver disease, transaminase >3x","Ezetimibe: severe hepatic impairment (caution)"],"non_pharm":["ลด saturated/trans fat, เพิ่ม fiber, exercise, weight loss","Baseline lipid, ALT, CK ถ้ามี myalgia"],"red_flags":["TG >1000 mg/dL → เสี่ยง pancreatitis; NPO, IV fluid, fibrate + statin","Rhabdomyolysis: CK >10x, dark urine, weakness → ER, stop statin, IV fluid","LDL ≥190 → สงสัย familial hypercholesterolemia, refer lipid clinic"],"pearls":["Statin กินเวลาใดก็ได้; ถ้า myalgia ให้ stop แล้ว rechallenge หรือสลับ rosuvastatin","ไม่ต้อง fasting lipid panel"],"latest_update":"2026-12-07 · A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for Lipid Management for Cardiovascular Disease Risk Reduction. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42735406"},{"id":"obesity","category":"NCDs & Metabolic","title_en":"Obesity","title_th":"โรคอ้วน","abbr":"OB","updated":"2026-12-07","source":"ADA/AACE 2025","first_line_rx":["Adult BMI ≥30 หรือ ≥27 + comorbidity: lifestyle + GLP-1 RA (semaglutide 2.4 mg SC weekly หรือ liraglutide 3.0 mg OD)","Orlistat 120 mg PO TID กับมื้ออาหาร (max 3 มื้อ)","Pediatric ≥12 ปี: liraglutide 3 mg OD หรือ orlistat 120 mg TID"],"contraindications":["GLP-1 RA: pregnancy, MEN2/medullary thyroid cancer, severe gastroparesis, pancreatitis","Orlistat: chronic malabsorption, cholestasis"],"non_pharm":["Caloric deficit 500-750 kcal/day, exercise 150-300 min/week, behavioral therapy","Sleep, screen OSA/depression; monitor weight และ waist"],"red_flags":["BMI ≥40 + OSA/hypoventilation/DM/HF → refer bariatric surgery","Unexplained rapid weight loss, cachexia → investigate malignancy/endocrine","Admit: obesity hypoventilation, severe OSA with respiratory failure"],"pearls":["GLP-1 RA titrate ช้าเพื่อลด GI side effects","หยุดยาตามคำแนะนำ anesthesia ก่อนผ่าตัด"],"latest_update":"2026-12-07 · Update of Korean Medicine Clinical Practice Guidelines for Obesity Management: An Evidence-Based GRADE Approach. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42881517"},{"id":"insomnia","category":"Acute/OPD","title_en":"Insomnia","title_th":"นอนไม่หลับ","abbr":"INS","updated":"2026-12-07","source":"AASM 2024","first_line_rx":["CBT-I first-line ทุกราย","Short-term: zolpidem 5-10 mg ก่อนนอน (≤4 wk; elderly 5 mg), melatonin 2-5 mg 30-60 min ก่อนนอน","Pediatric: melatonin 1-3 mg 30-60 min ก่อนนอน (≥2 ปี)"],"contraindications":["Z-drugs: severe OSA, respiratory failure, complex sleep behavior, pregnancy","Melatonin: autoimmune disease, epilepsy (caution)"],"non_pharm":["Sleep hygiene, stimulus control, fixed wake time, จำกัด caffeine/แอลกอฮอล์","Screen depression/anxiety, OSA, restless legs"],"red_flags":["Suicidal ideation, psychosis, severe depression → urgent psych","OSA/hypoventilation, COPD exacerbation → ห้าม sedative-hypnotic, refer","Admit: overdose, delirium, severe withdrawal"],"pearls":["ไม่ใช้ benzodiazepine เรื้อรัง; taper 25% ทุก 2 สัปดาห์","Sleep diary 2 สัปดาห์ก่อนปรับยา"],"latest_update":"2026-12-07 · Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/41975142"},{"id":"diarrhea","category":"Acute/OPD","title_en":"Acute Diarrhea","title_th":"ท้องเสียเฉียบพลัน","abbr":"DIAR","updated":"2026-12-07","source":"WGO/ACG 2024","first_line_rx":["Adult: ORS ตาม thirst; loperamide 4 mg then 2 mg after each loose stool (max 16 mg/day)","Pediatric: ORS 50-100 mL/kg over 3-4 h + zinc 10 mg (<6 mo) / 20 mg (≥6 mo) × 10-14 days","Severe/dysentery: azithromycin 1 g single (adult) หรือ 10 mg/kg (ped, max 500 mg)","Ciprofloxacin 500 mg BID ×3 days (adult) เฉพาะ invasive/severe"],"contraindications":["Loperamide: bloody diarrhea, high fever, suspected C. diff, toxic megacolon","Antibiotics: noninvasive watery diarrhea, recent antibiotic use"],"non_pharm":["Continue feeding, hand hygiene, safe water","Monitor urine output, weight, mucus/blood"],"red_flags":["Severe dehydration (lethargy, sunken eyes, no urine), shock → ER IV fluid","Bloody stool, high fever, severe abdominal pain, diarrhea >7 days → stool culture, admit","Admit: unable to hydrate, toxic appearance, immunocompromised, pregnancy"],"pearls":["ห้าม loperamide ในเด็ก <2 ปี","Probiotics อาจช่วยลด duration ใน viral diarrhea"],"latest_update":"2026-12-07 · Clinical practice guidelines for acute infectious diarrhea in children in China (2024). (Europe PMC, 2025)","latest_url":"https://europepmc.org/article/MED/40437180"},{"id":"asthma","category":"Acute/OPD","title_en":"Asthma","title_th":"โรคหอบหืด","abbr":"AST","updated":"2026-12-07","source":"GINA 2025","first_line_rx":["Adult: ICS-formoterol MART; budesonide-formoterol 160/4.5 µg 1-2 puffs PRN, maintenance 1 puff BID","Acute severe: salbutamol 2.5-5 mg neb + ipratropium 0.5 mg ×3 + prednisolone 40-50 mg ×5-7 days","Pediatric: salbutamol 0.15 mg/kg neb (min 2.5 mg) + prednisolone 1-2 mg/kg/day (max 40 mg) ×3-5 days"],"contraindications":["ห้าม SABA เดี่ยว long-term; nonselective beta-blocker","Aspirin/NSAID ใน aspirin-exacerbated respiratory disease"],"non_pharm":["Trigger avoidance, inhaler technique, action plan, vaccination","Peak flow monitoring, spacer ในเด็ก"],"red_flags":["Severe: พูดไม่ได้, cyanosis, SpO2 <90%, silent chest, PEF <50% → ER oxygen + nebulized SABA + steroid","Admit/ICU: ไม่ตอบสนอง bronchodilator, PaCO2 normal/high, exhaustion","OPD discharge: PEF >70%, stable >1 h, มี action plan"],"pearls":["ให้ ICS ทุกครั้งที่ใช้ reliever; ไม่มี SABA-only","ตรวจ adherence และ inhaler technique ก่อน step-up"],"latest_update":"2026-12-07 · Recommendations for quality care indicators in severe asthma multidisciplinary units in Portugal (PRECISION project): A nationwide consensus. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/42536117"},{"id":"uri","category":"Acute/OPD","title_en":"Upper Respiratory Infection","title_th":"ติดเชื้อทางเดินหายใจส่วนบน","abbr":"URI","updated":"2026-12-07","source":"NICE/WHO","first_line_rx":["Adult: paracetamol 500-1000 mg q6h (max 4 g/day) หรือ ibuprofen 400 mg TID","Pediatric: paracetamol 10-15 mg/kg q6h (max 75 mg/kg/day), ibuprofen 10 mg/kg q8h (≥6 mo)","Streptococcal pharyngitis: penicillin V 500 mg BID ×10 days (เด็ก 250 mg BID) หรือ amoxicillin 50 mg/kg OD"],"contraindications":["Ibuprofen: peptic ulcer, CKD, pregnancy 3rd trimester, dehydration","Antibiotics ไม่ใช้ใน viral URI"],"non_pharm":["Rest, fluids, saline nasal rinse, honey for cough (>1 ปี)","Hand hygiene, isolate if fever"],"red_flags":["Dyspnea, SpO2 <94%, chest pain, stridor → ER","High fever >3 days, unilateral facial pain, stiff neck, altered mental status → admit","Admit: epiglottitis, peritonsillar abscess, pneumonia, sepsis"],"pearls":["ห้าม aspirin ในเด็ก (Reye syndrome)","Cough >3 สัปดาห์ ต้อง CXR"],"latest_update":"2026-12-07 · Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults: Advice for High-Value Care From the American College of Physicians and the Centers for Disease Control and Prevention. (Europe PMC, 2016)","latest_url":"https://europepmc.org/article/MED/26785402"},{"id":"anorexia","category":"Acute/OPD","title_en":"Anorexia (Appetite Loss)","title_th":"เบื่ออาหาร","abbr":"ANR","updated":"2026-12-07","source":"WHO/ESPEN","first_line_rx":["Treat cause; ONS 2-3 กล่อง/วัน ระหว่างมื้อ","Adult: megestrol 160-480 mg OD หรือ mirtazapine 15-30 mg OD (off-label)","Pediatric: cyproheptadine 0.25 mg/kg/day (max 12 mg/day) หรือ mirtazapine 7.5-15 mg OD"],"contraindications":["Megestrol: history VTE, severe liver disease; mirtazapine: MAOI use","Cyproheptadine: newborn, narrow-angle glaucoma, urinary retention"],"non_pharm":["Small frequent meals, high-energy high-protein, flavor enhancement","Dental/oral care, screen depression, dysphagia"],"red_flags":["Weight loss >10%/6 mo, BMI <18.5, cachexia → investigate malignancy/infection","Dysphagia, GI bleed, severe dehydration → ER/admit","Admit: refeeding risk, severe malnutrition, electrolyte disturbance"],"pearls":["ระวัง refeeding syndrome; เริ่ม Calories ต่ำ และ monitor phosphate/K/Mg","Anorexia ในผู้สูงอายุ = red flag malignancy/depression"],"latest_update":"2026-12-07 · SEOM clinical guidelines for cancer anorexia-cachexia syndrome (2023). (Europe PMC, 2024)","latest_url":"https://europepmc.org/article/MED/38822976"},{"id":"hyperventilation","category":"Acute/OPD","title_en":"Hyperventilation Syndrome","title_th":"ภาวะหายใจเร็วเกิน","abbr":"HVS","updated":"2026-12-07","source":"NICE/WHO","first_line_rx":["Reassurance + controlled breathing; treat anxiety (CBT/SSRI)","ไม่ใช้ sedative routine; benzodiazepine เฉพาะ severe panic ระยะสั้น","Pediatric: same non-drug approach; หลีกเลี่ยง routine sedatives"],"contraindications":["ห้าม paper bag rebreathing (hypoxia risk)","ระวัง benzodiazepine ใน respiratory disease"],"non_pharm":["Diaphragmatic breathing, relaxation, trigger avoidance","Educate panic symptoms; follow-up anxiety"],"red_flags":["Exclude hypoxia, PE, ACS, DKA, sepsis, pneumothorax, asthma → ER","SpO2 <94%, chest pain, syncope, abnormal ECG → admit","New neurologic deficit, fever, hypoxia → ไม่ใช่ HVS"],"pearls":["ตรวจ SpO2 และ ECG ก่อนสรุป HVS","HVS เป็น diagnosis of exclusion"],"latest_update":"2026-12-07 · Prevalence and Characteristics of Breathing Pattern Disorders in Adults With Refractory Chronic Cough or Inducible Laryngeal Obstruction: A Systematic Review. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/43016154"},{"id":"muscle_cramps","category":"Acute/OPD","title_en":"Muscle Cramps","title_th":"ตะคริวกล้ามเนื้อ","abbr":"MC","updated":"2026-12-07","source":"AAFP/NICE","first_line_rx":["Adult: stretch calf 30-60 s; magnesium 300-400 mg/day (pregnancy) หรือ replace electrolytes","Pediatric: magnesium 5-10 mg/kg/day; treat dehydration/electrolyte","Quinine 300 mg HS เฉพาะ refractory (short-term, caution)"],"contraindications":["Quinine: G6PD deficiency, QT prolongation, thrombocytopenia, pregnancy","Magnesium: severe renal failure"],"non_pharm":["Hydration, avoid overexertion, warm-up/stretch before exercise","Review diuretics/statin; screen neuropathy และ PAD"],"red_flags":["Rhabdomyolysis (dark urine, CK >10x), weakness/atrophy, fasciculations → ER","Cramps + claudication, neuro deficit, electrolyte disorder → admit/refer","Admit: severe rhabdo/AKI, compartment syndrome"],"pearls":["Quinine ไม่ใช่ first-line; เสี่ยง thrombocytopenia","ตะคริวกลางคืน: ยืดน่องก่อนนอน"],"latest_update":"2026-12-07 · [Muscle cramps and muscle pain: considerations in diagnosis and treatment]. (Europe PMC, 2026)","latest_url":"https://europepmc.org/article/MED/43055318"}]
+[
+  {
+    "id": "dm",
+    "category": "NCDs & Metabolic",
+    "title_en": "Diabetes Mellitus",
+    "title_th": "โรคเบาหวาน",
+    "abbr": "DM",
+    "updated": "2026-12-07",
+    "source": "ADA 2025",
+    "first_line_rx": [
+      "Adult T2DM: Metformin 500 mg PO BID หลังอาหาร (titrate ถึง 1 g BID; max 2.55 g/day)",
+      "HbA1c ≥9% หรือ symptomatic: basal insulin 0.1-0.2 U/kg/day SC, titrate ตาม fasting glucose",
+      "ASCVD/CKD/HF: add SGLT2i (empagliflozin 10 mg OD) หรือ GLP-1 RA (semaglutide 1 mg SC weekly)",
+      "Pediatric T2DM ≥10 ปี: metformin 500 mg BID (max 2 g/day)"
+    ],
+    "contraindications": [
+      "Metformin: eGFR <30, metabolic acidosis, severe hypoxia/sepsis, contrast 48 h",
+      "SGLT2i: recurrent DKA, volume depletion; หยุดก่อนผ่าตัด 3 วัน"
+    ],
+    "non_pharm": [
+      "เช็ก capillary glucose + ketones, HbA1c, renal function, urine albumin",
+      "ลดน้ำหนัก 5-10%, คุม carb, exercise 150 min/week"
+    ],
+    "red_flags": [
+      "DKA/HHS: glucose >250/>600, ketones, pH <7.3, altered consciousness → ER IV fluid + insulin infusion, ICU",
+      "Hypoglycemia <70 mg/dL + altered consciousness → IV 50% dextrose 25-50 mL หรือ glucagon 1 mg IM",
+      "Foot ulcer/infection, eGFR <15, uncontrolled HTN → admit/refer",
+      "OPD ได้ถ้ากินได้ ดื่มได้ และไม่มี acidosis"
+    ],
+    "pearls": [
+      "Sick day rules: หยุด SGLT2i/metformin เมื่อขาดน้ำหรือติดเชื้อรุนแรง",
+      "ลด insulin 20% ก่อนออกกำลังกายหนัก"
+    ],
+    "latest_update": "2026-12-07 · 2026 EASD evidence-based clinical practice guideline for assessing and managing diabetes distress among adults with type 1 diabetes or type 2 diabetes. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42744915"
+  },
+  {
+    "id": "ht",
+    "category": "NCDs & Metabolic",
+    "title_en": "Hypertension",
+    "title_th": "ความดันโลหิตสูง",
+    "abbr": "HT",
+    "updated": "2026-12-07",
+    "source": "ESC/ESH 2024",
+    "first_line_rx": [
+      "Adult: ACEi/ARB หรือ CCB (amlodipine 5-10 mg OD) หรือ thiazide (HCTZ 12.5-25 mg OD); combine ถ้า BP ≥140/90",
+      "ER severe asymptomatic ≥180/120: oral captopril 25 mg หรือ amlodipine 5 mg; ลด BP ≤25% ใน 1-2 h",
+      "Pediatric: lisinopril 0.07 mg/kg OD (max 5 mg start) หรือ amlodipine 0.1-0.2 mg/kg OD"
+    ],
+    "contraindications": [
+      "ACEi/ARB: pregnancy, bilateral renal artery stenosis, hyperkalemia; ห้ามใช้คู่กัน",
+      "CCB: severe aortic stenosis; thiazide: gout, severe hyponatremia"
+    ],
+    "non_pharm": [
+      "DASH, Na <5 g/day, exercise, weight loss, จำกัดแอลกอฮอล์",
+      "Home BP log; screen secondary HT ถ้าอายุน้อย/refractory/hypokalemia"
+    ],
+    "red_flags": [
+      "Hypertensive emergency: ≥180/120 + chest pain, dyspnea, neuro deficit, AKI, papilledema → ER, IV labetalol/nicardipine",
+      "Admit: stroke, ACS, pulmonary edema, aortic dissection, eclampsia",
+      "OPD follow-up ได้ถ้า asymptomatic และ BP <180/120"
+    ],
+    "pearls": [
+      "อย่าลด BP เร็วใน ischemic stroke; target <130/80 ผู้ป่วยส่วนใหญ่",
+      "ตรวจ orthostatic BP ในผู้สูงอายุ"
+    ],
+    "latest_update": "2026-12-07 · 2026 ISH guidelines for the management of hypertension in Africa: the International Society of Hypertension (ISH) African Regional Advisory Group and the Pan African Society of Cardiology (PASCAR). (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42554264"
+  },
+  {
+    "id": "dlp",
+    "category": "NCDs & Metabolic",
+    "title_en": "Dyslipidemia",
+    "title_th": "ไขมันในเลือดผิดปกติ",
+    "abbr": "DLP",
+    "updated": "2026-12-07",
+    "source": "ESC/EAS 2025",
+    "first_line_rx": [
+      "High-risk/ASCVD: atorvastatin 40-80 mg OD หรือ rosuvastatin 20-40 mg OD",
+      "ไม่ถึง target: add ezetimibe 10 mg OD; very high risk LDL <55 mg/dL และลด ≥50%",
+      "Pediatric FH ≥8 ปี: atorvastatin 10 mg OD (max 20 mg) หรือ rosuvastatin 5-10 mg"
+    ],
+    "contraindications": [
+      "Statin: pregnancy/breastfeeding, active liver disease, transaminase >3x",
+      "Ezetimibe: severe hepatic impairment (caution)"
+    ],
+    "non_pharm": [
+      "ลด saturated/trans fat, เพิ่ม fiber, exercise, weight loss",
+      "Baseline lipid, ALT, CK ถ้ามี myalgia"
+    ],
+    "red_flags": [
+      "TG >1000 mg/dL → เสี่ยง pancreatitis; NPO, IV fluid, fibrate + statin",
+      "Rhabdomyolysis: CK >10x, dark urine, weakness → ER, stop statin, IV fluid",
+      "LDL ≥190 → สงสัย familial hypercholesterolemia, refer lipid clinic"
+    ],
+    "pearls": [
+      "Statin กินเวลาใดก็ได้; ถ้า myalgia ให้ stop แล้ว rechallenge หรือสลับ rosuvastatin",
+      "ไม่ต้อง fasting lipid panel"
+    ],
+    "latest_update": "2026-12-07 · A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for Lipid Management for Cardiovascular Disease Risk Reduction. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42735406"
+  },
+  {
+    "id": "obesity",
+    "category": "NCDs & Metabolic",
+    "title_en": "Obesity",
+    "title_th": "โรคอ้วน",
+    "abbr": "OB",
+    "updated": "2026-12-07",
+    "source": "ADA/AACE 2025",
+    "first_line_rx": [
+      "Adult BMI ≥30 หรือ ≥27 + comorbidity: lifestyle + GLP-1 RA (semaglutide 2.4 mg SC weekly หรือ liraglutide 3.0 mg OD)",
+      "Orlistat 120 mg PO TID กับมื้ออาหาร (max 3 มื้อ)",
+      "Pediatric ≥12 ปี: liraglutide 3 mg OD หรือ orlistat 120 mg TID"
+    ],
+    "contraindications": [
+      "GLP-1 RA: pregnancy, MEN2/medullary thyroid cancer, severe gastroparesis, pancreatitis",
+      "Orlistat: chronic malabsorption, cholestasis"
+    ],
+    "non_pharm": [
+      "Caloric deficit 500-750 kcal/day, exercise 150-300 min/week, behavioral therapy",
+      "Sleep, screen OSA/depression; monitor weight และ waist"
+    ],
+    "red_flags": [
+      "BMI ≥40 + OSA/hypoventilation/DM/HF → refer bariatric surgery",
+      "Unexplained rapid weight loss, cachexia → investigate malignancy/endocrine",
+      "Admit: obesity hypoventilation, severe OSA with respiratory failure"
+    ],
+    "pearls": [
+      "GLP-1 RA titrate ช้าเพื่อลด GI side effects",
+      "หยุดยาตามคำแนะนำ anesthesia ก่อนผ่าตัด"
+    ],
+    "latest_update": "2026-12-07 · Update of Korean Medicine Clinical Practice Guidelines for Obesity Management: An Evidence-Based GRADE Approach. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42881517"
+  },
+  {
+    "id": "insomnia",
+    "category": "Acute/OPD",
+    "title_en": "Insomnia",
+    "title_th": "นอนไม่หลับ",
+    "abbr": "INS",
+    "updated": "2026-12-07",
+    "source": "AASM 2024",
+    "first_line_rx": [
+      "CBT-I first-line ทุกราย",
+      "Short-term: zolpidem 5-10 mg ก่อนนอน (≤4 wk; elderly 5 mg), melatonin 2-5 mg 30-60 min ก่อนนอน",
+      "Pediatric: melatonin 1-3 mg 30-60 min ก่อนนอน (≥2 ปี)"
+    ],
+    "contraindications": [
+      "Z-drugs: severe OSA, respiratory failure, complex sleep behavior, pregnancy",
+      "Melatonin: autoimmune disease, epilepsy (caution)"
+    ],
+    "non_pharm": [
+      "Sleep hygiene, stimulus control, fixed wake time, จำกัด caffeine/แอลกอฮอล์",
+      "Screen depression/anxiety, OSA, restless legs"
+    ],
+    "red_flags": [
+      "Suicidal ideation, psychosis, severe depression → urgent psych",
+      "OSA/hypoventilation, COPD exacerbation → ห้าม sedative-hypnotic, refer",
+      "Admit: overdose, delirium, severe withdrawal"
+    ],
+    "pearls": [
+      "ไม่ใช้ benzodiazepine เรื้อรัง; taper 25% ทุก 2 สัปดาห์",
+      "Sleep diary 2 สัปดาห์ก่อนปรับยา"
+    ],
+    "latest_update": "2026-12-07 · Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/41975142"
+  },
+  {
+    "id": "diarrhea",
+    "category": "Acute/OPD",
+    "title_en": "Acute Diarrhea",
+    "title_th": "ท้องเสียเฉียบพลัน",
+    "abbr": "DIAR",
+    "updated": "2026-12-07",
+    "source": "WGO/ACG 2024",
+    "first_line_rx": [
+      "Adult: ORS ตาม thirst; loperamide 4 mg then 2 mg after each loose stool (max 16 mg/day)",
+      "Pediatric: ORS 50-100 mL/kg over 3-4 h + zinc 10 mg (<6 mo) / 20 mg (≥6 mo) × 10-14 days",
+      "Severe/dysentery: azithromycin 1 g single (adult) หรือ 10 mg/kg (ped, max 500 mg)",
+      "Ciprofloxacin 500 mg BID ×3 days (adult) เฉพาะ invasive/severe"
+    ],
+    "contraindications": [
+      "Loperamide: bloody diarrhea, high fever, suspected C. diff, toxic megacolon",
+      "Antibiotics: noninvasive watery diarrhea, recent antibiotic use"
+    ],
+    "non_pharm": [
+      "Continue feeding, hand hygiene, safe water",
+      "Monitor urine output, weight, mucus/blood"
+    ],
+    "red_flags": [
+      "Severe dehydration (lethargy, sunken eyes, no urine), shock → ER IV fluid",
+      "Bloody stool, high fever, severe abdominal pain, diarrhea >7 days → stool culture, admit",
+      "Admit: unable to hydrate, toxic appearance, immunocompromised, pregnancy"
+    ],
+    "pearls": [
+      "ห้าม loperamide ในเด็ก <2 ปี",
+      "Probiotics อาจช่วยลด duration ใน viral diarrhea"
+    ],
+    "latest_update": "2026-12-07 · Clinical practice guidelines for acute infectious diarrhea in children in China (2024). (Europe PMC, 2025)",
+    "latest_url": "https://europepmc.org/article/MED/40437180"
+  },
+  {
+    "id": "asthma",
+    "category": "Acute/OPD",
+    "title_en": "Asthma",
+    "title_th": "โรคหอบหืด",
+    "abbr": "AST",
+    "updated": "2026-12-07",
+    "source": "GINA 2025",
+    "first_line_rx": [
+      "Adult: ICS-formoterol MART; budesonide-formoterol 160/4.5 µg 1-2 puffs PRN, maintenance 1 puff BID",
+      "Acute severe: salbutamol 2.5-5 mg neb + ipratropium 0.5 mg ×3 + prednisolone 40-50 mg ×5-7 days",
+      "Pediatric: salbutamol 0.15 mg/kg neb (min 2.5 mg) + prednisolone 1-2 mg/kg/day (max 40 mg) ×3-5 days"
+    ],
+    "contraindications": [
+      "ห้าม SABA เดี่ยว long-term; nonselective beta-blocker",
+      "Aspirin/NSAID ใน aspirin-exacerbated respiratory disease"
+    ],
+    "non_pharm": [
+      "Trigger avoidance, inhaler technique, action plan, vaccination",
+      "Peak flow monitoring, spacer ในเด็ก"
+    ],
+    "red_flags": [
+      "Severe: พูดไม่ได้, cyanosis, SpO2 <90%, silent chest, PEF <50% → ER oxygen + nebulized SABA + steroid",
+      "Admit/ICU: ไม่ตอบสนอง bronchodilator, PaCO2 normal/high, exhaustion",
+      "OPD discharge: PEF >70%, stable >1 h, มี action plan"
+    ],
+    "pearls": [
+      "ให้ ICS ทุกครั้งที่ใช้ reliever; ไม่มี SABA-only",
+      "ตรวจ adherence และ inhaler technique ก่อน step-up"
+    ],
+    "latest_update": "2026-12-07 · Recommendations for quality care indicators in severe asthma multidisciplinary units in Portugal (PRECISION project): A nationwide consensus. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/42536117"
+  },
+  {
+    "id": "uri",
+    "category": "Acute/OPD",
+    "title_en": "Upper Respiratory Infection",
+    "title_th": "ติดเชื้อทางเดินหายใจส่วนบน",
+    "abbr": "URI",
+    "updated": "2026-12-07",
+    "source": "NICE/WHO",
+    "first_line_rx": [
+      "Adult: paracetamol 500-1000 mg q6h (max 4 g/day) หรือ ibuprofen 400 mg TID",
+      "Pediatric: paracetamol 10-15 mg/kg q6h (max 75 mg/kg/day), ibuprofen 10 mg/kg q8h (≥6 mo)",
+      "Streptococcal pharyngitis: penicillin V 500 mg BID ×10 days (เด็ก 250 mg BID) หรือ amoxicillin 50 mg/kg OD"
+    ],
+    "contraindications": [
+      "Ibuprofen: peptic ulcer, CKD, pregnancy 3rd trimester, dehydration",
+      "Antibiotics ไม่ใช้ใน viral URI"
+    ],
+    "non_pharm": [
+      "Rest, fluids, saline nasal rinse, honey for cough (>1 ปี)",
+      "Hand hygiene, isolate if fever"
+    ],
+    "red_flags": [
+      "Dyspnea, SpO2 <94%, chest pain, stridor → ER",
+      "High fever >3 days, unilateral facial pain, stiff neck, altered mental status → admit",
+      "Admit: epiglottitis, peritonsillar abscess, pneumonia, sepsis"
+    ],
+    "pearls": [
+      "ห้าม aspirin ในเด็ก (Reye syndrome)",
+      "Cough >3 สัปดาห์ ต้อง CXR"
+    ],
+    "latest_update": "2026-12-07 · Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults: Advice for High-Value Care From the American College of Physicians and the Centers for Disease Control and Prevention. (Europe PMC, 2016)",
+    "latest_url": "https://europepmc.org/article/MED/26785402"
+  },
+  {
+    "id": "anorexia",
+    "category": "Acute/OPD",
+    "title_en": "Anorexia (Appetite Loss)",
+    "title_th": "เบื่ออาหาร",
+    "abbr": "ANR",
+    "updated": "2026-12-07",
+    "source": "WHO/ESPEN",
+    "first_line_rx": [
+      "Treat cause; ONS 2-3 กล่อง/วัน ระหว่างมื้อ",
+      "Adult: megestrol 160-480 mg OD หรือ mirtazapine 15-30 mg OD (off-label)",
+      "Pediatric: cyproheptadine 0.25 mg/kg/day (max 12 mg/day) หรือ mirtazapine 7.5-15 mg OD"
+    ],
+    "contraindications": [
+      "Megestrol: history VTE, severe liver disease; mirtazapine: MAOI use",
+      "Cyproheptadine: newborn, narrow-angle glaucoma, urinary retention"
+    ],
+    "non_pharm": [
+      "Small frequent meals, high-energy high-protein, flavor enhancement",
+      "Dental/oral care, screen depression, dysphagia"
+    ],
+    "red_flags": [
+      "Weight loss >10%/6 mo, BMI <18.5, cachexia → investigate malignancy/infection",
+      "Dysphagia, GI bleed, severe dehydration → ER/admit",
+      "Admit: refeeding risk, severe malnutrition, electrolyte disturbance"
+    ],
+    "pearls": [
+      "ระวัง refeeding syndrome; เริ่ม Calories ต่ำ และ monitor phosphate/K/Mg",
+      "Anorexia ในผู้สูงอายุ = red flag malignancy/depression"
+    ],
+    "latest_update": "2026-12-07 · SEOM clinical guidelines for cancer anorexia-cachexia syndrome (2023). (Europe PMC, 2024)",
+    "latest_url": "https://europepmc.org/article/MED/38822976"
+  },
+  {
+    "id": "hyperventilation",
+    "category": "Acute/OPD",
+    "title_en": "Hyperventilation Syndrome",
+    "title_th": "ภาวะหายใจเร็วเกิน",
+    "abbr": "HVS",
+    "updated": "2026-12-07",
+    "source": "NICE/WHO",
+    "first_line_rx": [
+      "Reassurance + controlled breathing; treat anxiety (CBT/SSRI)",
+      "ไม่ใช้ sedative routine; benzodiazepine เฉพาะ severe panic ระยะสั้น",
+      "Pediatric: same non-drug approach; หลีกเลี่ยง routine sedatives"
+    ],
+    "contraindications": [
+      "ห้าม paper bag rebreathing (hypoxia risk)",
+      "ระวัง benzodiazepine ใน respiratory disease"
+    ],
+    "non_pharm": [
+      "Diaphragmatic breathing, relaxation, trigger avoidance",
+      "Educate panic symptoms; follow-up anxiety"
+    ],
+    "red_flags": [
+      "Exclude hypoxia, PE, ACS, DKA, sepsis, pneumothorax, asthma → ER",
+      "SpO2 <94%, chest pain, syncope, abnormal ECG → admit",
+      "New neurologic deficit, fever, hypoxia → ไม่ใช่ HVS"
+    ],
+    "pearls": [
+      "ตรวจ SpO2 และ ECG ก่อนสรุป HVS",
+      "HVS เป็น diagnosis of exclusion"
+    ],
+    "latest_update": "2026-12-07 · Prevalence and Characteristics of Breathing Pattern Disorders in Adults With Refractory Chronic Cough or Inducible Laryngeal Obstruction: A Systematic Review. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/43016154"
+  },
+  {
+    "id": "muscle_cramps",
+    "category": "Acute/OPD",
+    "title_en": "Muscle Cramps",
+    "title_th": "ตะคริวกล้ามเนื้อ",
+    "abbr": "MC",
+    "updated": "2026-12-07",
+    "source": "AAFP/NICE",
+    "first_line_rx": [
+      "Adult: stretch calf 30-60 s; magnesium 300-400 mg/day (pregnancy) หรือ replace electrolytes",
+      "Pediatric: magnesium 5-10 mg/kg/day; treat dehydration/electrolyte",
+      "Quinine 300 mg HS เฉพาะ refractory (short-term, caution)"
+    ],
+    "contraindications": [
+      "Quinine: G6PD deficiency, QT prolongation, thrombocytopenia, pregnancy",
+      "Magnesium: severe renal failure"
+    ],
+    "non_pharm": [
+      "Hydration, avoid overexertion, warm-up/stretch before exercise",
+      "Review diuretics/statin; screen neuropathy และ PAD"
+    ],
+    "red_flags": [
+      "Rhabdomyolysis (dark urine, CK >10x), weakness/atrophy, fasciculations → ER",
+      "Cramps + claudication, neuro deficit, electrolyte disorder → admit/refer",
+      "Admit: severe rhabdo/AKI, compartment syndrome"
+    ],
+    "pearls": [
+      "Quinine ไม่ใช่ first-line; เสี่ยง thrombocytopenia",
+      "ตะคริวกลางคืน: ยืดน่องก่อนนอน"
+    ],
+    "latest_update": "2026-12-07 · [Muscle cramps and muscle pain: considerations in diagnosis and treatment]. (Europe PMC, 2026)",
+    "latest_url": "https://europepmc.org/article/MED/43055318"
+  },
+  {
+    "id": "hyperk",
+    "category": "Acute/OPD",
+    "title_en": "Hyperkalemia",
+    "title_th": "ภาวะโพแทสเซียมในเลือดสูง",
+    "abbr": "HYPERK",
+    "updated": "2026-12-10",
+    "source": "KDIGO / AHA 2024",
+    "first_line_rx": [
+      "ECG changes (peaked T, wide QRS, sine wave) หรือ K ≥6.5 mEq/L: 10% Calcium gluconate 10-20 mL IV push over 2-5 min (ออกฤทธิ์ 1-3 min, อยู่ได้ 30-60 min; ไม่ลด K)",
+      "Shift K เข้าเซลล์: Regular Insulin 10 U IV + 50% Glucose 50 mL IV (ถ้าน้ำตาล <250 mg/dL); เสริม Salbutamol 10-20 mg nebulized",
+      "Metabolic acidosis ร่วมด้วย: 7.5% NaHCO3 50 mEq IV over 5-10 min",
+      "ขับ K ออก: Furosemide 40-80 mg IV (ถ้าไม่ขาดน้ำ/ยังมีปัสสาวะ), Sodium zirconium cyclosilicate 10 g PO TID หรือ SPS (Kalimate) 15-30 g PO/PR"
+    ],
+    "contraindications": [
+      "Calcium gluconate: ระวังใน digoxin toxicity (ให้ช้าๆ 20-30 min); ห้ามผสมกับ NaHCO3 ในสายเดียวกัน",
+      "SPS (Kalimate) + sorbitol: เสี่ยง colonic necrosis (เลี่ยงใน post-op / bowel obstruction)"
+    ],
+    "non_pharm": [
+      "ทำ 12-lead ECG ทันที, ติด continuous cardiac monitor, เปิด IV access",
+      "หยุดยาเพิ่ม K ทันที: ACEi/ARB, spironolactone, NSAIDs, KCl, TMP-SMX, beta-blocker",
+      "ตรวจซ้ำ serum K + glucose ทุก 1-2 ชม. หลังให้ insulin (ระวัง delayed hypoglycemia)"
+    ],
+    "red_flags": [
+      "Sine wave, wide QRS, bradycardia/AV block, K ≥6.5 mEq/L, หรือ oliguria/ESRD → ER resuscitation + consult Nephrology for emergent hemodialysis",
+      "Pseudohyperkalemia: hemolysis, tourniquet นาน, WBC/platelet สูงมาก — ตรวจซ้ำถ้า ECG ปกติและไม่มีสาเหตุ"
+    ],
+    "pearls": [
+      "Calcium ป้องกันหัวใจหยุดเต้นได้ทันทีแต่ไม่ลดค่า K ต้องตามด้วย Insulin/Salbutamol และยาขับ K เสมอ",
+      "ถ้า K ≥6.0 หลังให้ Calcium 10 นาทีแล้ว ECG ยังผิดปกติ ให้ซ้ำ 10% Calcium gluconate 10 mL ได้"
+    ],
+    "latest_update": "2026-12-10 · KDIGO / AHA Acute Hyperkalemia Management Protocol",
+    "latest_url": "https://europepmc.org/search?query=hyperkalemia+emergency+management+guideline"
+  },
+  {
+    "id": "hypok",
+    "category": "Acute/OPD",
+    "title_en": "Hypokalemia",
+    "title_th": "ภาวะโพแทสเซียมในเลือดต่ำ",
+    "abbr": "HYPOK",
+    "updated": "2026-12-10",
+    "source": "KDIGO / UpToDate",
+    "first_line_rx": [
+      "Mild-Moderate (K 2.5-3.4 mEq/L, ไม่มีอาการ/ECG ปกติ): KCl elixir 20-40 mEq PO q4-6h หรือ KCl tab (Add-K/Slow-K) 1.5-3 g/day แบ่งให้หลังอาหาร",
+      "Severe (K <2.5 mEq/L) หรือมี ECG changes/อ่อนแรง/กินไม่ได้: KCl 10-20 mEq ใน NSS 100 mL IV drip in 1 h (peripheral max ≤10-20 mEq/h, conc ≤40 mEq/L)",
+      "ตรวจและแก้ Hypomagnesemia ร่วมด้วยเสมอ: 50% MgSO4 2 g (4 mL) IV drip in 1-2 h (ถ้า Mg ต่ำ K จะไม่ขึ้น)"
+    ],
+    "contraindications": [
+      "ห้าม IV push KCl เด็ดขาด (ทำให้หัวใจหยุดเต้นทันที)",
+      "ห้ามผสม KCl ใน Dextrose solution ช่วงแรก (กระตุ้น insulin ดึง K เข้าเซลล์ทำให้ K ต่ำลงอีก)",
+      "ระวัง K overload ในผู้ป่วย oliguria/anuria หรือ severe CKD"
+    ],
+    "non_pharm": [
+      "ตรวจ 12-lead ECG (flattened T, U wave, ST depression, QT prolongation)",
+      "หาสาเหตุ: ท้องเสีย/อาเจียน, diuretics, thyrotoxic periodic paralysis (TPP พบบ่อยในชายไทย), RTA, hyperaldosteronism",
+      "ตรวจ serum Mg, VBG/electrolyte, urine K/Cr"
+    ],
+    "red_flags": [
+      "K <2.5 mEq/L, ascending paralysis / respiratory muscle weakness, arrhythmia (VT/VF/Torsades), หรือ digoxin toxicity → ER continuous ECG monitor + IV KCl",
+      "Thyrotoxic periodic paralysis (TPP): ตื่นมาขาอ่อนแรง 2 ข้าง + K ต่ำ — ให้ KCl ขนาดระวัง (≤10 mEq/h, max ~60-90 mEq/24h) + propranolol 40-80 mg PO ระวัง rebound hyperkalemia"
+    ],
+    "pearls": [
+      "K ลดลงทุก 0.3 mEq/L ≈ ร่างกายขาด K รวม ~100 mEq (แต่ใน TPP/shift ไม่ได้ขาดจริง ต้องระวัง rebound)",
+      "แก้ K ไม่ขึ้นสักที = 90% มี hypomagnesemia ซ่อนอยู่"
+    ],
+    "latest_update": "2026-12-10 · Potassium Disorders & Thyrotoxic Periodic Paralysis Practical Guide",
+    "latest_url": "https://europepmc.org/search?query=hypokalemia+management+guideline"
+  },
+  {
+    "id": "hypona",
+    "category": "Acute/OPD",
+    "title_en": "Hyponatremia",
+    "title_th": "ภาวะโซเดียมในเลือดต่ำ",
+    "abbr": "HYPONA",
+    "updated": "2026-12-10",
+    "source": "ESE / ESICM 2024",
+    "first_line_rx": [
+      "Severe symptoms (ชัก, ซึมมาก, อาเจียนพุ่ง, respiratory distress): 3% NaCl 100-150 mL IV over 10-20 min (ซ้ำได้ 1-2 ครั้งจนอาการดีขึ้นหรือ Na เพิ่ม 4-6 mEq/L)",
+      "Hypovolemic (ขาดน้ำ/ท้องเสีย/thiazide): 0.9% NSS IV rate ตาม volume status (ระวัง Na พุ่งเร็วเมื่อ volume เต็มและ ADH หยุดหลั่ง)",
+      "Euvolemic (SIADH): Fluid restriction <800-1000 mL/day + เพิ่ม salt/protein intake; พิจารณา oral urea หรือ NaCl tab + furosemide",
+      "Hypervolemic (CHF/Cirrhosis): Fluid restriction <1000 mL/day + loop diuretic + treat underlying"
+    ],
+    "contraindications": [
+      "ห้ามแก้ Na เร็วเกิน 6-8 mEq/L ใน 24 ชม. (เสี่ยง Osmotic Demyelination Syndrome: ODS; ในผู้เสี่ยงสูงเช่น alcoholism/malnutrition/hypoK ห้ามเกิน 4-6 mEq/L/24h)",
+      "ห้ามให้ 0.9% NSS ใน SIADH ที่ urine osm สูง (อาจทำให้ Na ยิ่งต่ำลง)"
+    ],
+    "non_pharm": [
+      "ประเมิน volume status + ส่ง Serum Osm, Urine Osm, Urine Na, TFT, morning cortisol (ตัด adrenal insufficiency/hypothyroidism)",
+      "หยุดยาที่กระตุ้น SIADH/hyponatremia: thiazide, SSRIs, carbamazepine, PPI, NSAIDs",
+      "เจาะติดตาม Serum Na ทุก 2-4 ชม. ใน 24 ชม. แรก"
+    ],
+    "red_flags": [
+      "Acute symptomatic hyponatremia (ชัก/coma/obtundation) → ให้ 3% NaCl ทันทีโดยไม่ต้องรอผล lab อื่น + admit ICU",
+      "Water diuresis (ปัสสาวะออก >100-150 mL/h และ Na พุ่งเร็วเกินเป้า) → ให้ D5W IV และ/หรือ Desmopressin (DDAVP) 2 mcg IV/SC เพื่อเบรก Na"
+    ],
+    "pearls": [
+      "กฎ 4-6 ในชั่วโมงแรก: เพิ่ม Na แค่ 4-6 mEq/L ก็ลด brain edema และหยุดอาการชักได้แล้ว",
+      "Thiazide-induced hyponatremia พบบ่อยมากในผู้สูงอายุไทย — เมื่อหยุดยาและให้ NSS น้ำจะออกมาก (aquaresis) ต้องเฝ้าระวัง Na พุ่งเกินเกณฑ์"
+    ],
+    "latest_update": "2026-12-10 · European Clinical Practice Guideline on Diagnosis & Treatment of Hyponatraemia",
+    "latest_url": "https://europepmc.org/search?query=hyponatremia+clinical+practice+guideline"
+  },
+  {
+    "id": "hyperna",
+    "category": "Acute/OPD",
+    "title_en": "Hypernatremia",
+    "title_th": "ภาวะโซเดียมในเลือดสูง",
+    "abbr": "HYPERNA",
+    "updated": "2026-12-10",
+    "source": "NEJM / UpToDate",
+    "first_line_rx": [
+      "ถ้ามี Hypovolemia / Shock ร่วมด้วย: ให้ 0.9% NSS IV resuscitate จน hemodynamic stable ก่อน แล้วค่อยเปลี่ยนเป็น hypotonic fluid",
+      "Free water deficit (L) = 0.5 (ชาย) หรือ 0.45 (หญิง/ผู้สูงอายุ) × BW (kg) × [(Na / 140) - 1]",
+      "ให้สารน้ำชดเชยทางปาก/NG tube (น้ำเปล่า) ดีที่สุดถ้าทำได้ หรือให้ D5W / 0.45% NaCl IV; ลด Na ไม่เกิน 8-10 mEq/L ใน 24 ชม. (≤0.5 mEq/L/h)"
+    ],
+    "contraindications": [
+      "ห้ามลด Na เร็วเกิน 10 mEq/L ใน 24 ชม. ใน chronic hypernatremia (>48 ชม.) เพราะเสี่ยง cerebral edema / ชัก",
+      "อย่าลืมบวก ongoing insensible loss (~30-50 mL/h) + urine/GI loss เพิ่มจากค่า free water deficit"
+    ],
+    "non_pharm": [
+      "แยกสาเหตุ: ขาดน้ำในผู้สูงอายุติดเตียง/ซึม, osmotic diuresis (hyperglycemia/mannitol), หรือ Diabetes Insipidus (urine osm <300, polyuria >3 L/day)",
+      "ตรวจ Serum Na, glucose, BUN/Cr, Urine Osm/Na; ติดตาม Na ทุก 4-6 ชม."
+    ],
+    "red_flags": [
+      "Na >160 mEq/L, ซึม/ชัก, shock/severe dehydration, หรือ central/nephrogenic DI → admit",
+      "Acute hypernatremia (<24 ชม. เช่น salt poisoning): สามารถลด Na ได้เร็วกว่า (1-2 mEq/L/h ในช่วงแรก)"
+    ],
+    "pearls": [
+      "0.9% NSS มี osmolarity ~308 mOsm/L — ถ้าให้ NSS อย่างเดียวในผู้ป่วยขาดน้ำบริสุทธิ์ Na จะไม่ลดลง (และอาจสูงขึ้นอีก)",
+      "ผู้สูงอายุติดเตียงที่บ้าน + ไข้/กินได้น้อย คือกลุ่มที่เจอ hypernatremia บ่อยที่สุดใน ER ไทย"
+    ],
+    "latest_update": "2026-12-10 · Hypernatremia Evaluation & Free Water Replacement Protocol",
+    "latest_url": "https://europepmc.org/search?query=hypernatremia+management+guideline"
+  },
+  {
+    "id": "ca_disorder",
+    "category": "Acute/OPD",
+    "title_en": "Hypercalcemia & Hypocalcemia",
+    "title_th": "ภาวะแคลเซียมในเลือดผิดปกติ",
+    "abbr": "CA",
+    "updated": "2026-12-10",
+    "source": "Endocrine Society 2024",
+    "first_line_rx": [
+      "Hypercalcemia (Corrected Ca >12-14 mg/dL): 0.9% NSS 200-300 mL/h IV hydration (เป้า urine output 100-150 mL/h) + Calcitonin 4 IU/kg IM/SC q12h (ออกฤทธิ์เร็ว 4-6 ชม.)",
+      "Hypercalcemia of malignancy / severe: Zoledronic acid 4 mg IV in 15 min (ปรับตาม CrCl) หรือ Denosumab 120 mg SC (ใช้ได้ใน eGFR ต่ำ)",
+      "Severe Hypocalcemia (tetany, ชัก, QT ยาว): 10% Calcium gluconate 10-20 mL (1-2 g) ใน D5W 50-100 mL IV drip in 10-20 min ตามด้วย continuous infusion 0.5-1.5 mg elemental Ca/kg/h",
+      "Mild Hypocalcemia: Calcium carbonate 1000-2000 mg elemental Ca/day PO + Calcitriol 0.25-0.5 mcg BID + แก้ Hypomagnesemia"
+    ],
+    "contraindications": [
+      "ห้ามให้ Furosemide ใน hypercalcemia จนกว่าจะ hydrate จน volume เต็ม (ทำให้ยิ่งขาดน้ำและ Ca สูงขึ้น)",
+      "Zoledronic acid: ห้ามใช้ถ้า CrCl <30-35 mL/min"
+    ],
+    "non_pharm": [
+      "คำนวณ Corrected Ca = Measured Ca + 0.8 × (4.0 - Albumin) หรือตรวจ ionized Ca",
+      "ตรวจ ECG (short QT ใน hyperCa; prolonged QT ใน hypoCa), PTH, 25-OH Vit D, Mg, Phos, Cr"
+    ],
+    "red_flags": [
+      "Corrected Ca >14 mg/dL, ซึม/สับสน, AKI, arrhythmia → admit IV hydration + calcitonin/bisphosphonate",
+      "Laryngospasm, seizure, Trousseau/Chvostek sign, QTc >500 ms → ER IV calcium gluconate"
+    ],
+    "pearls": [
+      "90% ของ hypercalcemia ใน OPD = Primary hyperparathyroidism; 90% ใน IPD = Malignancy",
+      "หลังผ่าตัด thyroid/parathyroid ให้เฝ้าระวัง hypocalcemia ใน 24-72 ชม. แรก"
+    ],
+    "latest_update": "2026-12-10 · Endocrine Society Clinical Practice Guideline on Hypercalcemia & Hypocalcemia",
+    "latest_url": "https://europepmc.org/search?query=hypercalcemia+hypocalcemia+guideline"
+  },
+  {
+    "id": "acs",
+    "category": "Acute/OPD",
+    "title_en": "Acute Coronary Syndrome (STEMI & NSTE-ACS)",
+    "title_th": "ภาวะกล้ามเนื้อหัวใจขาดเลือดเฉียบพลัน",
+    "abbr": "ACS",
+    "updated": "2026-12-10",
+    "source": "ESC 2023 / ACC-AHA",
+    "first_line_rx": [
+      "12-lead ECG ภายใน 10 นาที; ASA 162-325 mg เคี้ยวทันที + P2Y12 inhibitor: Ticagrelor 180 mg loading (หรือ Clopidogrel 300-600 mg; ใช้ 300 mg ถ้าให้ fibrinolytic)",
+      "STEMI: Primary PCI (FMC-to-wire ≤90-120 min); ถ้าส่งต่อไม่ทันใน 120 min → Fibrinolytic (Streptokinase 1.5 MU IV in 60 min หรือ Tenecteplase ตามน้ำหนัก) ภายใน 30 min",
+      "Anticoagulant: Enoxaparin 30 mg IV bolus ตามด้วย 1 mg/kg SC q12h (อายุ ≥75 ปี ไม่ต้อง bolus, ให้ 0.75 mg/kg SC q12h) หรือ UFH IV",
+      "High-intensity statin: Atorvastatin 80 mg PO ทันที; Nitroglycerin 0.4 mg SL (ถ้า SBP >90 และไม่ใช่ RV infarct)"
+    ],
+    "contraindications": [
+      "ห้ามให้ Nitrate/Morphine ใน Inferior STEMI ที่สงสัย RV infarction (V4R ST elevation) หรือเพิ่งใช้ PDE5 inhibitor (sildenafil <24h)",
+      "Fibrinolytic contraindications: ประวัติ ICH, ischemic stroke <3 mo, active bleeding, aortic dissection, severe uncontrolled HTN >180/110"
+    ],
+    "non_pharm": [
+      "ติด defibrillator pad พร้อมใช้, continuous ECG/SpO2, IV access 2 เส้น",
+      "ให้ O2 เฉพาะเมื่อ SpO2 <90% (หลีกเลี่ยง routine O2 ในคนปกติ)",
+      "ส่ง hs-Troponin (0h/1h หรือ 0h/2h), CBC, Cr, electrolyte, coagulogram"
+    ],
+    "red_flags": [
+      "ST elevation ≥2 contiguous leads หรือ new LBBB / posterior MI (V1-V3 ST depression) → activate Cath Lab / fast-track thrombolysis ทันที",
+      "Cardiogenic shock, pulmonary edema, refractory chest pain, VT/VF → ICU / emergent PCI"
+    ],
+    "pearls": [
+      "Time is muscle: ทุกนาทีที่ช้าใน STEMI เพิ่มอัตราตาย — อย่ามัวรอผล Troponin ถ้า ECG เข้าเกณฑ์ STEMI แล้ว",
+      "ในไทยโรงพยาบาลชุมชนให้เช็กเวลาเดินทางไป Cath lab ถ้า >120 นาที ให้ fibrinolytic ทันทีแล้วส่งต่อ (pharmacoinvasive)"
+    ],
+    "latest_update": "2026-12-10 · ESC Guidelines for the Management of Acute Coronary Syndromes",
+    "latest_url": "https://europepmc.org/search?query=acute+coronary+syndrome+ESC+guideline"
+  },
+  {
+    "id": "stroke",
+    "category": "Acute/OPD",
+    "title_en": "Acute Ischemic & Hemorrhagic Stroke",
+    "title_th": "โรคหลอดเลือดสมองเฉียบพลัน",
+    "abbr": "STROKE",
+    "updated": "2026-12-10",
+    "source": "AHA/ASA 2024 / Thai Stroke",
+    "first_line_rx": [
+      "เจาะ DTX ทันที (ตัด hypoglycemia) + Non-contrast CT brain ด่วนภายใน 25 นาที",
+      "Acute Ischemic Stroke (ไม่มีเลือดออก, onset ≤4.5 ชม.): Alteplase (rt-PA) 0.9 mg/kg (max 90 mg; 10% IV bolus in 1 min, 90% drip in 60 min) หรือ Tenecteplase 0.25 mg/kg IV bolus",
+      "คุม BP ก่อนให้ rt-PA ต้อง <185/110 mmHg (ใช้ Nicardipine 5 mg/h IV titrate หรือ Labetalol 10-20 mg IV) และหลังให้ rt-PA คุม <180/105 mmHg นาน 24 ชม.",
+      "ไม่ได้ให้ rt-PA (หลังตัด ICH แล้ว): ASA 160-325 mg PO; ถ้า minor stroke (NIHSS ≤3) หรือ high-risk TIA → DAPT (ASA + Clopidogrel 300 mg load then 75 mg OD) x 21 วัน"
+    ],
+    "contraindications": [
+      "ห้ามให้ ASA / Anticoagulant / rt-PA ก่อนได้ผล CT brain ตัดเลือดออกในสมอง",
+      "ห้ามลด BP เร็วใน ischemic stroke ที่ไม่ได้ให้ rt-PA เว้นแต่ BP ≥220/120 mmHg (ลดไม่เกิน 15% ใน 24 ชม. แรก)"
+    ],
+    "non_pharm": [
+      "ซักเวลา Last Known Well (LKW) ให้แม่นยำ, ประเมิน NIHSS, ตรวจ dysphagia screen ก่อนให้กินน้ำ/ยา",
+      "Intracerebral Hemorrhage (ICH): ลด SBP เป้า ~140 mmHg ภายใน 1 ชม. + reverse anticoagulant (Vit K / PCC / protamine)"
+    ],
+    "red_flags": [
+      "BEFAST positive + LKW ≤4.5 ชม. (หรือ ≤24 ชม. สำหรับ Large Vessel Occlusion mechanical thrombectomy) → Stroke Fast Track",
+      "ซึมลงเร็ว, anisocoria, Cushing triad, cerebellar hemorrhage >3 cm → consult Neurosurgery ด่วน"
+    ],
+    "pearls": [
+      "เจาะ DTX ก่อนเสมอ: น้ำตาลต่ำเลียนแบบ stroke ได้เหมือนทุกประการ",
+      "ถ้าได้ rt-PA ห้ามใส่ NG tube / Foley catheter / arterial puncture ใน 24 ชม. แรกถ้าไม่จำเป็นจริงๆ"
+    ],
+    "latest_update": "2026-12-10 · AHA/ASA Acute Ischemic Stroke & ICH Management Guidelines",
+    "latest_url": "https://europepmc.org/search?query=acute+ischemic+stroke+thrombolysis+guideline"
+  },
+  {
+    "id": "sepsis",
+    "category": "Acute/OPD",
+    "title_en": "Sepsis & Septic Shock",
+    "title_th": "ภาวะติดเชื้อในกระแสเลือดและช็อก",
+    "abbr": "SEPSIS",
+    "updated": "2026-12-10",
+    "source": "Surviving Sepsis 2021/2024",
+    "first_line_rx": [
+      "Hour-1 Bundle: เจาะ Serum Lactate + Hemoculture 2 ขวด (ก่อนให้ยาฆ่าเชื้อ แต่ห้ามช้าเกิน 45 นาที)",
+      "Broad-spectrum IV antibiotics ภายใน 1 ชม. (Septic shock) หรือ 3 ชม. (Sepsis without shock): เช่น Ceftriaxone 2 g IV, Piperacillin-Tazobactam 4.5 g IV, หรือ Meropenem 1 g IV ตามแหล่งติดเชื้อ",
+      "Septic shock / Lactate ≥4 mmol/L: Crystalloid (RLS หรือ 0.9% NSS) 30 mL/kg IV ภายใน 3 ชม. แรก แล้วประเมิน fluid responsiveness",
+      "MAP <65 mmHg หลังให้สารน้ำ: เริ่ม Norepinephrine IV infusion (เป้า MAP ≥65 mmHg); ถ้ายังต่ำเสริม Vasopressin 0.03 U/min + Hydrocortisone 50 mg IV q6h"
+    ],
+    "contraindications": [
+      "หลีกเลี่ยง starch/gelatin colloids (เพิ่มความเสี่ยง AKI/เสียชีวิต)",
+      "ระวัง fluid overload ในผู้ป่วย HFrEF, ESRD, ARDS — ประเมิน IVC/lung ultrasound/passive leg raise หลัง bolus"
+    ],
+    "non_pharm": [
+      "Source control ภายใน 6-12 ชม.: ระบายหนอง, ถอดสายสวนที่ติดเชื้อ, ผ่าตัด debridement (necrotizing fasciitis)",
+      "บันทึก hourly urine output (เป้า ≥0.5 mL/kg/h) และเจาะซ้ำ Lactate ใน 2-4 ชม."
+    ],
+    "red_flags": [
+      "qSOFA ≥2 (RR ≥22, SBP ≤100, altered mentation), Lactate >2 mmol/L, mottling skin, oliguria → Admit ICU / High-dependency",
+      "Necrotizing fasciitis (ปวดรุนแรงเกินรอยโรค, ตุ่มน้ำคล้ำ, crepitus — พบบ่อยในไทยช่วงหน้าฝน/ลุยน้ำ) → IV ATB + consult Surgery ผ่าตัดด่วน"
+    ],
+    "pearls": [
+      "ในไทยอย่าลืมนึกถึง Melioidosis (B. pseudomallei) ในผู้ป่วยเบาหวาน/CKD ที่มี sepsis/pneumonia/liver-splenic abscess → ใช้ Ceftazidime 2 g IV q8h หรือ Meropenem",
+      "เริ่ม Norepinephrine ผ่าน peripheral IV ขนาดใหญ่ชั่วคราวได้ทันที ไม่ต้องรอใส่ Central line"
+    ],
+    "latest_update": "2026-12-10 · Surviving Sepsis Campaign International Guidelines",
+    "latest_url": "https://europepmc.org/search?query=surviving+sepsis+campaign+guideline"
+  },
+  {
+    "id": "dengue",
+    "category": "Acute/OPD",
+    "title_en": "Dengue Fever / DHF / DSS",
+    "title_th": "โรคไข้เลือดออกเดงกี",
+    "abbr": "DENGUE",
+    "updated": "2026-12-10",
+    "source": "WHO / กรมการแพทย์ ไทย",
+    "first_line_rx": [
+      "ลดไข้: Paracetamol 10-15 mg/kg/dose (max 500-1000 mg) q6h; เช็ดตัวลดไข้",
+      "OPD (ไม่มี warning signs, กินได้): ORS จิบบ่อยๆ นัดติดตาม CBC + Hct ทุกวันโดยเฉพาะวันที่ 3-6 (ช่วงไข้ลง = Critical phase)",
+      "DHF (มี plasma leakage / warning signs, กินไม่ได้): 0.9% NSS หรือ RLS IV เริ่ม 5-7 mL/kg/h x 1-2h → ลดเป็น 3-5 mL/kg/h → 2-3 mL/kg/h ปรับตาม Hct และ urine output (0.5 mL/kg/h)",
+      "Dengue Shock Syndrome (narrow pulse pressure ≤20 mmHg หรือ hypotension): 0.9% NSS / RLS 10-20 mL/kg IV bolus in 15-30 min; ถ้าไม่ดีขึ้นพิจารณา colloid (Dextran/Albumin) หรือ PRC/FWB ถ้า Hct ลดลง"
+    ],
+    "contraindications": [
+      "ห้ามให้ NSAIDs (Ibuprofen, Mefenamic acid, Diclofenac), Aspirin, และ Steroids เด็ดขาด (เสี่ยง GI bleed รุนแรงและ Reye syndrome)",
+      "ห้ามฉีดยาเข้ากล้าม (IM injection)"
+    ],
+    "non_pharm": [
+      "สังเกต Warning signs: ปวดท้องใต้ชายโครงขวา, อาเจียนตลอด, เลือดออกตามไรฟัน/กำเดา, ซึม/กระสับกระส่าย, ตับโต >2 cm, Hct สูงขึ้นพร้อม Platelet ลดเร็ว",
+      "นับจำนวนปัสสาวะและสีอุจจาระ (melena)"
+    ],
+    "red_flags": [
+      "ไข้เริ่มลงวันที่ 3-5 แต่ผู้ป่วยกลับซึมลง มือเท้าเย็น ชีพจรเบาเร็ว pulse pressure ≤20 mmHg → เข้าสู่ Dengue Shock Syndrome ต้องให้ IV fluid ทันที",
+      "Hct ลดลงอย่างรวดเร็วหลังให้สารน้ำแต่ยังช็อก → สงสัย concealed internal bleeding (GI bleed) ให้เตรียม PRC/FWB ด่วน"
+    ],
+    "pearls": [
+      "ช่วงอันตรายที่สุดของไข้เลือดออกคือ วันที่ไข้ลง (Defervescence) ไม่ใช่ช่วงไข้สูง",
+      "ไม่ให้ Platelet transfusion แบบป้องกันถ้าไม่มีเลือดออกรุนแรง (แม้เกล็ดเลือด <10,000-20,000)"
+    ],
+    "latest_update": "2026-12-10 · แนวทางการวินิจฉัยและรักษาโรคไข้เลือดออกเดงกี กรมการแพทย์",
+    "latest_url": "https://europepmc.org/search?query=dengue+hemorrhagic+fever+management+guideline"
+  },
+  {
+    "id": "adhf",
+    "category": "Acute/OPD",
+    "title_en": "Acute Decompensated Heart Failure",
+    "title_th": "ภาวะหัวใจล้มเหลวเฉียบพลัน",
+    "abbr": "ADHF",
+    "updated": "2026-12-10",
+    "source": "ESC 2023 / ACC-AHA",
+    "first_line_rx": [
+      "Wet & Warm (น้ำเกิน, ความดันปกติ/สูง): Furosemide 20-40 mg IV bolus (หรือ 1-2.5 เท่าของขนาดยาเดิมที่กินอยู่) ประเมิน urine output ใน 2 ชม. (เป้า >100-150 mL/h)",
+      "Hypertensive acute pulmonary edema (SBP >140-160 mmHg): ให้ IV Nitroglycerin infusion (เริ่ม 10-20 mcg/min titrate) ร่วมกับ Furosemide IV และ NIV (BiPAP/CPAP)",
+      "Chronic HFrEF GDMT (4 Pillars เมื่อ stable): ARNI (sacubitril/valsartan) หรือ ACEi/ARB + Beta-blocker + MRA (spironolactone) + SGLT2i (empagliflozin/dapagliflozin)"
+    ],
+    "contraindications": [
+      "ห้ามให้ Nitrate ในผู้ป่วยที่ SBP <90 mmHg, severe aortic stenosis, หรือเพิ่งใช้ PDE5 inhibitor",
+      "ไม่เริ่ม/เพิ่มขนาด Beta-blocker ขณะกำลังมีภาวะ pulmonary edema หรือ cardiogenic shock (แต่ถ้ากินอยู่เดิมและไม่ช็อกให้คงไว้หรือลดครึ่งหนึ่ง)"
+    ],
+    "non_pharm": [
+      "จัดท่านั่งศีรษะสูง (Fowler position), ให้ O2 ถ้า SpO2 <90%, พิจารณา NIV (CPAP/BiPAP) เร็วถ้าหายใจเหนื่อยหอบมาก",
+      "หาตัวกระตุ้น (CHAMPIT): ACS, HTN emergency, Arrhythmia (AF), Mechanical cause, PE, Infection, Tamponade / ขาดยา/กินเค็ม",
+      "ชั่งน้ำหนักทุกวัน, จำกัดน้ำ <1.5 L/day และเกลือ <2 g/day"
+    ],
+    "red_flags": [
+      "Wet & Cold (มือเท้าเย็น, narrow pulse pressure, SBP <90, lactate สูง, oliguria) → Cardiogenic shock; พิจารณา Dobutamine / Norepinephrine + ICU",
+      "SpO2 <90% ไม่ดีขึ้นหลัง O2/NIV, ซึม/อ่อนแรง → Intubation"
+    ],
+    "pearls": [
+      "ประเมินความสำเร็จของ Furosemide IV ใน 2 ชม. แรก: ถ้าปัสสาวะออก <100-150 mL/h ให้เพิ่มขนาด Furosemide เป็น 2 เท่าทันที ไม่ต้องรอถึงวันรุ่งขึ้น",
+      "SGLT2i (Empagliflozin/Dapagliflozin) เริ่มได้ตั้งแต่ก่อนจำหน่ายออกจากโรงพยาบาลและใช้ได้ทั้ง HFrEF และ HFpEF"
+    ],
+    "latest_update": "2026-12-10 · ESC Guidelines for Acute and Chronic Heart Failure",
+    "latest_url": "https://europepmc.org/search?query=acute+decompensated+heart+failure+guideline"
+  },
+  {
+    "id": "af_svt",
+    "category": "Acute/OPD",
+    "title_en": "Atrial Fibrillation & SVT",
+    "title_th": "ภาวะหัวใจเต้นผิดจังหวะ AF และ SVT",
+    "abbr": "AF",
+    "updated": "2026-12-10",
+    "source": "ESC 2024 / ACC-AHA",
+    "first_line_rx": [
+      "Unstable (hypotension, chest pain, pulmonary edema, altered mentation): Synchronized cardioversion ทันที (AF 120-200 J biphasic; SVT 50-100 J)",
+      "Stable SVT (narrow regular): Modified Valsalva maneuver → Adenosine 6 mg rapid IV push + 20 mL NSS flush (ถ้าไม่หายให้ 12 mg และ 12 mg)",
+      "Stable AF Rate Control (LVEF ≥40%): Metoprolol 2.5-5 mg IV q5min (max 15 mg) หรือ Diltiazem 0.25 mg/kg IV over 2 min; กินระยะยาว: Bisoprolol 2.5-10 mg OD หรือ Diltiazem",
+      "AF with HFrEF (LVEF <40%): Amiodarone 150 mg IV over 10 min then 1 mg/min (หรือ Digoxin IV); เลี่ยง non-DHP CCB (diltiazem/verapamil)"
+    ],
+    "contraindications": [
+      "ห้ามให้ AV nodal blockers (Adenosine, Beta-blocker, CCB, Digoxin, Amiodarone) ใน Pre-excited AF (WPW + irregular wide-complex tachycardia) → เสี่ยง VF; ใช้ Procainamide หรือ Cardioversion",
+      "ห้ามทำ Cardioversion ใน AF ที่เป็น >48 ชม. (หรือไม่ทราบเวลา) โดยไม่มี anticoagulation ≥3 สัปดาห์หรือ TEE ตัด thrombus เว้นแต่ hemodynamically unstable"
+    ],
+    "non_pharm": [
+      "ประเมิน CHA2DS2-VA score (≥2 ในชาย/หญิง แนะนำ DOAC เช่น Apixaban/Rivaroxaban/Dabigatran; ถ้า mechanical valve หรือ moderate-severe MS ใช้ Warfarin)",
+      "ตรวจหาสาเหตุ: Hyperthyroidism (TFT), electrolyte (K, Mg), infection, alcohol (holiday heart)"
+    ],
+    "red_flags": [
+      "HR >150/min ร่วมกับ SBP <90, เจ็บหน้าอก, น้ำท่วมปอด, หรือซึม → Synchronized cardioversion ทันที",
+      "Irregular wide-complex tachycardia → สงสัย AF with WPW หรือ polymorphic VT"
+    ],
+    "pearls": [
+      "Modified Valsalva maneuver (เป่าไซริงค์ 10 mL นาน 15 วินาทีแล้วนอนราบยกขา 45° ทันที) เพิ่มอัตราหายของ SVT จาก ~17% เป็น >40% โดยไม่ต้องใช้ยา",
+      "ใน AF เป้าหมาย rate control เริ่มต้นในผู้ป่วยทั่วไปคือ resting HR <110 bpm (lenient control)"
+    ],
+    "latest_update": "2026-12-10 · ESC Guidelines for the Management of Atrial Fibrillation",
+    "latest_url": "https://europepmc.org/search?query=atrial+fibrillation+ESC+guideline"
+  },
+  {
+    "id": "copd",
+    "category": "Acute/OPD",
+    "title_en": "COPD Exacerbation",
+    "title_th": "โรคปอดอุดกั้นเรื้อรังกำเริบเฉียบพลัน",
+    "abbr": "COPD",
+    "updated": "2026-12-10",
+    "source": "GOLD 2025",
+    "first_line_rx": [
+      "Controlled O2 therapy: Venturi mask หรือ nasal cannula เป้าหมาย SpO2 88-92% เท่านั้น",
+      "Bronchodilator: Salbutamol 2.5 mg + Ipratropium 0.5 mg nebulized q20min x 3 doses (ใช้ air-driven nebulizer แล้วค่อยเสริม O2 cannula เพื่อกัน CO2 retention)",
+      "Systemic steroid: Prednisolone 40 mg PO OD x 5 วัน (หรือ Hydrocortisone 100 mg IV q6-8h ถ้ากินไม่ได้)",
+      "Antibiotic (ถ้ามี increased sputum purulence + dyspnea/volume หรือใช้เครื่องช่วยหายใจ): Amoxicillin-clavulanate 875/125 mg BID, Doxycycline 100 mg BID, หรือ Azithromycin 500 mg OD x 5 วัน"
+    ],
+    "contraindications": [
+      "ห้ามเปิด O2 flow สูง (เช่น non-rebreather 10-15 L/min) โดยไม่จำเป็น (ทำให้เกิด hypercapnic respiratory acidosis / CO2 narcosis)",
+      "หลีกเลี่ยง sedatives/opioids ในผู้ป่วย COPD exacerbation"
+    ],
+    "non_pharm": [
+      "Non-invasive ventilation (BiPAP): พิจารณาเร็วถ้า pH <7.35 และ PaCO2 >45 mmHg, หายใจเหนื่อยใช้กล้ามเนื้อช่วยหายใจมาก",
+      "ก่อนกลับบ้าน: ทบทวนเทคนิคพ่นยา (LABA+LAMA ± ICS), แนะนำเลิกบุหรี่, ฉีดวัคซีนไข้หวัดใหญ่/ปอดอักเสบ"
+    ],
+    "red_flags": [
+      "ซึมลง (CO2 narcosis), respiratory acidosis pH <7.25-7.30, hemodynamic instability, หรือไม่ตอบสนองต่อ BiPAP → Endotracheal intubation + ICU",
+      "เจ็บหน้าอกแปลบข้างเดียว + เสียงปอดหาย → ตัด secondary spontaneous pneumothorax ด้วย CXR/POCUS"
+    ],
+    "pearls": [
+      "Steroid ใน COPD exacerbation ให้แค่ 5 วันได้ผลเท่ากับ 14 วันและลดผลข้างเคียง",
+      "ยาพ่นระยะยาวหลักของ COPD คือ LABA + LAMA (ไม่ใช่ ICS เดี่ยวเหมือน Asthma)"
+    ],
+    "latest_update": "2026-12-10 · GOLD Global Strategy for Prevention, Diagnosis and Management of COPD",
+    "latest_url": "https://europepmc.org/search?query=COPD+exacerbation+GOLD+guideline"
+  },
+  {
+    "id": "cap",
+    "category": "Acute/OPD",
+    "title_en": "Community-Acquired Pneumonia",
+    "title_th": "โรคปอดอักเสบชุมชน",
+    "abbr": "CAP",
+    "updated": "2026-12-10",
+    "source": "ATS/IDSA / สมาคมอุรเวชช์ฯ",
+    "first_line_rx": [
+      "OPD แข็งแรงดี (CURB-65 = 0-1): Amoxicillin 1 g PO TID หรือ Doxycycline 100 mg PO BID x 5 วัน (หรือ Azithromycin 500 mg day 1 then 250 mg OD x 4 วัน)",
+      "OPD มีโรคร่วม (DM, CKD, COPD, โรคหัวใจ, อายุมาก): Amoxicillin-clavulanate 875/125 mg PO BID + Azithromycin 500 mg OD (หรือ Levofloxacin 750 mg PO OD) x 5 วัน",
+      "IPD Non-severe: Ceftriaxone 2 g IV OD + Azithromycin 500 mg PO/IV OD (หรือ Levofloxacin 750 mg IV/PO OD)",
+      "Severe CAP (ICU): Ceftriaxone 2 g IV OD + Azithromycin 500 mg IV OD (พิจารณาเพิ่ม Ceftazidime/Meropenem ถ้าสงสัย Melioidosis หรือ Pseudomonas)"
+    ],
+    "contraindications": [
+      "Fluoroquinolone (Levofloxacin): ระวังในผู้สูงอายุ (tendon rupture, aortic aneurysm, delirium, QT prolongation) และห้ามใช้เป็น empirical ถ้าสงสัย TB (จะทำให้วินิจฉัย TB ล่าช้า)",
+      "Macrolides: ระวัง QT prolongation เมื่อใช้ร่วมกับยาอื่น"
+    ],
+    "non_pharm": [
+      "ประเมินความรุนแรงด้วย CURB-65 (Confusion, BUN >20 mg/dL, RR ≥30, BP <90/60, อายุ ≥65 ปี) และวัด SpO2 ทุกราย",
+      "ส่ง CXR, CBC, BUN/Cr, electrolyte; ถ้า admit ส่ง sputum Gram stain/C&S + hemoculture"
+    ],
+    "red_flags": [
+      "CURB-65 ≥2, SpO2 <92%, multilobar infiltrates, pleural effusion, หรือ sepsis → Admit; CURB-65 ≥3 หรือต้องใช้ vasopressor/ventilator → ICU",
+      "ไอเรื้อรัง ≥2 สัปดาห์, ไข้ต่ำๆ ตอนเย็น, น้ำหนักลด, upper lobe cavitation → ส่ง sputum AFB / GeneXpert ตัดวัณโรคปอด (TB)"
+    ],
+    "pearls": [
+      "ในไทยผู้ป่วยปอดอักเสบรุนแรงที่เป็นเบาหวาน/ทำงานลุยดินลุยน้ำ ต้องนึกถึง Melioidosis เสมอ (Ceftriaxone เอาไม่อยู่ ต้องใช้ Ceftazidime หรือ Meropenem)",
+      "ให้ยาฆ่าเชื้อสั้นเพียง 5 วันก็เพียงพอหากไข้ลงและอาการคงที่อย่างน้อย 48-72 ชม."
+    ],
+    "latest_update": "2026-12-10 · ATS/IDSA Community-Acquired Pneumonia Clinical Practice Guideline",
+    "latest_url": "https://europepmc.org/search?query=community+acquired+pneumonia+guideline"
+  },
+  {
+    "id": "status_epilepticus",
+    "category": "Acute/OPD",
+    "title_en": "Status Epilepticus",
+    "title_th": "ภาวะชักต่อเนื่อง",
+    "abbr": "SE",
+    "updated": "2026-12-10",
+    "source": "AES / Neurocritical Care",
+    "first_line_rx": [
+      "0-5 นาที (Stabilization): Airway/O2, ตะแคงหน้า, เจาะ DTX ทันที (ถ้าน้ำตาล <60 ให้ 50% Glucose 50 mL IV + Thiamine 100 mg IV)",
+      "5-20 นาที (First-line Benzodiazepine): Diazepam 10 mg IV push (0.15-0.2 mg/kg, ซ้ำได้ 1 ครั้งใน 5 นาที) หรือ Midazolam 10 mg IM (ถ้ายังไม่มี IV; 5 mg ถ้าน้ำหนัก 13-40 kg)",
+      "20-40 นาที (Second-line Anti-seizure — เลือก 1 ตัว): Levetiracetam 60 mg/kg IV (max 4500 mg) over 10-15 min, หรือ Valproate 40 mg/kg IV (max 3000 mg) over 10 min, หรือ Phenytoin 20 mg/kg IV (rate ≤50 mg/min, ผสมใน NSS เท่านั้น)",
+      "40+ นาที (Refractory SE): Intubation + Continuous IV anesthetic (Midazolam, Propofol, หรือ Ketamine infusion) + ICU"
+    ],
+    "contraindications": [
+      "Phenytoin: ห้ามผสมใน Dextrose (ตกตะกอนทันที), ห้ามฉีดเร็วเกิน 50 mg/min (เสี่ยง hypotension/arrhythmia), เลี่ยงในชักจากพิษยา/alcohol withdrawal",
+      "Valproate: เลี่ยงในหญิงวัยเจริญพันธุ์/ตั้งครรภ์, โรคตับรุนแรง, mitochondrial disease"
+    ],
+    "non_pharm": [
+      "ห้ามงัดปากหรือเอาช้อน/นิ้วใส่ปากขณะชัก",
+      "ส่งตรวจ DTX, Electrolyte (Na, Ca, Mg), CBC, BUN/Cr, LFT, drug level / tox screen, CT brain"
+    ],
+    "red_flags": [
+      "ชักนาน ≥5 นาที หรือชักซ้ำโดยไม่ฟื้นสติระหว่างครั้ง → รักษาแบบ Status Epilepticus ทันที (อย่ารอครบ 30 นาที)",
+      "ชักร่วมกับไข้สูง/คอแข็ง → สงสัย Meningitis/Encephalitis ให้ Ceftriaxone 2 g + Acyclovir IV หลังเจาะเลือด"
+    ],
+    "pearls": [
+      "Levetiracetam (60 mg/kg, max 4.5 g) เป็นตัวเลือก second-line ที่ปลอดภัยและให้ได้เร็วที่สุดใน ER (ไม่กดความดัน ไม่ตีกับยาอื่น)",
+      "สาเหตุที่พบบ่อยที่สุดในผู้ป่วยโรคลมชักเดิมคือ ขาดยา หรือ อดนอน/ติดเชื้อ และในผู้ป่วยใหม่คือ hyponatremia, hypoglycemia, alcohol withdrawal, stroke"
+    ],
+    "latest_update": "2026-12-10 · American Epilepsy Society Guideline on Treatment of Convulsive Status Epilepticus",
+    "latest_url": "https://europepmc.org/search?query=status+epilepticus+guideline"
+  },
+  {
+    "id": "uti_pyelo",
+    "category": "Acute/OPD",
+    "title_en": "Acute Pyelonephritis & Uncomplicated UTI",
+    "title_th": "กรวยไตอักเสบเฉียบพลันและกระเพาะปัสสาวะอักเสบ",
+    "abbr": "UTI",
+    "updated": "2026-12-10",
+    "source": "IDSA / EAU 2024",
+    "first_line_rx": [
+      "Uncomplicated Cystitis (หญิง): Nitrofurantoin 100 mg PO BID x 5 วัน หรือ Fosfomycin 3 g PO single dose (หรือ Cefixime 400 mg OD / TMP-SMX 160/800 mg BID x 3 วัน)",
+      "OPD Acute Pyelonephritis (ไม่ซึม/กินได้/ไม่ตั้งครรภ์): Ceftriaxone 1 g IV 1 dose ก่อนกลับบ้าน แล้วต่อด้วย Ciprofloxacin 500 mg PO BID x 7 วัน หรือ Levofloxacin 750 mg OD x 5 วัน (หรือ Cefixime 400 mg OD x 7-10 วัน)",
+      "IPD Acute Pyelonephritis: Ceftriaxone 1-2 g IV q24h; ถ้ามีประวัติ ESBL / septic shock ให้ Ertapenem 1 g IV q24h หรือ Meropenem 1 g IV q8h"
+    ],
+    "contraindications": [
+      "Nitrofurantoin: ห้ามใช้ใน Pyelonephritis (เนื้อเยื่อไตได้ยาไม่ถึง) และห้ามใช้ถ้า CrCl <30 mL/min",
+      "Fluoroquinolones & TMP-SMX: ห้ามใช้ในหญิงตั้งครรภ์"
+    ],
+    "non_pharm": [
+      "ส่ง UA + Urine culture (ก่อนให้ยาฆ่าเชื้อเสมอใน Pyelonephritis / complicated UTI / ชาย / ตั้งครรภ์)",
+      "ดื่มน้ำให้เพียงพอ ตรวจ CVA tenderness และตัดนิ่วอุดกั้นทางเดินปัสสาวะด้วย KUB ultrasound/CT ถ้าไข้ไม่ลงใน 48-72 ชม."
+    ],
+    "red_flags": [
+      "Obstructive pyelonephritis (กรวยไตอักเสบร่วมกับนิ่วอุดกั้นท่อไต) → ภาวะฉุกเฉินทางศัลยกรรมทางเดินปัสสาวะ ต้องให้ IV ATB + ระบายน้ำปัสสาวะด่วน (PCN / DJ stent)",
+      "หญิงตั้งครรภ์, sepsis, อาเจียนกินไม่ได้, หรือผู้สูงอายุ/เบาหวานคุมไม่ได้ → Admit IV antibiotics"
+    ],
+    "pearls": [
+      "Asymptomatic bacteriuria ไม่ต้องให้ยาฆ่าเชื้อ ยกเว้น 2 กลุ่ม: หญิงตั้งครรภ์ และผู้ที่กำลังจะทำหัตถการทางเดินปัสสาวะที่มีเลือดออก",
+      "ในไทยเชื้อ E. coli ดื้อต่อ Ciprofloxacin/TMP-SMX ค่อนข้างสูง ใน Pyelonephritis จึงควรฉีด Ceftriaxone 1 g IV นำก่อน 1 เข็มเสมอ"
+    ],
+    "latest_update": "2026-12-10 · EAU Guidelines on Urological Infections",
+    "latest_url": "https://europepmc.org/search?query=acute+pyelonephritis+UTI+guideline"
+  },
+  {
+    "id": "lepto_scrub",
+    "category": "Acute/OPD",
+    "title_en": "Leptospirosis & Scrub Typhus",
+    "title_th": "โรคฉี่หนูและไข้รากสาดใหญ่",
+    "abbr": "LEPTO",
+    "updated": "2026-12-10",
+    "source": "กรมควบคุมโรค / WHO",
+    "first_line_rx": [
+      "Mild / OPD (กินได้, ไม่มี organ failure): Doxycycline 100 mg PO BID x 7 วัน (ครอบคลุมทั้ง Leptospirosis และ Scrub typhus ได้พร้อมกัน)",
+      "หญิงตั้งครรภ์ / เด็ก <8 ปี: Azithromycin 500 mg PO OD x 3-5 วัน (เด็ก 10 mg/kg/day) หรือ Amoxicillin 500 mg PO TID x 7 วัน",
+      "Severe Leptospirosis (Weil disease — เหลือง, ไตวาย, ไอเป็นเลือด): Ceftriaxone 1-2 g IV OD หรือ Penicillin G 1.5 MU IV q6h x 7 วัน (ถ้าสงสัย co-infection ให้บวก Doxycycline/Azithromycin)"
+    ],
+    "contraindications": [
+      "Doxycycline: ห้ามใช้ในหญิงตั้งครรภ์และให้นมบุตร; กินพร้อมน้ำมากๆ และอย่านอนราบภายใน 30 นาที (ป้องกัน pill esophagitis)"
+    ],
+    "non_pharm": [
+      "ซักประวัติลุยน้ำย่ำโคลน/ทำนา/เดินป่า ใน 1-2 สัปดาห์ที่ผ่านมา",
+      "ตรวจร่างกายหา Conjunctival suffusion (ตาแดงไม่มีขี้ตา — เด่นในฉี่หนู), Calf tenderness (ปวดน่อง), และ Eschar (แผลบุหรี่จี้ตามรักแร้/ขาหนีบ — จำเพาะกับ Scrub typhus)",
+      "ส่ง CBC, BUN/Cr, LFT, UA, CXR, Rapid test / PCR / IgM"
+    ],
+    "red_flags": [
+      "ไอเป็นเลือด / หอบเหนื่อย (Pulmonary hemorrhage — สาเหตุการตายอันดับ 1 ของฉี่หนูในไทย), ตาเหลืองตัวเหลือง + Cr สูง (Weil disease), หรือช็อก → Admit ICU ทันที",
+      "ระวัง Jarisch-Herxheimer reaction (ไข้พุ่ง หนาวสั่น ความดันตก) ใน 2-6 ชม. หลังให้ยาฆ่าเชื้อเข็มแรก"
+    ],
+    "pearls": [
+      "ไข้เฉียบพลัน + ปวดหัว + ปวดน่อง + ตาแดงไม่มีขี้ตา หลังลุยน้ำ = รักษา Leptospirosis ไปเลยไม่ต้องรอผล serology (ผล IgM มักขึ้นหลังวันที่ 5-7)",
+      "Doxycycline 100 mg BID เป็น empirical ที่คุ้มที่สุดในผู้ป่วยไข้เฉียบพลันไม่ทราบสาเหตุในชนบทไทย (หลังตัดไข้เลือดออกแล้ว)"
+    ],
+    "latest_update": "2026-12-10 · แนวทางเวชปฏิบัติโรคเลปโตสไปโรซิสและสครับไทฟัส ประเทศไทย",
+    "latest_url": "https://europepmc.org/search?query=leptospirosis+scrub+typhus+treatment+guideline"
+  },
+  {
+    "id": "ugib",
+    "category": "Acute/OPD",
+    "title_en": "Acute Upper GI Bleeding",
+    "title_th": "ภาวะเลือดออกในทางเดินอาหารส่วนบน",
+    "abbr": "UGIB",
+    "updated": "2026-12-10",
+    "source": "ACG / ESGE 2024",
+    "first_line_rx": [
+      "Resuscitation ก่อน: เปิด IV เบอร์ใหญ่ (16G-18G) 2 เส้น, ให้ Crystalloid (RLS/NSS) พยุงความดัน, จอง PRC / FFP / Platelet",
+      "Restrictive transfusion: ให้ PRC เมื่อ Hb <7 g/dL (หรือ <8 g/dL ถ้ามี CAD/active massive bleeding)",
+      "Non-variceal UGIB: Omeprazole หรือ Pantoprazole 80 mg IV bolus ตามด้วย 8 mg/h continuous infusion (หรือ 40 mg IV BID)",
+      "Suspected Variceal bleeding (ตับแข็ง/ม้ามโต): Octreotide 50 mcg IV bolus then 50 mcg/h infusion + Ceftriaxone 1 g IV OD x 5-7 วัน (ป้องกัน SBP/infection)"
+    ],
+    "contraindications": [
+      "หลีกเลี่ยงการให้สารน้ำมากเกินไปใน Variceal bleeding (เพิ่ม portal pressure ทำให้เลือดออกซ้ำ; เป้า Hb ~7-8 g/dL และ SBP ~90-100 mmHg)",
+      "หยุด NSAIDs, ASA, antiplatelet, anticoagulant (พิจารณา reverse coagulopathy ถ้าจำเป็น)"
+    ],
+    "non_pharm": [
+      "NPO เตรียมส่องกล้อง (EGD ภายใน 24 ชม. ใน non-variceal และภายใน 12 ชม. ใน variceal)",
+      "คำนวณ Glasgow-Blatchford Score (GBS): ถ้า GBS = 0-1 และ vital signs ปกติมาก อาจพิจารณา OPD scope ได้"
+    ],
+    "red_flags": [
+      "อาเจียนเป็นเลือดสด, ถ่ายดำ/แดงจำนวนมาก, SBP <90 หรือ HR >100, postural hypotension, Hb ลดเร็ว → Admit + consult GI ทำ EGD ด่วน",
+      "อาเจียนพุ่งไม่หยุดหรือซึม → Intubation ป้องกัน aspiration ก่อนส่องกล้อง"
+    ],
+    "pearls": [
+      "ในผู้ป่วยตับแข็งที่มี UGIB การให้ Ceftriaxone 1 g IV OD ช่วยลดอัตราการเสียชีวิตและการเกิดเลือดออกซ้ำได้ชัดเจน",
+      "BUN สูงโดด (BUN/Cr ratio >30) ในขณะที่ Cr ปกติ เป็นตัวช่วยชี้ว่าเลือดออกจากทางเดินอาหารส่วนบน"
+    ],
+    "latest_update": "2026-12-10 · ACG & ESGE Guidelines on Upper Gastrointestinal Bleeding",
+    "latest_url": "https://europepmc.org/search?query=upper+gastrointestinal+bleeding+guideline"
+  },
+  {
+    "id": "pancreatitis",
+    "category": "Acute/OPD",
+    "title_en": "Acute Pancreatitis",
+    "title_th": "ตับอ่อนอักเสบเฉียบพลัน",
+    "abbr": "AP",
+    "updated": "2026-12-10",
+    "source": "ACG 2024",
+    "first_line_rx": [
+      "วินิจฉัย 2 ใน 3 ข้อ: (1) ปวดลิ้นปี่ร้าวทะลุหลัง (2) Lipase หรือ Amylase ≥3 เท่าของค่าปกติ (3) ภาพรังสีเข้าได้",
+      "Moderate Goal-Directed IV Hydration: Ringer Lactate Solution (RLS) 1.5 mL/kg/h (พิจารณา bolus 10 mL/kg เฉพาะรายที่ขาดน้ำ/hypovolemic) — ไม่ให้ aggressive fluid มากเกินไป",
+      "ลดปวด: Tramadol 50-100 mg IV q6h, Morphine, หรือ Fentanyl IV + Paracetamol",
+      "งดอาหารช่วงแรกเฉพาะจนกว่าอาการปวดและคลื่นไส้ดีขึ้น → เริ่ม low-fat solid diet ทางปากได้ทันทีใน 24-48 ชม."
+    ],
+    "contraindications": [
+      "ห้ามให้ Prophylactic antibiotics ใน acute pancreatitis ที่ไม่มีหลักฐานการติดเชื้อ (ไม่ช่วยป้องกัน infected necrosis)",
+      "หลีกเลี่ยง Aggressive fluid resuscitation (>200-250 mL/h ต่อเนื่อง) เพราะเพิ่มความเสี่ยง fluid overload และ respiratory failure (WATERFALL trial)"
+    ],
+    "non_pharm": [
+      "หาสาเหตุเสมอ: ส่ง Liver function test + Ultrasound RUQ (ตัด gallstone pancreatitis — ถ้า ALT >150 U/L มีโอกาสเป็นนิ่วถุงน้ำดีสูง), ซักประวัติแอลกอฮอล์, ตรวจ Serum Triglyceride (ถ้า >1000 mg/dL) และ Calcium",
+      "ติดตาม BUN, Hct, Cr, urine output ใน 24 ชม. แรก"
+    ],
+    "red_flags": [
+      "ตับอ่อนอักเสบร่วมกับท่อน้ำดีอักเสบ (Acute Cholangitis: ไข้สูง หนาวสั่น ตัวเหลือง) → ต้องทำ ERCP ระบายน้ำดีเร่งด่วนภายใน 24 ชม.",
+      "SIRS ต่อเนื่อง >48 ชม., BUN/Hct สูงขึ้นไม่ลด, hypoxia, oliguria, หรือ organ failure → Severe AP (Admit ICU)"
+    ],
+    "pearls": [
+      "Ringer Lactate (RLS) ดีกว่า 0.9% NSS ใน Acute Pancreatitis (ลด SIRS และ CRP ได้ดีกว่า)",
+      "ถ้าเป็น Gallstone pancreatitis ระดับไม่รุนแรง ควรทำ Cholecystectomy ภายใน admission เดียวกันเพื่อกันเป็นซ้ำ"
+    ],
+    "latest_update": "2026-12-10 · ACG Clinical Guideline: Management of Acute Pancreatitis",
+    "latest_url": "https://europepmc.org/search?query=acute+pancreatitis+ACG+guideline"
+  },
+  {
+    "id": "anaphylaxis",
+    "category": "Acute/OPD",
+    "title_en": "Anaphylaxis",
+    "title_th": "ภาวะแพ้รุนแรงเฉียบพลัน",
+    "abbr": "ANAPH",
+    "updated": "2026-12-10",
+    "source": "WAO / AAAAI 2024",
+    "first_line_rx": [
+      "Adrenaline (Epinephrine 1:1000 = 1 mg/mL) 0.01 mg/kg IM ที่ต้นขาด้านนอก (Anterolateral thigh): ผู้ใหญ่ 0.3-0.5 mg (0.3-0.5 mL), เด็ก 0.01 mg/kg (max 0.3 mg) — ซ้ำได้ทุก 5-15 นาที",
+      "จัดท่านอนราบยกขาสูง (ห้ามลุกนั่ง/ยืนเร็ว — เสี่ยง empty ventricle syndrome หัวใจหยุดเต้น), ให้ High-flow O2 10-15 L/min, เปิด IV ให้ 0.9% NSS 20 mL/kg bolus ถ้าความดันต่ำ",
+      "Second-line (ให้หลัง Adrenaline เท่านั้น): Chlorpheniramine 10 mg IV (หรือ Cetirizine 10 mg PO) + Hydrocortisone 100-200 mg IV หรือ Dexamethasone 5-10 mg IV",
+      "Bronchospasm ไม่หายหลัง Adrenaline: Salbutamol 2.5-5 mg nebulized"
+    ],
+    "contraindications": [
+      "ห้ามฉีด Adrenaline 1:1000 IV push เด็ดขาด (ทำให้เกิด fatal arrhythmia / HTN crisis; ถ้าช็อกดื้อยาต้องเจือจาง 1:10,000 หรือ 1:100,000 drip อย่างระมัดระวัง)",
+      "Antihistamine และ Steroid ไม่ใช่ยาช่วยชีวิต — ห้ามให้แทนหรือให้ก่อน Adrenaline"
+    ],
+    "non_pharm": [
+      "หยุดสิ่งกระตุ้นทันที (เช่น ปิดสายยา/เลือด/contrast)",
+      "Observe ใน ER อย่างน้อย 4-6 ชม. (หรือ 12-24 ชม. ถ้ารุนแรง/มีประวัติ biphasic reaction)",
+      "ก่อนกลับบ้าน: ออกบัตรแพ้ยา, สั่ง Adrenaline prefilled syringe/auto-injector พกติดตัว และนัดพบแพทย์ภูมิแพ้"
+    ],
+    "red_flags": [
+      "เสียงแหบ กลืนลำบาก Stridor, หายใจมีเสียงวี๊ด, SBP <90 mmHg, หน้ามืดเป็นลม, หรืออาการทางผิวหนัง + ทางเดินหายใจ/ความดัน/ปวดท้องอาเจียน → ฉีด Adrenaline IM ทันที",
+      "มีอาการบวมในคอ/stridor ไม่ดีขึ้น → เตรียม Early intubation ก่อนทางเดินหายใจบวมปิดสนิท"
+    ],
+    "pearls": [
+      "ไม่จำเป็นต้องมีผื่นลมพิษถึงจะเป็น Anaphylaxis (ประมาณ 10-20% ไม่มีอาการทางผิวหนังในช่วงแรก)",
+      "ถ้าผู้ป่วยกิน Beta-blocker อยู่และไม่ตอบสนองต่อ Adrenaline ให้พิจารณา Glucagon 1-5 mg IV over 5 min"
+    ],
+    "latest_update": "2026-12-10 · WAO Anaphylaxis Guidance & Emergency Management",
+    "latest_url": "https://europepmc.org/search?query=anaphylaxis+management+guideline"
+  },
+  {
+    "id": "gout_septic",
+    "category": "Acute/OPD",
+    "title_en": "Acute Gout Flare & Septic Arthritis",
+    "title_th": "ข้ออักเสบเกาต์เฉียบพลันและข้ออักเสบติดเชื้อ",
+    "abbr": "GOUT",
+    "updated": "2026-12-10",
+    "source": "ACR / EULAR",
+    "first_line_rx": [
+      "เจาะน้ำไขข้อ (Arthrocentesis) เสมอใน monoarthritis เฉียบพลันที่มีไข้หรือสงสัยติดเชื้อ (ส่ง Gram stain, C&S, cell count, polarized crystal)",
+      "Acute Gout Flare (เลือก 1 ตัวภายใน 24 ชม.): NSAID (Naproxen 500 mg BID หรือ Etoricoxib 120 mg OD x 3-5 วัน), หรือ Colchicine 1.2 mg ทันทีตามด้วย 0.6 mg อีก 1 ชม. (max 1.8 mg/วัน; หลังนั้น 0.6 mg OD/BID), หรือ Prednisolone 30-40 mg PO OD x 5 วัน",
+      "Urate-lowering therapy (ULT): Allopurinol เริ่ม 100 mg OD (50 mg ถ้า CKD stage ≥4) titrate ทุก 2-4 สัปดาห์จน Serum uric acid <6 mg/dL (หรือ <5 ถ้ามี tophi) ร่วมกับ Colchicine 0.6 mg OD ป้องกันกำเริบ 3-6 เดือน",
+      "Suspected Septic Arthritis: เจาะข้อ/hemoculture แล้วเริ่ม Empirical IV ATB ทันที (เช่น Cefazolin 2 g IV q8h หรือ Ceftriaxone 2 g IV OD; บวก Vancomycin ถ้าเสี่ยง MRSA) + consult Ortho ล้างข้อ"
+    ],
+    "contraindications": [
+      "ห้ามหยุด Allopurinol/Febuxostat ที่กินอยู่เดิมระหว่างเกิด Acute Gout Flare (ทำให้ระดับกรดยูริกแกว่งและปวดนานขึ้น)",
+      "Colchicine: ห้ามใช้ร่วมกับ strong CYP3A4 / P-gp inhibitors (clarithromycin, ketoconazole, cyclosporine) และลดขนาดใน eGFR <30"
+    ],
+    "non_pharm": [
+      "ประคบเย็น พักข้อ งดแอลกอฮอล์ (โดยเฉพาะเบียร์) เครื่องในสัตว์ น้ำหวานฟรุกโตส",
+      "ตรวจ BUN/Cr, uric acid, CBC"
+    ],
+    "red_flags": [
+      "ข้อบวมแดงร้อนจัดข้อเดียว + ไข้สูง + ขยับข้อไม่ได้เลย (pseudoparalysis) + น้ำไขข้อ WBC >50,000/µL (PMN >90%) → Septic Arthritis (Orthopedic emergency: ต้องล้างข้อและให้ IV ATB ทันที)",
+      "Gout + Septic arthritis เกิดร่วมกันได้ (การมีผลึกยูเรตในน้ำไขข้อไม่ได้ตัดการติดเชื้อออก — ต้องดู Gram stain และเพาะเชื้อเสมอ)"
+    ],
+    "pearls": [
+      "การให้ Colchicine ขนาดสูงแบบเก่า (กินทุก 1-2 ชม. จนท้องเสีย) เลิกใช้แล้วเพราะเป็นพิษรุนแรง ให้ใช้สูตร 1.2 mg + 0.6 mg เท่านั้น",
+      "ผู้ป่วย CKD/มีแผลในกระเพาะที่มี Gout flare: ใช้ Prednisolone 30-40 mg PO x 5 วัน ปลอดภัยที่สุด"
+    ],
+    "latest_update": "2026-12-10 · ACR Guideline for the Management of Gout & Septic Arthritis",
+    "latest_url": "https://europepmc.org/search?query=acute+gout+septic+arthritis+guideline"
+  },
+  {
+    "id": "lbp",
+    "category": "Acute/OPD",
+    "title_en": "Acute Low Back Pain & Radiculopathy",
+    "title_th": "ปวดหลังส่วนล่างเฉียบพลันและหมอนรองกระดูกทับเส้น",
+    "abbr": "LBP",
+    "updated": "2026-12-10",
+    "source": "ACP / NICE",
+    "first_line_rx": [
+      "Non-specific LBP (ไม่มี Red flags): ให้ความรู้ว่าส่วนใหญ่หายได้เองใน 4-6 สัปดาห์, แนะนำทำกิจวัตรตามปกติ (หลีกเลี่ยง bed rest เกิน 1-2 วัน)",
+      "ยาบรรเทาอาการระยะสั้น: NSAIDs (Ibuprofen 400 mg TID, Naproxen 250-500 mg BID, หรือ Celecoxib 200 mg OD/BID) ± Muscle relaxant ระยะสั้น (Orphenadrine / Tolperisone / Tizanidine ก่อนนอน)",
+      "Radiculopathy / Sciatica: พิจารณา Gabapentin 100-300 mg hs (ค่อยๆ titrate) หรือ Pregabalin 75 mg hs ถ้าปวดร้าวลงขาเด่น"
+    ],
+    "contraindications": [
+      "ไม่ส่ง X-ray / MRI ใน Acute LBP ช่วง 4-6 สัปดาห์แรกหากไม่มี Red flags (ไม่เปลี่ยนการรักษาและเพิ่มหัตถการเกินจำเป็น)",
+      "หลีกเลี่ยง Systemic steroids ใน non-radicular LBP และหลีกเลี่ยง Opioids เป็น first-line"
+    ],
+    "non_pharm": [
+      "ประคบอุ่น, ยืดกล้ามเนื้อ, กายภาพบำบัด, ลดน้ำหนัก, ปรับท่านั่งยกของ",
+      "ตรวจ Straight Leg Raise (SLR), motor power (L4 ankle dorsiflexion, L5 EHL, S1 plantarflexion), sensation และ perianal sensation/sphincter tone"
+    ],
+    "red_flags": [
+      "Cauda Equina Syndrome: ชาบริเวณก้นกบ/รอบทวาร (saddle anesthesia), กลั้นปัสสาวะ/อุจจาระไม่ได้ หรือปัสสาวะคั่ง, ขาอ่อนแรง 2 ข้าง → Urgent MRI + Spine surgery consult ทันที",
+      "ไข้/น้ำหนักลด/ประวัติมะเร็ง/ใช้ยาฉีดเข้าเส้น/กดเจ็บบริเวณกระดูกสันหลัง → ตัด Spinal epidural abscess, Spondylodiscitis, Metastasis, Compression fracture"
+    ],
+    "pearls": [
+      "ตรวจ EHL (กระดกนิ้วโป้งเท้าขึ้น = L5) และ Ankle jerk (S1) ใช้เวลาไม่ถึง 30 วินาทีแต่ช่วยคัดกรอง radiculopathy ได้แม่นยำ",
+      "ผู้สูงอายุ/กิน steroid นาน + ปวดหลังเฉียบพลันหลังล้มเบาๆ → ส่ง X-ray ตัด Osteoporotic vertebral compression fracture"
+    ],
+    "latest_update": "2026-12-10 · ACP & NICE Low Back Pain and Sciatica Guidelines",
+    "latest_url": "https://europepmc.org/search?query=low+back+pain+sciatica+guideline"
+  },
+  {
+    "id": "gerd_dyspepsia",
+    "category": "Acute/OPD",
+    "title_en": "GERD & Uninvestigated Dyspepsia",
+    "title_th": "กรดไหลย้อนและอาการปวดท้องอาหารไม่ย่อย",
+    "abbr": "GERD",
+    "updated": "2026-12-10",
+    "source": "ACG / สมาคมแพทย์ระบบทางเดินอาหารฯ",
+    "first_line_rx": [
+      "GERD / Dyspepsia (ไม่มี Alarm symptoms, อายุ <50-55 ปี): Omeprazole 20 mg PO OD ก่อนอาหารเช้า 30-60 นาที x 4-8 สัปดาห์ (หรือ Pantoprazole 40 mg / Esomeprazole 20-40 mg OD)",
+      "อาการไม่ดีขึ้นหลัง 4 สัปดาห์: เพิ่ม PPI เป็น BID หรือทดสอบ H. pylori (Urea breath test / Stool antigen; หยุด PPI ≥2 สัปดาห์ก่อนตรวจ)",
+      "H. pylori Eradication (14 วัน): Bismuth quadruple therapy (PPI BID + Bismuth subsalicylate + Metronidazole 500 mg TID + Tetracycline 500 mg QID) หรือ Concomitant therapy ตามความเหมาะสม"
+    ],
+    "contraindications": [
+      "ห้ามรักษาแบบ empirical เกิน 4-8 สัปดาห์โดยไม่ส่องกล้องหากมี Alarm symptoms หรืออายุ ≥50-55 ปี (ในไทยอุบัติการณ์มะเร็งกระเพาะอาหารพบได้)"
+    ],
+    "non_pharm": [
+      "งดกินอาหารก่อนนอนอย่างน้อย 3 ชม., ยกหัวเตียงสูง 6-8 นิ้ว (ถ้ามีอาการกลางคืน), ลดน้ำหนัก, งดบุหรี่/แอลกอฮอล์/กาแฟ/อาหารมันจัดเผ็ดจัด",
+      "ทบทวนยาที่ระคายกระเพาะ: NSAIDs, ASA, Steroids, Bisphosphonates"
+    ],
+    "red_flags": [
+      "Alarm symptoms (ALARM): กลืนลำบาก/กลืนเจ็บ (Dysphagia/Odynophagia), อาเจียนเป็นเลือด/ถ่ายดำ, น้ำหนักลดโดยไม่ตั้งใจ, ซีด/ขาดธาตุเหล็ก, อาเจียนเรื้อรัง, หรือคลำได้ก้อน → ส่ง EGD ทุกราย",
+      "ปวดลิ้นปี่ร่วมกับเหงื่อแตก เหนื่อย ร้าวไปกราม/แขนซ้าย → ทำ ECG ตัด Inferior STEMI / ACS ก่อนเสมอ!"
+    ],
+    "pearls": [
+      "PPI ต้องกิน ก่อนอาหาร 30-60 นาที เพื่อให้ยาออกฤทธิ์พร้อมกับ proton pump ที่ถูกกระตุ้นหลังมื้ออาหาร (กินหลังอาหารประสิทธิภาพลดลงมาก)",
+      "ผู้ป่วยสูงอายุ/เบาหวานที่มาด้วย จุกแน่นลิ้นปี่คล้ายกรดไหลย้อน ใน ER ต้องทำ ECG ตัด ACS ทุกครั้ง"
+    ],
+    "latest_update": "2026-12-10 · ACG Clinical Guideline for GERD & Dyspepsia",
+    "latest_url": "https://europepmc.org/search?query=GERD+dyspepsia+ACG+guideline"
+  },
+  {
+    "id": "headache",
+    "category": "Acute/OPD",
+    "title_en": "Migraine & Secondary Headache Triage",
+    "title_th": "ปวดศีรษะไมเกรนและการคัดกรองปวดศีรษะอันตราย",
+    "abbr": "HA",
+    "updated": "2026-12-10",
+    "source": "AHS / IHS",
+    "first_line_rx": [
+      "Mild-Moderate Migraine / Tension HA: Ibuprofen 400-600 mg PO, Naproxen 500 mg PO, หรือ Paracetamol 1000 mg PO (กินทันทีตั้งแต่เริ่มปวด)",
+      "Moderate-Severe Migraine (ไม่ตอบสนอง NSAIDs): Sumatriptan 50-100 mg PO (ซ้ำได้ใน 2 ชม., max 200 mg/day) หรือ Eletriptan 40 mg PO + Metoclopramide 10 mg PO/IV",
+      "ER Severe Migraine (Status migrainosus): Metoclopramide 10 mg IV (หรือ Chlorpromazine/Haloperidol) + Ketorolac 30 mg IV + 0.9% NSS 500-1000 mL IV (เลี่ยง Opioids)",
+      "Migraine Prevention (ปวด ≥4 วัน/เดือน): Propranolol 40-160 mg/day, Amitriptyline 10-50 mg hs, Topiramate 25-100 mg/day, หรือ Flunarizine 5-10 mg hs"
+    ],
+    "contraindications": [
+      "Triptans & Ergotamine: ห้ามใช้ในผู้ป่วย CAD, stroke/TIA, uncontrolled HTN, peripheral vascular disease, basilar/hemiplegic migraine และห้ามใช้ร่วมกันภายใน 24 ชม.",
+      "หลีกเลี่ยง Opioids และการใช้ยาแก้ปวดเกิน 10-15 วัน/เดือน (ทำให้เกิด Medication Overuse Headache)"
+    ],
+    "non_pharm": [
+      "คัดกรองด้วย SNOOP4: Systemic symptoms (ไข้/น้ำหนักลด), Neurologic deficit, Onset sudden (Thunderclap), Older age (>50 ปี), Pattern change / Papilledema / Positional / Precipitated by Valsalva",
+      "จด Headache diary หา trigger (อดนอน, แสงจ้า, เครียด, รอบเดือน)"
+    ],
+    "red_flags": [
+      "Thunderclap headache (ปวดรุนแรงที่สุดในชีวิตภายในไม่กี่วินาที-นาที) → CT brain + CTA / LP ตัด Subarachnoid hemorrhage (SAH), RCVS, Cerebral venous thrombosis",
+      "ปวดหัว + ไข้ + คอแข็ง/ซึม → ตัด Meningitis/Encephalitis; ปวดตาข้างเดียว + ตาแดง + เห็นแสงรุ้ง → ตัด Acute angle-closure glaucoma (วัด IOP)"
+    ],
+    "pearls": [
+      "ใน ER สูตร Metoclopramide 10 mg IV + Ketorolac 30 mg IV + NSS ได้ผลดีและปลอดภัยกว่า Pethidine/Tramadol มาก",
+      "Cafergot (Ergotamine + Caffeine) มีคนไทยซื้อกินเองจนเกิด ergotism (มือเท้าเขียวขาดเลือด) บ่อย — ควรเปลี่ยนเป็น NSAID หรือ Triptan แทน"
+    ],
+    "latest_update": "2026-12-10 · American Headache Society Acute & Preventive Migraine Guidelines",
+    "latest_url": "https://europepmc.org/search?query=migraine+acute+treatment+guideline"
+  }
+]

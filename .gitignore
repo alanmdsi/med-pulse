@@ -4,3 +4,17 @@
 !.dev.vars.example
 .env*
 !.env.example
+
+# build / dependency / tooling artifacts (ignored, not deleted)
+node_modules/
+package.json
+package-lock.json
+cloudflare.config.ts
+wrangler.config.ts
+.DS_Store
+.crush/
+.aider.chat.history.md
+.aider.input.history
+.aider.tags.cache.v4/
+__pycache__/
+*.pyc

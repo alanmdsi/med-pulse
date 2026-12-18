@@ -1,5 +1,8 @@
 node_modules/
 .git/
+.wrangler/
+.DS_Store
+update_med.py
 .aider*
 .aider.tags.cache.v4/
 .crush/

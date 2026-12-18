@@ -36,7 +36,7 @@
     ],
     "latest_update": "2026-12-07 · 2026 EASD evidence-based clinical practice guideline for assessing and managing diabetes distress among adults with type 1 diabetes or type 2 diabetes. (Europe PMC, 2026)",
     "latest_url": "https://europepmc.org/article/MED/42744915",
-    "def_dx_gold": "ติดตามด้วย HbA1c + capillary glucose/ketones, renal function, urine albumin — เกณฑ์วินิจฉัยเฉพาะไม่ได้ระบุไว้ (ใช้ HbA1c ≥9% เป็นเกณฑ์เริ่มยาในแนวทางนี้)",
+    "def_dx_gold": "ADA: HbA1c ≥6.5% · fasting glucose ≥126 mg/dL · 2-h OGTT ≥200 mg/dL · random ≥200 + อาการชัด. ในแนวทางนี้ HbA1c ≥9%/symptomatic → basal insulin; DKA/HHS = glucose >250/>600 + ketones, pH <7.3",
     "stat_exam_order": [
       "เช็ก glucose + ketones, HbA1c, renal function, urine albumin",
       "กิน/ดื่มได้ + ไม่มี acidosis = OPD; เข้าเกณฑ์ DKA/HHS = ER fluid + insulin, ICU"
@@ -45,7 +45,27 @@
     "surface_dx_pearls": [
       "Sick-day rules: หยุด SGLT2i/metformin เมื่อขาดน้ำหรือติดเชื้อรุนแรง",
       "ลด insulin 20% ก่อนออกกำลังกายหนัก"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "FPG + HbA1c, eGFR/Cr, urine ACR, lipid",
+        "img": "Fundus + foot exam; no routine imaging",
+        "rx": "Metformin 500 mg BID → 1 g BID; add SGLT2i/GLP-1 if ASCVD/CKD/HF",
+        "return_gate": "F/U 3 mo HbA1c; return if glucose <70 or >300, vomiting, foot ulcer"
+      },
+      "er": {
+        "gate": "DKA/HHS: glucose >250/>600 + ketones/pH <7.3/AMS; hypoglycemia with AMS",
+        "stat_labs": "BMP, VBG/pH, ketones, osmolality, HbA1c",
+        "stat_img": "ECG; CXR if dyspnea/sepsis",
+        "orders": "0.9% NSS 1-2 L, insulin infusion 0.1 U/kg/h, K replacement; D50 25-50 mL if <70",
+        "dispo": "ICU if pH <7.0, K deranged, AMS; otherwise admit"
+      },
+      "ipd": {
+        "core": "Basal-bolus SC or IV insulin protocol; hourly glucose until stable",
+        "serial": "Glucose q1h (IV) → q6h; BMP q12-24h; ketones until clear",
+        "dc_gate": "Glucose 140-180, no acidosis/ketones, eating, education + follow-up"
+      }
+    }
   },
   {
     "id": "ht",
@@ -79,7 +99,7 @@
     ],
     "latest_update": "2026-12-07 · 2026 ISH guidelines for the management of hypertension in Africa: the International Society of Hypertension (ISH) African Regional Advisory Group and the Pan African Society of Cardiology (PASCAR). (Europe PMC, 2026)",
     "latest_url": "https://europepmc.org/article/MED/42554264",
-    "def_dx_gold": "ยืนยัน/ติดตามด้วย Home BP log + screen secondary ถ้าอายุน้อย/refractory/hypokalemia — เกณฑ์วินิจฉัยเฉพาะไม่ได้ระบุไว้ (≥140/90 เริ่มยา combo, ≥180/120 ระดับรุนแรง)",
+    "def_dx_gold": "ESC/ESH: office BP ≥140/90 mmHg. รุนแรง ≥180/120; emergency = ≥180/120 + chest pain/dyspnea/neuro deficit/AKI/papilledema — หรือ stroke/ACS/pulmonary edema/aortic dissection/eclampsia",
     "stat_exam_order": [
       "Home BP log; ผู้สูงอายุตรวจ orthostatic BP",
       "แยก asymptomatic ≥180/120 (OPD follow-up ได้) ออกจาก emergency ที่มี organ damage"
@@ -88,7 +108,27 @@
     "surface_dx_pearls": [
       "Target <130/80 ส่วนใหญ่; ischemic stroke อย่าลด BP เร็ว",
       "≥180/120 ไม่มีอาการ: ลด ≤25% ใน 1-2h"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "BMP (Na/K/Cr), lipid, HbA1c, urine ACR, TSH if indicated",
+        "img": "ECG; echo if HF/suspected LVH",
+        "rx": "ACEi/ARB or CCB ± thiazide; target <130/80",
+        "return_gate": "F/U 2-4 wk; return if BP ≥180/120, chest pain, dyspnea, neuro deficit"
+      },
+      "er": {
+        "gate": "≥180/120 + chest pain/dyspnea/neuro deficit/AKI/papilledema",
+        "stat_labs": "BMP, Cr, troponin, glucose, urinalysis",
+        "stat_img": "ECG, CXR, CT brain if neuro deficit",
+        "orders": "IV labetalol/nicardipine; lower MAP ≤25% in 1-2 h (except ischemic stroke)",
+        "dispo": "ICU/CCU if emergency; admit; asymptomatic → oral rx + OPD"
+      },
+      "ipd": {
+        "core": "IV titratable antihypertensive; arterial/BP monitoring; treat organ injury",
+        "serial": "BP q15-30min during titration then q1-2h; BMP daily",
+        "dc_gate": "BP <160/100 stable 24h, oral regimen, cause/outpatient plan"
+      }
+    }
   },
   {
     "id": "dlp",
@@ -122,7 +162,7 @@
     ],
     "latest_update": "2026-12-07 · A Synopsis of the 2025 U.S. Department of Veterans Affairs and U.S. Department of Defense Clinical Practice Guideline for Lipid Management for Cardiovascular Disease Risk Reduction. (Europe PMC, 2026)",
     "latest_url": "https://europepmc.org/article/MED/42735406",
-    "def_dx_gold": "Lipid panel (ไม่ต้องอดอาหาร) + ALT และ CK ถ้ามี myalgia. LDL ≥190 → สงสัย familial hypercholesterolemia ส่ง lipid clinic",
+    "def_dx_gold": "ESC/EAS 2025: Lipid panel (ไม่ต้องอดอาหาร) + ALT และ CK ถ้ามี myalgia. LDL ≥190 → สงสัย familial hypercholesterolemia ส่ง lipid clinic เกณฑ์เฉพาะในข้อมูลนี้: TG >1000 เสี่ยง pancreatitis; เป้า very-high-risk LDL <55 และลด ≥50% — ไม่มี cut-off แยกสำหรับวินิจฉัย dyslipidemia ระบุไว้",
     "stat_exam_order": [
       "Baseline lipid, ALT, CK ถ้ามี myalgia",
       "ASCVD/high-risk: statin ทันที; very-high-risk เป้า LDL <55 และลด ≥50%"
@@ -131,7 +171,27 @@
     "surface_dx_pearls": [
       "Statin กินเวลาใดก็ได้; myalgia → หยุด rechallenge หรือสลับ rosuvastatin",
       "ไม่ต้องอดอาหารก่อน lipid panel"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Fasting lipid panel, ALT, CK if myalgia",
+        "img": "None routine; ABI if PAD suspected",
+        "rx": "Atorvastatin 40-80 or rosuvastatin 20-40; add ezetimibe if not at goal",
+        "return_gate": "F/U 6-8 wk lipid; return if muscle pain/dark urine"
+      },
+      "er": {
+        "gate": "TG >1000 with abdominal pain (pancreatitis); rhabdomyolysis (CK >10x, dark urine)",
+        "stat_labs": "Lipid, lipase, CK, Cr, electrolytes",
+        "stat_img": "CT abdomen if pancreatitis",
+        "orders": "NPO, IV fluids, fibrate + statin; stop statin if rhabdo and hydrate",
+        "dispo": "Admit pancreatitis/rhabdo; lipid clinic if LDL ≥190"
+      },
+      "ipd": {
+        "core": "NPO + IV fluids for pancreatitis; fibrate + statin; stop statin if rhabdo",
+        "serial": "Lipase, CK, Cr, electrolytes, glucose daily",
+        "dc_gate": "Pain resolved, tolerating low-fat diet, TG trending down, follow-up plan"
+      }
+    }
   },
   {
     "id": "obesity",
@@ -165,7 +225,7 @@
     ],
     "latest_update": "2026-12-07 · Update of Korean Medicine Clinical Practice Guidelines for Obesity Management: An Evidence-Based GRADE Approach. (Europe PMC, 2026)",
     "latest_url": "https://europepmc.org/article/MED/42881517",
-    "def_dx_gold": "ผู้ใหญ่: BMI ≥30 หรือ ≥27 + comorbidity = เริ่มรักษา. BMI ≥40 + OSA/hypoventilation/DM/HF → refer bariatric surgery",
+    "def_dx_gold": "ADA/AACE 2025: ผู้ใหญ่: BMI ≥30 หรือ ≥27 + comorbidity = เริ่มรักษา. BMI ≥40 + OSA/hypoventilation/DM/HF → refer bariatric surgery",
     "stat_exam_order": [
       "ตาม weight + waist เสมอ; screen OSA/depression และ sleep",
       "ขาดดุล 500-750 kcal/day, exercise 150-300 min/week"
@@ -174,7 +234,27 @@
     "surface_dx_pearls": [
       "GLP-1 RA titrate ช้าเพื่อลด GI side effects",
       "หยุดยาตามคำแนะนำ anesthesia ก่อนผ่าตัด"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "BMI/waist, HbA1c, lipid, TSH, LFT",
+        "img": "None routine; sleep study if OSA suspected",
+        "rx": "Lifestyle ± GLP-1 RA / orlistat; treat comorbidity",
+        "return_gate": "F/U 4-12 wk; refer bariatric if BMI ≥40 + comorbidity"
+      },
+      "er": {
+        "gate": "Obesity hypoventilation/OSA respiratory failure; severe dehydration",
+        "stat_labs": "ABG, glucose, electrolytes, TSH",
+        "stat_img": "CXR; ECG",
+        "orders": "O2/NIV, treat precipitant; avoid sedatives",
+        "dispo": "ICU if hypercapnic failure; admit; else OPD"
+      },
+      "ipd": {
+        "core": "Treat respiratory failure (NIV), VTE prophylaxis, mobility",
+        "serial": "ABG/SpO2, glucose, electrolytes; weight daily",
+        "dc_gate": "Stable on room air/NIV, ambulating, diet/weight plan documented"
+      }
+    }
   },
   {
     "id": "insomnia",
@@ -208,7 +288,7 @@
     ],
     "latest_update": "2026-12-07 · Combination treatment for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. (Europe PMC, 2026)",
     "latest_url": "https://europepmc.org/article/MED/41975142",
-    "def_dx_gold": "Sleep diary 2 สัปดาห์ + screen depression/anxiety, OSA, restless legs. เกณฑ์วินิจฉัยเฉพาะไม่ได้ระบุไว้ — CBT-I เป็น first-line ทุกราย",
+    "def_dx_gold": "AASM 2024: Sleep diary 2 สัปดาห์ + screen depression/anxiety, OSA, restless legs. เกณฑ์วินิจฉัยเฉพาะไม่ได้ระบุไว้ — CBT-I เป็น first-line ทุกราย",
     "stat_exam_order": [
       "Screen depression/anxiety, OSA, restless legs ก่อนใช้ยา",
       "Sleep hygiene, stimulus control, fixed wake time; จำกัด caffeine/แอลกอฮอล์"
@@ -217,7 +297,27 @@
     "surface_dx_pearls": [
       "ไม่ใช้ benzodiazepine เรื้อรัง; taper 25% ทุก 2 สัปดาห์",
       "OSA/hypoventilation หรือ COPD กำเริบ: ห้าม sedative-hypnotic"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "TSH, CBC if indicated; screen depression/OSA/RLS",
+        "img": "None",
+        "rx": "CBT-I first; zolpidem 5-10 mg short-term / melatonin",
+        "return_gate": "Reassess 2-4 wk; return if suicidal ideation/psychosis"
+      },
+      "er": {
+        "gate": "Suicidal ideation, psychosis, overdose, delirium, severe withdrawal",
+        "stat_labs": "Glucose, electrolytes, tox screen, UPT",
+        "stat_img": "ECG if overdose",
+        "orders": "Safety/observation, psych consult; avoid routine flumazenil",
+        "dispo": "Psych admit if risk; ICU if overdose unstable"
+      },
+      "ipd": {
+        "core": "Safety, sleep hygiene, treat withdrawal/delirium, psych consult",
+        "serial": "Mental status, vitals, withdrawal score; sleep diary",
+        "dc_gate": "No suicidal risk, sleep plan, outpatient CBT/psych follow-up"
+      }
+    }
   },
   {
     "id": "diarrhea",
@@ -252,7 +352,7 @@
     ],
     "latest_update": "2026-12-07 · Clinical practice guidelines for acute infectious diarrhea in children in China (2024). (Europe PMC, 2025)",
     "latest_url": "https://europepmc.org/article/MED/40437180",
-    "def_dx_gold": "Stool culture เมื่อถ่ายเป็นเลือด/ไข้สูง/ปวดแรง/นาน >7 วัน. Watery ไม่รุนแรง: ไม่ใช้ antibiotics",
+    "def_dx_gold": "WGO/ACG 2024: Stool culture เมื่อถ่ายเป็นเลือด/ไข้สูง/ปวดแรง/นาน >7 วัน. Watery ไม่รุนแรง: ไม่ใช้ antibiotics",
     "stat_exam_order": [
       "ORS + continue feeding; เด็ก ORS 50-100 mL/kg/3-4h + zinc",
       "ตาม urine output, weight, mucus/blood ทุกวัน"
@@ -261,7 +361,27 @@
     "surface_dx_pearls": [
       "ห้าม loperamide: เด็ก <2 ปี, ถ่ายเป็นเลือด, สงสัย C. diff, toxic megacolon",
       "Probiotics อาจลดระยะเวลา viral diarrhea"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Stool exam/culture if bloody/fever; BMP if dehydrated",
+        "img": "None routine",
+        "rx": "ORS ± zinc (child); loperamide if non-bloody; azithro if dysentery",
+        "return_gate": "Return if blood, fever >3d, dehydration, diarrhea >7d"
+      },
+      "er": {
+        "gate": "Severe dehydration/shock, bloody stool, toxic appearance",
+        "stat_labs": "BMP, CBC, stool culture, lactate if sepsis",
+        "stat_img": "None; AXR if obstruction suspected",
+        "orders": "IV crystalloid bolus, correct K, IV ATB if invasive; antiemetic",
+        "dispo": "Admit if unable to hydrate, toxic, immunocompromised, pregnancy"
+      },
+      "ipd": {
+        "core": "IV fluid rehydration, electrolyte replacement, diet advancement, ATB if indicated",
+        "serial": "Stool output, intake/output, BMP, weight daily",
+        "dc_gate": "Tolerating oral fluids, no fever/blood, electrolytes normal, stable weight"
+      }
+    }
   },
   {
     "id": "asthma",
@@ -295,7 +415,7 @@
     ],
     "latest_update": "2026-12-07 · Recommendations for quality care indicators in severe asthma multidisciplinary units in Portugal (PRECISION project): A nationwide consensus. (Europe PMC, 2026)",
     "latest_url": "https://europepmc.org/article/MED/42536117",
-    "def_dx_gold": "Peak flow: <50% + พูดไม่ได้/cyanosis/SpO2 <90%/silent chest = severe; >70% + stable >1h = กลับบ้านได้. เกณฑ์วินิจฉัยยืนยันอื่นไม่ได้ระบุไว้",
+    "def_dx_gold": "GINA: เสียงวี๊ด/หอบ/แน่นอก/ไอ ที่เปลี่ยนตามเวลาและตัวกระตุ้น + variable airflow limitation ที่บันทึกได้. รุนแรงในแนวทางนี้: PEF <50%, พูดไม่ได้, cyanosis, SpO2 <90%, silent chest",
     "stat_exam_order": [
       "Severe: salbutamol neb + oxygen + steroid ใน ER",
       "เช็ก adherence + inhaler technique ก่อน step-up; spacer ในเด็ก"
@@ -304,7 +424,27 @@
     "surface_dx_pearls": [
       "Reliever ทุกครั้งต้องมี ICS คู่ — ไม่มี SABA-only",
       "Action plan + inhaler technique + วัคซีน"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "SpO2, PEF; ABG if severe",
+        "img": "CXR if fever/pneumonia suspected",
+        "rx": "ICS-formoterol MART; salbutamol PRN; prednisolone 40-50 mg x5d if exacerbation",
+        "return_gate": "F/U 1-2 wk; return if PEF <70%, nocturnal symptoms, SABA overuse"
+      },
+      "er": {
+        "gate": "Cannot speak, cyanosis, SpO2 <90%, silent chest, PEF <50%",
+        "stat_labs": "ABG, CBC, electrolytes",
+        "stat_img": "CXR if pneumonia/pneumothorax suspected",
+        "orders": "O2 to SpO2 93-95%, salbutamol+ipratropium neb x3, prednisolone 40-50 mg IV/PO",
+        "dispo": "Admit if poor response or PaCO2 normal-high; ICU if exhaustion/silent chest"
+      },
+      "ipd": {
+        "core": "O2 target 93-95%, nebulized SABA/SAMA, systemic steroid, controller start",
+        "serial": "SpO2, PEF, work of breathing; ABG if deteriorating",
+        "dc_gate": "PEF >70%, stable >1h, inhaler technique + action plan, steroid taper"
+      }
+    }
   },
   {
     "id": "uri",
@@ -338,7 +478,7 @@
     ],
     "latest_update": "2026-12-07 · Appropriate Antibiotic Use for Acute Respiratory Tract Infection in Adults: Advice for High-Value Care From the American College of Physicians and the Centers for Disease Control and Prevention. (Europe PMC, 2016)",
     "latest_url": "https://europepmc.org/article/MED/26785402",
-    "def_dx_gold": "รักษาตามอาการเป็นหลัก; antibiotics ให้เฉพาะ streptococcal pharyngitis. Cough >3 สัปดาห์ → CXR. เกณฑ์วินิจฉัยยืนยันอื่นไม่ได้ระบุไว้",
+    "def_dx_gold": "NICE/WHO: รักษาตามอาการเป็นหลัก; antibiotics ให้เฉพาะ streptococcal pharyngitis. Cough >3 สัปดาห์ → CXR. เกณฑ์วินิจฉัยยืนยันอื่นไม่ได้ระบุไว้",
     "stat_exam_order": [
       "พัก/น้ำ/น้ำเกลือล้างจมูก/ล้างมือ; isolate ถ้ามีไข้",
       "Dyspnea/SpO2 <94%/stridor → ER; ไข้ >3 วัน/คอแข็ง/ซึม → admit"
@@ -347,7 +487,27 @@
     "surface_dx_pearls": [
       "ห้าม aspirin ในเด็ก (Reye syndrome)",
       "ไอ >3 สัปดาห์ ต้อง CXR"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "None routine; rapid strep if pharyngitis",
+        "img": "None",
+        "rx": "Paracetamol/ibuprofen; penicillin V x10d if strep",
+        "return_gate": "Return if dyspnea, SpO2 <94%, fever >3d, stiff neck, AMS"
+      },
+      "er": {
+        "gate": "Dyspnea, SpO2 <94%, stridor, chest pain, sepsis",
+        "stat_labs": "CBC, BMP, blood culture if toxic",
+        "stat_img": "CXR; lateral neck if epiglottitis",
+        "orders": "O2, IV fluids, airway assessment, IV ATB if bacterial",
+        "dispo": "Admit epiglottitis/abscess/pneumonia/sepsis; ICU if airway threat"
+      },
+      "ipd": {
+        "core": "IV ATB per source, O2, fluids, airway monitoring",
+        "serial": "SpO2, temperature, WBC, cultures; airway exam",
+        "dc_gate": "Afebrile 24-48h, SpO2 >94% room air, tolerating PO, oral ATB plan"
+      }
+    }
   },
   {
     "id": "anorexia",
@@ -381,7 +541,7 @@
     ],
     "latest_update": "2026-12-07 · SEOM clinical guidelines for cancer anorexia-cachexia syndrome (2023). (Europe PMC, 2024)",
     "latest_url": "https://europepmc.org/article/MED/38822976",
-    "def_dx_gold": "น้ำหนักลด >10%/6 เดือน, BMI <18.5, cachexia → หา malignancy/infection. Screen depression + dysphagia. การตรวจยืนยันสาเหตุเฉพาะไม่ได้ระบุไว้",
+    "def_dx_gold": "WHO/ESPEN: น้ำหนักลด >10%/6 เดือน, BMI <18.5, cachexia → หา malignancy/infection. Screen depression + dysphagia. การตรวจยืนยันสาเหตุเฉพาะไม่ได้ระบุไว้",
     "stat_exam_order": [
       "Small frequent high-energy high-protein meals + ONS 2-3/day ระหว่างมื้อ",
       "Treat cause เสมอ + dental/oral care"
@@ -390,7 +550,27 @@
     "surface_dx_pearls": [
       "ระวัง refeeding syndrome: เริ่ม calories ต่ำ, monitor phosphate/K/Mg",
       "ผู้สูงอายุเบื่ออาหาร = red flag ของ malignancy/depression"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "CBC, BMP, LFT, TSH, HbA1c, CRP",
+        "img": "CXR; GI imaging if alarm symptoms",
+        "rx": "Treat cause; ONS 2-3/day; megestrol/mirtazapine if indicated",
+        "return_gate": "Return if weight loss >10%/6mo, dysphagia, GI bleed"
+      },
+      "er": {
+        "gate": "Severe dehydration, GI bleed, electrolyte disturbance, refeeding risk",
+        "stat_labs": "BMP, Mg/Phos, CBC, glucose",
+        "stat_img": "CXR; CT if malignancy suspected",
+        "orders": "IV fluids, correct electrolytes, NG/ONS if safe",
+        "dispo": "Admit severe malnutrition/refeeding risk; else OPD nutrition"
+      },
+      "ipd": {
+        "core": "Treat cause, nutrition support/ONS, thiamine before feeding if risk",
+        "serial": "Weight, intake, electrolytes (K/Phos/Mg) daily x3-5d",
+        "dc_gate": "Weight stable/improving, PO intake adequate, electrolyte safe, dietitian plan"
+      }
+    }
   },
   {
     "id": "hyperventilation",
@@ -424,7 +604,7 @@
     ],
     "latest_update": "2026-12-07 · Prevalence and Characteristics of Breathing Pattern Disorders in Adults With Refractory Chronic Cough or Inducible Laryngeal Obstruction: A Systematic Review. (Europe PMC, 2026)",
     "latest_url": "https://europepmc.org/article/MED/43016154",
-    "def_dx_gold": "Diagnosis of exclusion: เช็ก SpO2 + ECG ก่อนเสมอ ต้องตัด hypoxia/PE/ACS/DKA/sepsis/pneumothorax/asthma",
+    "def_dx_gold": "NICE/WHO: Diagnosis of exclusion: เช็ก SpO2 + ECG ก่อนเสมอ ต้องตัด hypoxia/PE/ACS/DKA/sepsis/pneumothorax/asthma",
     "stat_exam_order": [
       "Reassurance + controlled/diaphragmatic breathing",
       "ไม่ใช้ sedative routine; benzodiazepine เฉพาะ severe panic ระยะสั้น"
@@ -433,7 +613,27 @@
     "surface_dx_pearls": [
       "ห้าม paper-bag rebreathing (เสี่ยง hypoxia)",
       "สอนอาการ panic + follow-up anxiety"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "ABG/VBG, glucose, electrolytes; rule out organic cause",
+        "img": "CXR; ECG",
+        "rx": "Reassurance, controlled breathing, CBT/SSRI",
+        "return_gate": "Return if SpO2 <94%, chest pain, syncope, neuro deficit"
+      },
+      "er": {
+        "gate": "Hypoxia, PE, ACS, DKA, sepsis, pneumothorax, asthma",
+        "stat_labs": "ABG, glucose, troponin, D-dimer if PE suspected",
+        "stat_img": "ECG, CXR; CTPA if PE suspected",
+        "orders": "Treat cause; O2 if hypoxic; controlled breathing; avoid routine sedative",
+        "dispo": "Admit if organic cause; OPD if anxiety after workup"
+      },
+      "ipd": {
+        "core": "Treat underlying cause; anxiety counselling; avoid routine sedatives",
+        "serial": "SpO2, RR, ABG/VBG, vitals",
+        "dc_gate": "Organic causes excluded/treated, SpO2 normal, breathing control plan"
+      }
+    }
   },
   {
     "id": "muscle_cramps",
@@ -467,7 +667,7 @@
     ],
     "latest_update": "2026-12-07 · [Muscle cramps and muscle pain: considerations in diagnosis and treatment]. (Europe PMC, 2026)",
     "latest_url": "https://europepmc.org/article/MED/43055318",
-    "def_dx_gold": "Review diuretics/statin + screen neuropathy และ PAD. CK >10× + ปัสสาวะเข้ม → คิด rhabdomyolysis. การยืนยันตะคริวเฉพาะไม่ได้ระบุไว้",
+    "def_dx_gold": "AAFP/NICE: Review diuretics/statin + screen neuropathy และ PAD. CK >10× + ปัสสาวะเข้ม → คิด rhabdomyolysis. การยืนยันตะคริวเฉพาะไม่ได้ระบุไว้",
     "stat_exam_order": [
       "Stretch น่อง 30-60 วินาทีขณะเป็น + hydration/warm-up ก่อนออกกำลัง",
       "แก้ dehydration/electrolyte ที่ขาด; review ยา diuretics/statin"
@@ -476,7 +676,27 @@
     "surface_dx_pearls": [
       "Quinine ไม่ใช่ first-line: เสี่ยง thrombocytopenia, ห้ามใน G6PD/QT ยาว/ตั้งครรภ์",
       "ตะคริวกลางคืน: ยืดน่องก่อนนอน"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "BMP, Mg, Ca, CK if severe",
+        "img": "None",
+        "rx": "Stretch; Mg 300-400 mg/day; replace electrolytes",
+        "return_gate": "Return if dark urine, weakness, CK high"
+      },
+      "er": {
+        "gate": "Rhabdomyolysis (dark urine, CK >10x), compartment syndrome, weakness",
+        "stat_labs": "CK, BMP, Mg, Ca, urinalysis",
+        "stat_img": "None; compartment pressure if suspected",
+        "orders": "IV fluids, correct electrolytes, target urine output",
+        "dispo": "Admit if rhabdo/AKI/compartment syndrome; else OPD"
+      },
+      "ipd": {
+        "core": "IV hydration, electrolyte replacement, monitor for AKI/compartment",
+        "serial": "CK, BMP, urine output/color daily",
+        "dc_gate": "CK trending down, normal electrolytes, urine clear, pain controlled"
+      }
+    }
   },
   {
     "id": "hyperk",
@@ -511,7 +731,7 @@
     ],
     "latest_update": "2026-12-10 · KDIGO / AHA Acute Hyperkalemia Management Protocol",
     "latest_url": "https://europepmc.org/search?query=hyperkalemia+emergency+management+guideline",
-    "def_dx_gold": "Serum K ร่วม ECG: peaked T / wide QRS / sine wave หรือ K ≥6.5 = calcium gluconate ทันที. ECG ปกติ+ไม่มีเหตุ → ตรวจซ้ำตัด pseudo (hemolysis/tourniquet นาน/WBC-platelet สูงมาก)",
+    "def_dx_gold": "KDIGO / AHA 2024: Serum K ร่วม ECG: peaked T / wide QRS / sine wave หรือ K ≥6.5 = calcium gluconate ทันที. ECG ปกติ+ไม่มีเหตุ → ตรวจซ้ำตัด pseudo (hemolysis/tourniquet นาน/WBC-platelet สูงมาก)",
     "stat_exam_order": [
       "หยุด K-raisers: ACEi/ARB, spironolactone, NSAIDs, KCl, TMP-SMX, beta-blocker",
       "ECG + continuous monitor + IV access; ซ้ำ K/glucose ทุก 1-2h หลัง insulin"
@@ -520,7 +740,27 @@
     "surface_dx_pearls": [
       "Calcium กันหัวใจแต่ไม่ลด K — ต้อง shift + ขับ K ออกต่อเสมอ; ห้ามผสม NaHCO3 สายเดียวกัน",
       "K ≥6.0 + ECG ยังผิดปกติ 10 นาทีหลัง calcium → ซ้ำ calcium gluconate 10 mL ได้"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "BMP repeat, ECG; check hemolysis",
+        "img": "ECG",
+        "rx": "Stop K-raisers; low-K diet; K binder if mild",
+        "return_gate": "Return if K ≥6.0 or ECG change; recheck 1-2d"
+      },
+      "er": {
+        "gate": "K ≥6.5, ECG changes (peaked T, wide QRS, sine wave), oliguria/ESRD",
+        "stat_labs": "BMP, glucose, ABG, Mg/Ca",
+        "stat_img": "ECG continuous",
+        "orders": "Ca gluconate 10-20 mL IV, insulin 10 U + D50, salbutamol neb; furosemide/binder",
+        "dispo": "ICU/dialysis if refractory; admit; telemetry"
+      },
+      "ipd": {
+        "core": "Stop K-raisers, IV calcium if ECG change, insulin/glucose, binder, dialysis if ESRD",
+        "serial": "K/glucose q1-2h after insulin then q4-6h; ECG monitoring",
+        "dc_gate": "K <5.5 stable, ECG normal, off culprit/on binder, renal follow-up"
+      }
+    }
   },
   {
     "id": "hypok",
@@ -555,7 +795,7 @@
     ],
     "latest_update": "2026-12-10 · Potassium Disorders & Thyrotoxic Periodic Paralysis Practical Guide",
     "latest_url": "https://europepmc.org/search?query=hypokalemia+management+guideline",
-    "def_dx_gold": "K 2.5-3.4 ไม่มีอาการ/ECG ปกติ = mild-moderate; K <2.5 หรือ ECG เปลี่ยน/อ่อนแรง = severe. คู่กับ ECG (flattened T/U wave/ST depression/QT ยาว), Mg, VBG/electrolyte, urine K/Cr หาเหตุ",
+    "def_dx_gold": "KDIGO / UpToDate: K 2.5-3.4 ไม่มีอาการ/ECG ปกติ = mild-moderate; K <2.5 หรือ ECG เปลี่ยน/อ่อนแรง = severe. คู่กับ ECG (flattened T/U wave/ST depression/QT ยาว), Mg, VBG/electrolyte, urine K/Cr หาเหตุ",
     "stat_exam_order": [
       "แก้ hypomagnesemia คู่เสมอ — Mg ต่ำ K ไม่ขึ้น",
       "หาเหตุ: ท้องเสีย/อาเจียน, diuretics, TPP, RTA, hyperaldosteronism"
@@ -564,7 +804,27 @@
     "surface_dx_pearls": [
       "ห้าม IV push KCl เด็ดขาด; ห้ามผสมใน dextrose ช่วงแรก",
       "K ไม่ขึ้น = 90% มี Mg ต่ำซ่อนอยู่; TPP ระวัง rebound hyperkalemia"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "BMP, Mg, ECG; urine K if renal loss",
+        "img": "ECG",
+        "rx": "KCl PO 20-40 mEq q4-6h; Mg replacement",
+        "return_gate": "Return if weakness, palpitations, K <2.5"
+      },
+      "er": {
+        "gate": "K <2.5, arrhythmia, paralysis, respiratory weakness, digoxin",
+        "stat_labs": "BMP, Mg, ABG, digoxin level",
+        "stat_img": "ECG monitor",
+        "orders": "IV KCl ≤10-20 mEq/h (peripheral ≤40 mEq/L), MgSO4 2 g; monitor",
+        "dispo": "ICU if arrhythmia/severe; admit; telemetry"
+      },
+      "ipd": {
+        "core": "IV/oral KCl with Mg correction; monitor ECG/IV site",
+        "serial": "K q2-4h during IV then q6-12h; Mg, urine output",
+        "dc_gate": "K ≥3.5 stable, Mg normal, no arrhythmia, oral replacement/plan"
+      }
+    }
   },
   {
     "id": "hypona",
@@ -599,7 +859,7 @@
     ],
     "latest_update": "2026-12-10 · European Clinical Practice Guideline on Diagnosis & Treatment of Hyponatraemia",
     "latest_url": "https://europepmc.org/search?query=hyponatremia+clinical+practice+guideline",
-    "def_dx_gold": "ประเมิน volume status (hypo/eu/hypervolemic) + Serum Osm, Urine Osm/Na, TFT, morning cortisol ตัด adrenal insufficiency/hypothyroidism",
+    "def_dx_gold": "ESE / ESICM 2024: ประเมิน volume status (hypo/eu/hypervolemic) + Serum Osm, Urine Osm/Na, TFT, morning cortisol ตัด adrenal insufficiency/hypothyroidism",
     "stat_exam_order": [
       "หยุดตัวก่อ SIADH/hyponatremia: thiazide, SSRI, carbamazepine, PPI, NSAIDs",
       "ตาม Serum Na ทุก 2-4h ใน 24h แรก; เฝ้า water diuresis"
@@ -608,7 +868,27 @@
     "surface_dx_pearls": [
       "เพิ่ม Na แค่ 4-6 mEq/L ในชั่วโมงแรกพอหยุดชัก/ลดสมองบวม",
       "หยุด thiazide + ให้ NSS → aquaresis ทำ Na พุ่ง ต้องเฝ้า"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Serum/urine osm, urine Na, TSH, cortisol",
+        "img": "None; CXR if SIADH workup",
+        "rx": "Fluid restrict; treat cause; salt/urea",
+        "return_gate": "Return if seizure, confusion, vomiting"
+      },
+      "er": {
+        "gate": "Seizure/coma/obtundation (symptomatic hyponatremia)",
+        "stat_labs": "BMP, serum/urine osm, urine Na, glucose",
+        "stat_img": "CT brain if AMS",
+        "orders": "3% NaCl 100-150 mL over 10-20 min; target +4-6 mEq/L; DDAVP if overcorrection",
+        "dispo": "ICU if symptomatic; correct ≤8-10 mEq/L/24h"
+      },
+      "ipd": {
+        "core": "Fluid restriction/cause; hypertonic saline if symptomatic; D5W/DDAVP if overcorrection",
+        "serial": "Na q2-4h in first 24h, then q6-12h; urine output/osm",
+        "dc_gate": "Na stable 130-135, asymptomatic, cause addressed, oral plan"
+      }
+    }
   },
   {
     "id": "hyperna",
@@ -641,16 +921,36 @@
     ],
     "latest_update": "2026-12-10 · Hypernatremia Evaluation & Free Water Replacement Protocol",
     "latest_url": "https://europepmc.org/search?query=hypernatremia+management+guideline",
-    "def_dx_gold": "Na/glucose/BUN-Cr/Urine Osm-Na + แยกเหตุใกล้ตัว: ขาดน้ำสูงอายุ, osmotic diuresis, DI (urine osm <300, polyuria >3 L/day). FWD = 0.5 (ชาย)/0.45 (หญิง-สูงอายุ) × BW × [(Na/140)-1]",
+    "def_dx_gold": "NEJM / UpToDate: Na/glucose/BUN-Cr/Urine Osm-Na + แยกเหตุใกล้ตัว: ขาดน้ำสูงอายุ, osmotic diuresis, DI (urine osm <300, polyuria >3 L/day). FWD = 0.5 (ชาย)/0.45 (หญิง-สูงอายุ) × BW × [(Na/140)-1]",
     "stat_exam_order": [
-      "Hypovolemia/shock: NSS จน hemodynamic stable ก่อน แล้วค่อย hypotonic fluid",
+      "Hypovolemia/shock: NSS จน hemodynamic stable ก่อน แล้วค่อยให้ hypotonic fluid",
       "ตาม Na ทุก 4-6h + บวก insensible ~30-50 mL/h และ urine/GI loss"
     ],
     "dont_miss_worst_case": "Na >160 / ซึม-ชัก / shock / DI → admit. Chronic: ลด >10 mEq/L/24h เสี่ยง cerebral edema/ชัก",
     "surface_dx_pearls": [
       "NSS อย่างเดียวในขาดน้ำบริสุทธิ์ Na ไม่ลง อาจสูงขึ้นอีก",
       "สูงอายุติดเตียง + ไข้/กินน้อย = กลุ่มเจอบ่อยสุดใน ER ไทย"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "BMP, urine osm/Na; assess volume",
+        "img": "None",
+        "rx": "Free water PO/NG; hypotonic fluid",
+        "return_gate": "Return if AMS, seizure, Na >155"
+      },
+      "er": {
+        "gate": "Na >160, AMS/seizure, shock/severe dehydration, DI",
+        "stat_labs": "BMP, glucose, urine osm/Na",
+        "stat_img": "CT brain if AMS",
+        "orders": "NSS if shock then hypotonic fluid; correct ≤8-10 mEq/L/24h",
+        "dispo": "Admit/ICU if severe or DI; monitor Na q4-6h"
+      },
+      "ipd": {
+        "core": "Hypotonic fluid/free water; correct rate ≤8-10 mEq/L/24h; treat cause/DI",
+        "serial": "Na q4-6h, urine output, weight, neuro status",
+        "dc_gate": "Na <150 stable, neuro normal, tolerating enteral water, cause plan"
+      }
+    }
   },
   {
     "id": "ca_disorder",
@@ -684,7 +984,7 @@
     ],
     "latest_update": "2026-12-10 · Endocrine Society Clinical Practice Guideline on Hypercalcemia & Hypocalcemia",
     "latest_url": "https://europepmc.org/search?query=hypercalcemia+hypocalcemia+guideline",
-    "def_dx_gold": "Corrected Ca = Ca + 0.8×(4.0-Albumin) หรือ ionized Ca + ECG (hyperCa: QT สั้น; hypoCa: QT ยาว), PTH, 25-OH Vit D, Mg, Phos, Cr",
+    "def_dx_gold": "Endocrine Society 2024: Corrected Ca = Ca + 0.8×(4.0-Albumin) หรือ ionized Ca + ECG (hyperCa: QT สั้น; hypoCa: QT ยาว), PTH, 25-OH Vit D, Mg, Phos, Cr",
     "stat_exam_order": [
       "HyperCa >12-14: NSS hydration เป้า urine 100-150 mL/h + calcitonin; volume เต็มก่อนค่อย furosemide",
       "HypoCa รุนแรง (tetany/ชัก/QT ยาว): calcium gluconate IV drip + แก้ Mg"
@@ -693,7 +993,27 @@
     "surface_dx_pearls": [
       "HyperCa ใน OPD 90% = primary hyperparathyroidism; ใน IPD 90% = malignancy",
       "หลังผ่าตัด thyroid/parathyroid: เฝ้า hypoCa 24-72h แรก"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Corrected Ca, albumin, PTH, PTHrP, 25-OH D, Cr",
+        "img": "None routine; bone scan if malignancy",
+        "rx": "HyperCa: hydration ± calcitonin/bisphosphonate; HypoCa: oral Ca + calcitriol",
+        "return_gate": "Return if Ca >14 or tetany/seizure"
+      },
+      "er": {
+        "gate": "Ca >14, AMS, AKI, arrhythmia; tetany/laryngospasm/seizure/QTc >500",
+        "stat_labs": "Ionized Ca, albumin, Mg, Phos, Cr, PTH",
+        "stat_img": "ECG",
+        "orders": "HyperCa: NSS 200-300 mL/h + calcitonin; HypoCa: Ca gluconate IV",
+        "dispo": "Admit severe; ICU if arrhythmia/laryngospasm"
+      },
+      "ipd": {
+        "core": "IV fluids + calcitonin/bisphosphonate for hyperCa; IV/oral Ca for hypoCa",
+        "serial": "Ionized Ca q6-12h; Mg/Phos, Cr, ECG monitoring",
+        "dc_gate": "Ca 8.5-10 stable, no tetany/arrhythmia, oral maintenance plan"
+      }
+    }
   },
   {
     "id": "acs",
@@ -728,7 +1048,7 @@
     ],
     "latest_update": "2026-12-10 · ESC Guidelines for the Management of Acute Coronary Syndromes",
     "latest_url": "https://europepmc.org/search?query=acute+coronary+syndrome+ESC+guideline",
-    "def_dx_gold": "ECG 12-lead ≤10 นาที + hs-Troponin 0/1h หรือ 0/2h. ST elevation ≥2 leads / new LBBB / posterior MI → Cath Lab ทันที",
+    "def_dx_gold": "ESC 2023 / ACC-AHA: ECG 12-lead ≤10 นาที + hs-Troponin 0/1h หรือ 0/2h. ST elevation ≥2 leads / new LBBB / posterior MI → Cath Lab ทันที",
     "stat_exam_order": [
       "ASA 162-325 mg เคี้ยวทันที + P2Y12 loading",
       "Defibrillator pad, ECG/SpO2 ต่อเนื่อง, IV 2 เส้น; O2 เฉพาะ SpO2 <90%",
@@ -738,7 +1058,27 @@
     "surface_dx_pearls": [
       "Time is muscle — ECG เข้าเกณฑ์ STEMI อย่ารอ Troponin",
       "สงสัย RV infarct หรือ sildenafil <24h: ห้าม nitrate/morphine"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "ECG within 10 min, troponin, CBC, BMP, lipid, glucose",
+        "img": "ECG; CXR; echo",
+        "rx": "ASA + P2Y12 + statin; refer ER if ACS",
+        "return_gate": "Any chest pain → ER; stable angina f/u cardiology"
+      },
+      "er": {
+        "gate": "ST elevation/new LBBB, ongoing pain, shock, arrhythmia",
+        "stat_labs": "Serial troponin, CBC, BMP, glucose, lipid, coagulation",
+        "stat_img": "12-lead ECG 10 min, CXR, echo",
+        "orders": "ASA 162-325 chew + ticagrelor 180 + atorvastatin 80; PCI ≤90 min; enoxaparin/UFH; NTG SL",
+        "dispo": "Cath lab/CCU; fibrinolytic if PCI >120 min; ICU if shock"
+      },
+      "ipd": {
+        "core": "DAPT + high-intensity statin + anticoagulant; PCI/CABG plan; monitor rhythm",
+        "serial": "Troponin, ECG, vitals, CBC/BMP, bleeding/access site",
+        "dc_gate": "Pain-free, hemodynamically stable, DAPT/statin, cardiac rehab + f/u"
+      }
+    }
   },
   {
     "id": "stroke",
@@ -772,7 +1112,7 @@
     ],
     "latest_update": "2026-12-10 · AHA/ASA Acute Ischemic Stroke & ICH Management Guidelines",
     "latest_url": "https://europepmc.org/search?query=acute+ischemic+stroke+thrombolysis+guideline",
-    "def_dx_gold": "DTX ทันที + CT brain ไม่ใช้คอนทราสต์ ≤25 นาที. ห้าม ASA/anticoagulant/rt-PA ก่อนตัดเลือดออก",
+    "def_dx_gold": "AHA/ASA 2024 / Thai Stroke: DTX ทันที + CT brain ไม่ใช้คอนทราสต์ ≤25 นาที. ห้าม ASA/anticoagulant/rt-PA ก่อนตัดเลือดออก BEFAST + LKW ≤4.5 ชม. (LVO ≤24 ชม.) → Stroke Fast Track; ซัก LKW/NIHSS ให้แม่นยำ",
     "stat_exam_order": [
       "LKW ให้แม่นยำ + NIHSS",
       "Dysphagia screen ก่อนกินน้ำ/ยา",
@@ -782,7 +1122,27 @@
     "surface_dx_pearls": [
       "น้ำตาลต่ำเลียนแบบ stroke ได้ทุกอย่าง — DTX ก่อนเสมอ",
       "หลัง rt-PA 24h: เลี่ยง NG/Foley/arterial puncture ถ้าไม่จำเป็น"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Glucose, CBC, BMP, coagulation, lipid",
+        "img": "CT brain; CTA if LVO suspected",
+        "rx": "ASA if ischemic after ICH excluded; control risk factors",
+        "return_gate": "BEFAST → ER; TIA clinic"
+      },
+      "er": {
+        "gate": "BEFAST + LKW ≤4.5h (LVO ≤24h)",
+        "stat_labs": "DTX, CBC, BMP, coagulation, troponin",
+        "stat_img": "Non-contrast CT ≤25 min; CTA",
+        "orders": "Alteplase 0.9 mg/kg if ≤4.5h and BP <185/110; ASA if no thrombolysis",
+        "dispo": "Stroke unit/ICU; thrombectomy if LVO; neurosurgery if hemorrhage"
+      },
+      "ipd": {
+        "core": "Stroke unit care, swallow screen, DAPT/anticoagulant plan, BP control, rehab",
+        "serial": "NIHSS, BP, glucose, neuro checks, swallowing; repeat imaging if decline",
+        "dc_gate": "Stable neuro, swallow safe, BP controlled, rehab + secondary prevention plan"
+      }
+    }
   },
   {
     "id": "sepsis",
@@ -816,7 +1176,7 @@
     ],
     "latest_update": "2026-12-10 · Surviving Sepsis Campaign International Guidelines",
     "latest_url": "https://europepmc.org/search?query=surviving+sepsis+campaign+guideline",
-    "def_dx_gold": "Hour-1 bundle: Lactate + hemoculture 2 ขวดก่อน ATB (ห้ามช้าเกิน 45 นาที) + เจาะ lactate ซ้ำ 2-4h",
+    "def_dx_gold": "Surviving Sepsis 2021/2024: Hour-1 bundle: Lactate + hemoculture 2 ขวดก่อน ATB (ห้ามช้าเกิน 45 นาที) + เจาะ lactate ซ้ำ 2-4h ในข้อมูลนี้: qSOFA ≥2 (RR ≥22, SBP ≤100, altered mentation) หรือ lactate >2 = ความรุนแรงสูง ต้อง ICU",
     "stat_exam_order": [
       "ATB ≤1h (septic shock) / ≤3h (ไม่มี shock) ตามแหล่งติดเชื้อ",
       "Lactate ≥4: crystalloid 30 mL/kg ภายใน 3h แรก",
@@ -826,7 +1186,27 @@
     "surface_dx_pearls": [
       "ไทย: เบาหวาน/CKD + sepsis = นึกถึง melioidosis → ceftazidime/meropenem",
       "Norepinephrine ผ่าน peripheral เส้นใหญ่ได้เลย ไม่ต้องรอ central line"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Lactate, CBC, BMP, cultures if unstable",
+        "img": "CXR; source imaging",
+        "rx": "Refer ER; do not delay antibiotics",
+        "return_gate": "qSOFA ≥2 or lactate >2 → ER now"
+      },
+      "er": {
+        "gate": "qSOFA ≥2, lactate >2, hypotension, mottling, oliguria",
+        "stat_labs": "Lactate, 2 blood cultures, CBC, BMP, LFT, coag, urinalysis",
+        "stat_img": "CXR, US/CT source",
+        "orders": "Broad IV ATB ≤1h; crystalloid 30 mL/kg if lactate ≥4/shock; norepinephrine MAP ≥65",
+        "dispo": "ICU if shock; source control ≤6-12h; admit"
+      },
+      "ipd": {
+        "core": "IV ATB + fluid/vasopressor, source control, organ support",
+        "serial": "Lactate, vitals/MAP, urine output, cultures, BMP/LFT q12-24h",
+        "dc_gate": "Afebrile, off vasopressors, lactate normal, source controlled, oral plan"
+      }
+    }
   },
   {
     "id": "dengue",
@@ -860,7 +1240,7 @@
     ],
     "latest_update": "2026-12-10 · แนวทางการวินิจฉัยและรักษาโรคไข้เลือดออกเดงกี กรมการแพทย์",
     "latest_url": "https://europepmc.org/search?query=dengue+hemorrhagic+fever+management+guideline",
-    "def_dx_gold": "CBC + Hct ทุกวัน โดยเฉพาะวันที่ 3-6 (ช่วงไข้ลง = critical phase) ควบคู่ warning signs",
+    "def_dx_gold": "WHO / กรมการแพทย์ ไทย: CBC + Hct ทุกวัน โดยเฉพาะวันที่ 3-6 (ช่วงไข้ลง = critical phase) ควบคู่ warning signs การยืนยันด้วย serology/NS1 ไม่ได้ระบุในข้อมูลนี้ — อาศัยภาพทางคลินิกของไข้ร่วม warning signs และแนวโน้ม Hct สูงขึ้นพร้อม platelet ลดเร็ว",
     "stat_exam_order": [
       "นับ urine output (เป้า 0.5 mL/kg/h) + สีอุจจาระ (melena)",
       "เฝ้า: ปวดท้องใต้ชายโครงขวา, อาเจียนตลอด, เลือดออกไรฟัน/กำเดา, ซึม, ตับโต >2 cm"
@@ -869,7 +1249,27 @@
     "surface_dx_pearls": [
       "อันตรายที่สุดคือวันที่ไข้ลง ไม่ใช่ช่วงไข้สูง",
       "Platelet <10,000-20,000 ไม่มีเลือดออกรุนแรง ไม่ให้แบบป้องกัน. ห้าม NSAID/ASA/steroid/IM"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "CBC + Hct daily day 3-6, NS1/dengue serology",
+        "img": "US if plasma leak suspected",
+        "rx": "Paracetamol only; ORS; avoid NSAID/aspirin",
+        "return_gate": "Daily review; return if warning signs"
+      },
+      "er": {
+        "gate": "Warning signs, shock, narrow pulse pressure, bleeding",
+        "stat_labs": "CBC/Hct serial, platelet, LFT, Cr, coag",
+        "stat_img": "US chest/abdomen if leak/effusion",
+        "orders": "NSS/RLS 5-7 mL/kg/h titrate; bolus 10-20 mL/kg if shock; monitor UO",
+        "dispo": "Admit DHF/DSS; ICU if shock/bleeding"
+      },
+      "ipd": {
+        "core": "IV fluid titration per critical phase, monitor leak/bleeding, avoid NSAID",
+        "serial": "Hct/platelet q4-6h, urine output, vitals, perfusion; LFT/Cr",
+        "dc_gate": "Afebrile >24-48h, Hct stable, platelets recovering, oral intake, warning review"
+      }
+    }
   },
   {
     "id": "adhf",
@@ -903,7 +1303,7 @@
     ],
     "latest_update": "2026-12-10 · ESC Guidelines for Acute and Chronic Heart Failure",
     "latest_url": "https://europepmc.org/search?query=acute+decompensated+heart+failure+guideline",
-    "def_dx_gold": "แยก Wet & Warm vs Wet & Cold (อาการ/BP/urine/lactate) + หา trigger CHAMPIT (ACS/HTN/arrhythmia/mechanical/PE/infection/tamponade/ขาดยา-เค็ม). การยืนยันเฉพาะอื่นไม่ได้ระบุไว้",
+    "def_dx_gold": "ESC/ACC-AHA: อาการ congestion (น้ำเกิน) ± hypoperfusion (ตัวเย็น/oliguria) + หลักฐานหัวใจและความแออัดจาก natriuretic peptide และภาพ congestion/การทำงานหัวใจ. แยก Wet & Warm/Cold + หา trigger CHAMPIT; Cold + SBP <90/lactate สูง = cardiogenic shock",
     "stat_exam_order": [
       "นั่งหัวสูง Fowler; O2 ถ้า SpO2 <90%; NIV เร็วถ้าหอบมาก",
       "เช็ก urine ใน 2h หลัง furosemide (เป้า >100-150 mL/h) + ชั่งน้ำหนักทุกวัน, จำกัดน้ำ <1.5 L/day เกลือ <2 g/day"
@@ -912,7 +1312,27 @@
     "surface_dx_pearls": [
       "Urine <100-150 mL/h ใน 2h: furosemide ×2 ทันที ไม่ต้องรอวันรุ่งขึ้น",
       "SGLT2i เริ่มก่อนจำหน่ายได้ ใช้ได้ทั้ง HFrEF และ HFpEF"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "BNP, BMP, CBC, TSH, LFT",
+        "img": "CXR; echo",
+        "rx": "Optimize GDMT; diuretic; fluid/salt restriction",
+        "return_gate": "Return if dyspnea at rest, SpO2 <90%, weight ↑"
+      },
+      "er": {
+        "gate": "Wet & cold, SBP <90, lactate high, SpO2 <90, pulmonary edema",
+        "stat_labs": "BNP, BMP, troponin, CBC, lactate, LFT",
+        "stat_img": "CXR, ECG, bedside echo",
+        "orders": "Furosemide IV ± NTG; NIV if pulmonary edema; O2",
+        "dispo": "ICU if shock/resp failure; admit; daily weight/urine"
+      },
+      "ipd": {
+        "core": "IV diuretic ± vasodilator, fluid/salt restriction, GDMT optimization",
+        "serial": "Weight, strict intake/output, BMP, SpO2, orthostatic vitals daily",
+        "dc_gate": "Euvolemic, K/Cr safe, tolerating oral diuretic, GDMT, daily weight plan"
+      }
+    }
   },
   {
     "id": "af_svt",
@@ -946,7 +1366,7 @@
     ],
     "latest_update": "2026-12-10 · ESC Guidelines for the Management of Atrial Fibrillation",
     "latest_url": "https://europepmc.org/search?query=atrial+fibrillation+ESC+guideline",
-    "def_dx_gold": "SVT = narrow regular; AF แยกตาม LVEF ≥40% vs <40%. ตัด pre-excited AF (WPW + irregular wide-complex) ก่อน AV blocker. CHA2DS2-VA + TFT/K/Mg/infection/alcohol หาเหตุ",
+    "def_dx_gold": "ESC 2024 / ACC-AHA: SVT = narrow regular; AF แยกตาม LVEF ≥40% vs <40%. ตัด pre-excited AF (WPW + irregular wide-complex) ก่อน AV blocker. CHA2DS2-VA + TFT/K/Mg/infection/alcohol หาเหตุ",
     "stat_exam_order": [
       "SVT เสถียร: modified Valsalva → adenosine 6→12→12 mg rapid push + flush",
       "AF: rate control ตาม LVEF; CHA2DS2-VA ≥2 → DOAC (mechanical valve/MS แรง → warfarin)"
@@ -955,7 +1375,27 @@
     "surface_dx_pearls": [
       "Modified Valsalva: SVT หาย ~17% → >40% ไม่ใช้ยา",
       "เป้า resting HR เริ่มต้น <110 bpm (lenient)"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "TSH, BMP, CBC",
+        "img": "ECG; echo",
+        "rx": "Rate control beta-blocker/diltiazem; DOAC if CHA2DS2-VA ≥2",
+        "return_gate": "Return if palpitations + syncope/chest pain/dyspnea"
+      },
+      "er": {
+        "gate": "Unstable: hypotension, chest pain, pulmonary edema, AMS; HR >150 with SBP <90",
+        "stat_labs": "BMP, Mg, TSH, troponin, CBC",
+        "stat_img": "ECG, CXR, echo",
+        "orders": "Synchronized cardioversion if unstable; adenosine for stable SVT; rate control",
+        "dispo": "ICU if unstable; telemetry; admit; anticoagulation plan"
+      },
+      "ipd": {
+        "core": "Rate/rhythm control, anticoagulation per risk, treat precipitant",
+        "serial": "Telemetry/ECG, HR/BP, BMP/Mg, TSH; bleeding check",
+        "dc_gate": "Rate <110 stable, anticoagulation planned, cause treated, follow-up echo"
+      }
+    }
   },
   {
     "id": "copd",
@@ -989,7 +1429,7 @@
     ],
     "latest_update": "2026-12-10 · GOLD Global Strategy for Prevention, Diagnosis and Management of COPD",
     "latest_url": "https://europepmc.org/search?query=COPD+exacerbation+GOLD+guideline",
-    "def_dx_gold": "ABG ตัดสิน: BiPAP เร็วถ้า pH <7.35 + PaCO2 >45; intubate ถ้า pH <7.25-30 + ซึมลง. เจ็บแปลบข้างเดียว+ปอดเงียบ → CXR/POCUS ตัด pneumothorax. Spirometry ไม่ได้ระบุไว้",
+    "def_dx_gold": "GOLD: มีปัจจัยเสี่ยง/สัมผัส + อาการเรื้อรัง + post-bronchodilator FEV1/FVC <0.70. กำเริบตัดสินด้วย ABG: BiPAP ถ้า pH <7.35 + PaCO2 >45; intubate ถ้า pH <7.25-30 + ซึมลง",
     "stat_exam_order": [
       "Controlled O2 เป้า SpO2 88-92% เท่านั้น; พ่นยา air-driven กัน CO2 ค้าง",
       "Steroid 5 วัน; antibiotic เฉพาะ purulence + หอบ/volume เพิ่ม หรือใช้ ventilator"
@@ -998,7 +1438,27 @@
     "surface_dx_pearls": [
       "Steroid 5 วัน = 14 วัน ผลข้างเคียงน้อยกว่า",
       "ระยะยาวหลักคือ LABA+LAMA ไม่ใช่ ICS เดี่ยว"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "SpO2, ABG if severe, CBC",
+        "img": "CXR",
+        "rx": "SABA/SAMA; ICS-formoterol; prednisolone; ATB if purulent",
+        "return_gate": "Return if SpO2 <88%, AMS, increased dyspnea/sputum"
+      },
+      "er": {
+        "gate": "SpO2 <88% despite O2, AMS (CO2 narcosis), pH <7.25-7.30, unstable",
+        "stat_labs": "ABG, CBC, BMP, sputum culture",
+        "stat_img": "CXR; ECG",
+        "orders": "Controlled O2 SpO2 88-92%, salbutamol+ipratropium neb, prednisolone, ATB, NIV",
+        "dispo": "ICU if NIV failure/intubation; admit; smoking cessation"
+      },
+      "ipd": {
+        "core": "Controlled O2 88-92%, nebulizers, steroid, ATB, NIV as needed",
+        "serial": "ABG/VBG, SpO2, work of breathing, sputum; BMP",
+        "dc_gate": "SpO2 88-92% on minimal O2, pH normalized, inhaler/action plan, quit support"
+      }
+    }
   },
   {
     "id": "cap",
@@ -1032,7 +1492,7 @@
     ],
     "latest_update": "2026-12-10 · ATS/IDSA Community-Acquired Pneumonia Clinical Practice Guideline",
     "latest_url": "https://europepmc.org/search?query=community+acquired+pneumonia+guideline",
-    "def_dx_gold": "CXR + CURB-65 (Confusion/BUN>20/RR≥30/BP<90-60/อายุ≥65) + SpO2 ทุกราย; admit ส่ง sputum Gram/C&S + hemoculture",
+    "def_dx_gold": "ATS/IDSA / สมาคมอุรเวชช์ฯ: CXR + CURB-65 (Confusion/BUN>20/RR≥30/BP<90-60/อายุ≥65) + SpO2 ทุกราย; admit ส่ง sputum Gram/C&S + hemoculture ส่ง CXR ทุกราย (infiltrates) คู่ CBC/BUN-Cr/electrolyte",
     "stat_exam_order": [
       "CURB-65 0-1 = OPD แข็งแรง; ≥2 = admit; ≥3 หรือ vasopressor/ventilator = ICU",
       "CBC/BUN-Cr/electrolyte คู่กับ CXR ทุกราย"
@@ -1041,7 +1501,27 @@
     "surface_dx_pearls": [
       "ไทย เบาหวาน/ลุยดินน้ำ + CAP รุนแรง: นึกถึง melioidosis — ceftriaxone เอาไม่อยู่",
       "ATB 5 วันพอ ถ้าไข้ลงและอาการคงที่ ≥48-72h"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "CBC, BMP, CRP; sputum if TB suspected",
+        "img": "CXR",
+        "rx": "Amoxicillin/doxycycline (CURB-65 0-1); amox-clav + azithro if comorbid",
+        "return_gate": "Return if CURB-65 ≥2, SpO2 <92%, worsening"
+      },
+      "er": {
+        "gate": "CURB-65 ≥2, SpO2 <92%, multilobar/effusion, sepsis",
+        "stat_labs": "CBC, BMP, blood culture, lactate, CRP",
+        "stat_img": "CXR; US/CT if effusion",
+        "orders": "Ceftriaxone + azithromycin IV; O2; fluids",
+        "dispo": "Admit; ICU if CURB-65 ≥3/ventilator/vasopressor; TB workup if chronic"
+      },
+      "ipd": {
+        "core": "IV/oral ATB per severity, O2, fluids, VTE prophylaxis",
+        "serial": "SpO2, temperature, WBC/CRP, BMP; repeat CXR if poor response",
+        "dc_gate": "Afebrile 24-48h, SpO2 stable, able to take PO, oral ATB completion"
+      }
+    }
   },
   {
     "id": "status_epilepticus",
@@ -1075,7 +1555,7 @@
     ],
     "latest_update": "2026-12-10 · American Epilepsy Society Guideline on Treatment of Convulsive Status Epilepticus",
     "latest_url": "https://europepmc.org/search?query=status+epilepticus+guideline",
-    "def_dx_gold": "ชัก ≥5 นาที หรือชักซ้ำโดยไม่ฟื้น = SE ทันที อย่ารอครบ 30 นาที + DTX, electrolyte (Na/Ca/Mg), CBC, BUN/Cr, LFT, drug level/tox, CT brain",
+    "def_dx_gold": "AES / Neurocritical Care: ชัก ≥5 นาที หรือชักซ้ำโดยไม่ฟื้น = SE ทันที อย่ารอครบ 30 นาที + DTX, electrolyte (Na/Ca/Mg), CBC, BUN/Cr, LFT, drug level/tox, CT brain",
     "stat_exam_order": [
       "0-5 นาที: airway/O2/ตะแคงหน้า/DTX ทันที (ต่ำ <60 → glucose + thiamine)",
       "5-20' benzodiazepine → 20-40' second-line 1 ตัว → 40'+ intubate + anesthetic drip + ICU. ห้ามงัดปาก"
@@ -1084,7 +1564,27 @@
     "surface_dx_pearls": [
       "Levetiracetam 60/max 4.5 g เป็น second-line เร็วและปลอดภัยสุดใน ER",
       "เป็นลมชักเดิม: ขาดยา/อดนอน/ติดเชื้อ; รายใหม่: Na ต่ำ/น้ำตาลต่ำ/withdrawal/stroke"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Glucose, electrolytes, AED levels, tox if indicated",
+        "img": "CT brain if new/focal",
+        "rx": "Optimize AED; rescue benzodiazepine plan",
+        "return_gate": "Any seizure >5 min → ER"
+      },
+      "er": {
+        "gate": "Seizure ≥5 min or repeated without recovery",
+        "stat_labs": "DTX, BMP, Mg, Ca, CBC, AED levels, tox, cultures",
+        "stat_img": "CT brain; CXR if aspiration",
+        "orders": "BZD → levetiracetam/valproate/phenytoin → intubate + anesthetic drip",
+        "dispo": "ICU; admit; neuro consult; meningitis coverage if febrile"
+      },
+      "ipd": {
+        "core": "Anesthetic infusion/EEG monitoring, AED load, treat cause, airway",
+        "serial": "EEG, vitals/SpO2, AED levels, BMP, neuro status",
+        "dc_gate": "Seizure-free ≥24-48h, awake, oral AED regimen, neuro follow-up"
+      }
+    }
   },
   {
     "id": "uti_pyelo",
@@ -1117,7 +1617,7 @@
     ],
     "latest_update": "2026-12-10 · EAU Guidelines on Urological Infections",
     "latest_url": "https://europepmc.org/search?query=acute+pyelonephritis+UTI+guideline",
-    "def_dx_gold": "UA + urine culture ก่อน ATB เสมอใน pyelonephritis/complicated/ชาย/ตั้งครรภ์; ไข้ไม่ลง 48-72h → KUB ultrasound/CT ตัดนิ่วอุด",
+    "def_dx_gold": "IDSA / EAU 2024: UA + urine culture ก่อน ATB เสมอใน pyelonephritis/complicated/ชาย/ตั้งครรภ์; ไข้ไม่ลง 48-72h → KUB ultrasound/CT ตัดนิ่วอุด แยก cystitis ออกจาก pyelonephritis ก่อนเสมอ (ซึม/กินไม่ได้/ตั้งครรภ์, CVA tenderness)",
     "stat_exam_order": [
       "แยก cystitis ออกจาก pyelonephritis (ซึม/กินไม่ได้/ตั้งครรภ์) ก่อนเลือกสูตร",
       "ดื่มน้ำให้พอ; ตรวจ CVA tenderness"
@@ -1126,7 +1626,27 @@
     "surface_dx_pearls": [
       "ไม่มีอาการ ไม่ต้อง ATB ยกเว้นตั้งครรภ์/ก่อนหัตถการทางเดินปัสสาวะมีเลือดออก",
       "ไทย E. coli ดื้อ cipro/TMP-SMX สูง: pyelo ฉีด ceftriaxone 1 g IV นำก่อน 1 เข็มทุกครั้ง"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Urinalysis + culture, CBC, BMP; pregnancy test",
+        "img": "US KUB if stones/obstruction",
+        "rx": "Cystitis: nitrofurantoin/fosfomycin; pyelo: cipro/cefixime after ceftriaxone",
+        "return_gate": "Return if fever >48h, vomiting, flank pain worsening"
+      },
+      "er": {
+        "gate": "Obstructive pyelonephritis, sepsis, pregnancy, unable to eat, elderly/DM uncontrolled",
+        "stat_labs": "Urinalysis, urine culture, CBC, BMP, lactate",
+        "stat_img": "US KUB/CT if obstruction suspected",
+        "orders": "IV ATB; drainage (PCN/stent) if obstructed; fluids",
+        "dispo": "Admit; urology if obstruction; ICU if sepsis"
+      },
+      "ipd": {
+        "core": "IV ATB, hydration, cultures, relieve obstruction if present",
+        "serial": "Temperature, urine output, WBC/BMP, repeat culture",
+        "dc_gate": "Afebrile 24-48h, tolerating PO, cultures guided, oral ATB plan"
+      }
+    }
   },
   {
     "id": "lepto_scrub",
@@ -1159,7 +1679,7 @@
     ],
     "latest_update": "2026-12-10 · แนวทางเวชปฏิบัติโรคเลปโตสไปโรซิสและสครับไทฟัส ประเทศไทย",
     "latest_url": "https://europepmc.org/search?query=leptospirosis+scrub+typhus+treatment+guideline",
-    "def_dx_gold": "CBC/BUN-Cr/LFT/UA/CXR + rapid test/PCR/IgM — แต่ไข้+ปวดหัว+ปวดน่อง+ตาแดงไร้ขี้ตา หลังลุยน้ำ รักษาเลยไม่รอ IgM (มักขึ้นวันที่ 5-7)",
+    "def_dx_gold": "กรมควบคุมโรค / WHO: CBC/BUN-Cr/LFT/UA/CXR + rapid test/PCR/IgM — แต่ไข้+ปวดหัว+ปวดน่อง+ตาแดงไร้ขี้ตา หลังลุยน้ำ รักษาเลยไม่รอ IgM (มักขึ้นวันที่ 5-7)",
     "stat_exam_order": [
       "ซักลุยน้ำย่ำโคลน/ทำนา/เดินป่าใน 1-2 สัปดาห์ที่ผ่านมา",
       "ตรวจตาแดงไร้ขี้ตา (ฉี่หนูเด่น) / ปวดน่อง / eschar รักแร้-ขาหนีบ (scrub จำเพาะ)"
@@ -1168,7 +1688,27 @@
     "surface_dx_pearls": [
       "Doxycycline BID คลุมทั้ง Lepto + Scrub — empirical คุ้มสุดในไข้ชนบท หลังตัดไข้เลือดออก",
       "ระวัง Jarisch-Herxheimer 2-6h หลัง ATB เข็มแรก"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "CBC, BMP, LFT, bilirubin, urine, serology",
+        "img": "CXR",
+        "rx": "Doxycycline 100 mg BID x7d; azithro child/pregnancy",
+        "return_gate": "Return if jaundice, dyspnea, hemoptysis, oliguria"
+      },
+      "er": {
+        "gate": "Pulmonary hemorrhage, Weil disease (jaundice + AKI), shock",
+        "stat_labs": "CBC, BMP, LFT, bilirubin, coag, lactate, serology",
+        "stat_img": "CXR; US if AKI",
+        "orders": "IV ceftriaxone/penicillin; fluids; watch Jarisch-Herxheimer",
+        "dispo": "ICU if severe; admit; dialysis if renal failure"
+      },
+      "ipd": {
+        "core": "IV beta-lactam ± doxycycline, fluids, renal/pulmonary support",
+        "serial": "LFT/bilirubin, Cr/BMP, CBC, CXR, urine output, bleeding",
+        "dc_gate": "Afebrile, LFT/Cr improving, off organ support, oral completion plan"
+      }
+    }
   },
   {
     "id": "ugib",
@@ -1202,7 +1742,7 @@
     ],
     "latest_update": "2026-12-10 · ACG & ESGE Guidelines on Upper Gastrointestinal Bleeding",
     "latest_url": "https://europepmc.org/search?query=upper+gastrointestinal+bleeding+guideline",
-    "def_dx_gold": "EGD: non-variceal ≤24h, variceal ≤12h + ประเมิน Glasgow-Blatchford Score",
+    "def_dx_gold": "ACG / ESGE 2024: EGD: non-variceal ≤24h, variceal ≤12h + ประเมิน Glasgow-Blatchford Score BUN/Cr ratio >30 ขณะ Cr ปกติ ช่วยชี้เลือดออกจากทางเดินอาหารส่วนบน",
     "stat_exam_order": [
       "Resuscitation ก่อน: IV 16-18G x2 + crystalloid + จอง PRC/FFP/platelet",
       "PRC เมื่อ Hb <7 (<8 ถ้า CAD/massive bleeding); หยุด NSAID/ASA/anticoagulant",
@@ -1212,7 +1752,27 @@
     "surface_dx_pearls": [
       "ตับแข็ง + UGIB: ceftriaxone 1 g OD ลดตายและเลือดออกซ้ำ",
       "BUN/Cr >30 ขณะ Cr ปกติ → ชี้ upper GI bleed"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "CBC, BMP, LFT, coag, type & screen",
+        "img": "None; EGD outpatient if low risk",
+        "rx": "PPI; stop NSAID/anticoagulant",
+        "return_gate": "Return if hematemesis, melena, syncope"
+      },
+      "er": {
+        "gate": "Hematemesis, massive melena, SBP <90, HR >100, Hb drop",
+        "stat_labs": "CBC, BMP, LFT, coag, type & crossmatch, lactate",
+        "stat_img": "None; EGD after resuscitation",
+        "orders": "IV 16-18G x2, crystalloid, PRC Hb <7(<8 CAD); PPI infusion; octreotide+ceftriaxone if variceal",
+        "dispo": "Admit ICU/ward; urgent EGD; intubate if massive hematemesis"
+      },
+      "ipd": {
+        "core": "PPI infusion/bolus, NPO until EGD, transfusion threshold, variceal prophylaxis",
+        "serial": "Hemoglobin/Hct q6-12h, vitals, melena/stool, urine output",
+        "dc_gate": "No rebleeding ≥24-48h, Hb stable, tolerating diet, oral PPI + EGD plan"
+      }
+    }
   },
   {
     "id": "pancreatitis",
@@ -1246,7 +1806,7 @@
     ],
     "latest_update": "2026-12-10 · ACG Clinical Guideline: Management of Acute Pancreatitis",
     "latest_url": "https://europepmc.org/search?query=acute+pancreatitis+ACG+guideline",
-    "def_dx_gold": "วินิจฉัย 2 ใน 3 ข้อ: ปวดลิ้นปี่ร้าวทะลุหลัง + lipase/amylase ≥3× + ภาพรังสีเข้าได้",
+    "def_dx_gold": "ACG 2024: วินิจฉัย 2 ใน 3 ข้อ: ปวดลิ้นปี่ร้าวทะลุหลัง + lipase/amylase ≥3× + ภาพรังสีเข้าได้",
     "stat_exam_order": [
       "หาเหตุเสมอ: LFT + US RUQ (ALT >150 = นิ่วถุงน้ำดีโอกาสสูง), alcohol, TG >1000, Ca",
       "RLS 1.5 mL/kg/h (bolus 10 เฉพาะขาดน้ำ); ติดตาม BUN/Hct/Cr/urine 24h แรก",
@@ -1256,7 +1816,27 @@
     "surface_dx_pearls": [
       "RLS ดีกว่า NSS; ห้าม aggressive fluid >200-250 mL/h ต่อเนื่อง",
       "Gallstone ไม่รุนแรง: cholecystectomy ใน admission เดียวกัน"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Lipase, LFT, BMP, TG, Ca",
+        "img": "US RUQ; CT if severe",
+        "rx": "Analgesia; low-fat diet; treat cause",
+        "return_gate": "Return if persistent vomiting, fever, worsening pain"
+      },
+      "er": {
+        "gate": "Diagnostic 2/3 criteria, severe pain, SIRS, organ failure",
+        "stat_labs": "Lipase, LFT, BMP, CBC, TG, Ca, lactate",
+        "stat_img": "US RUQ; CT/MRCP if cholangitis/severe",
+        "orders": "RLS 1.5 mL/kg/h, analgesia, antiemetic; ERCP if cholangitis",
+        "dispo": "Admit; ICU if severe/organ failure; early enteral diet"
+      },
+      "ipd": {
+        "core": "Goal-directed RLS, analgesia, antiemetic, nutrition, treat cause",
+        "serial": "BUN/Hct/Cr, lipase, LFT, glucose, urine output; CT if decline",
+        "dc_gate": "Pain controlled, tolerating low-fat diet, enzymes trending down, cause plan"
+      }
+    }
   },
   {
     "id": "anaphylaxis",
@@ -1291,7 +1871,7 @@
     ],
     "latest_update": "2026-12-10 · WAO Anaphylaxis Guidance & Emergency Management",
     "latest_url": "https://europepmc.org/search?query=anaphylaxis+management+guideline",
-    "def_dx_gold": "วินิจฉัยจากอาการร่วม (ผิวหนัง + หายใจ/ความดัน/ปวดท้อง-อาเจียน) — ไม่มีผื่นก็เป็นได้ (10-20%) ฉีด adrenaline IM เลย ไม่รอตรวจ",
+    "def_dx_gold": "WAO / AAAAI 2024: วินิจฉัยจากอาการร่วม (ผิวหนัง + หายใจ/ความดัน/ปวดท้อง-อาเจียน) — ไม่มีผื่นก็เป็นได้ (10-20%) ฉีด adrenaline IM เลย ไม่รอตรวจ",
     "stat_exam_order": [
       "Adrenaline IM ต้นขาด้านนอก 0.01 mg/kg ซ้ำทุก 5-15 นาที + หยุดตัวก่อทันที",
       "นอนราบยกขาสูง + O2 10-15 L/min + NSS 20 mL/kg ถ้าความดันต่ำ",
@@ -1301,7 +1881,27 @@
     "surface_dx_pearls": [
       "ห้าม adrenaline 1:1000 IV push; antihistamine/steroid ไม่ใช่ตัวช่วยชีวิต",
       "กิน beta-blocker + ไม่ตอบสนอง adrenaline → glucagon 1-5 mg IV"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "None acute; tryptase if diagnosis unclear",
+        "img": "None",
+        "rx": "Adrenaline IM autoinjector; refer allergy",
+        "return_gate": "Return if any respiratory/CV symptoms → ER"
+      },
+      "er": {
+        "gate": "Airway compromise, wheeze, SBP <90, skin + resp/CV/GI symptoms",
+        "stat_labs": "None delay; tryptase later",
+        "stat_img": "None",
+        "orders": "Adrenaline 0.01 mg/kg IM thigh q5-15min, supine legs up, O2, NSS 20 mL/kg",
+        "dispo": "Observe 4-6h (12-24h if severe); admit if biphasic risk"
+      },
+      "ipd": {
+        "core": "Observe, repeat adrenaline if biphasic, H1/H2 ± steroid, asthma care",
+        "serial": "Vitals, SpO2, airway/stridor, recurrence symptoms",
+        "dc_gate": "Symptom-free ≥4-6h (longer if severe), adrenaline autoinjector + allergy f/u"
+      }
+    }
   },
   {
     "id": "gout_septic",
@@ -1335,7 +1935,7 @@
     ],
     "latest_update": "2026-12-10 · ACR Guideline for the Management of Gout & Septic Arthritis",
     "latest_url": "https://europepmc.org/search?query=acute+gout+septic+arthritis+guideline",
-    "def_dx_gold": "เจาะน้ำไขข้อเสมอถ้ามีไข้/สงสัยติดเชื้อ — Gram stain, C&S, cell count, crystal. ผลึกยูเรตไม่ได้ตัดการติดเชื้อออก",
+    "def_dx_gold": "ACR / EULAR: เจาะน้ำไขข้อเสมอถ้ามีไข้/สงสัยติดเชื้อ — Gram stain, C&S, cell count, crystal. ผลึกยูเรตไม่ได้ตัดการติดเชื้อออก septic arthritis: น้ำไขข้อ WBC >50,000/µL (PMN >90%) + ไข้/pseudoparalysis = ต้องล้างข้อและ IV ATB ทันที",
     "stat_exam_order": [
       "เจาะข้อ + hemoculture ก่อน IV ATB แล้ว consult Ortho ล้างข้อ",
       "BUN/Cr, uric acid, CBC"
@@ -1344,7 +1944,27 @@
     "surface_dx_pearls": [
       "เกาต์ + ติดเชื้อร่วมกันได้เสมอ",
       "CKD/แผลกระเพาะ: Prednisolone 30-40 mg x5 วัน ปลอดภัยสุด"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "Uric acid, BMP, CRP, CBC",
+        "img": "X-ray if trauma; US",
+        "rx": "NSAID/colchicine/steroid; ULT after flare",
+        "return_gate": "Return if fever, single hot joint, unable to move"
+      },
+      "er": {
+        "gate": "Fever + acute monoarthritis (septic), pseudoparalysis",
+        "stat_labs": "Joint fluid cell count/Gram/C&S/crystals, blood culture, CBC, BMP, CRP",
+        "stat_img": "X-ray; US",
+        "orders": "Arthrocentesis; empiric IV ATB (cefazolin/ceftriaxone ± vancomycin); ortho washout",
+        "dispo": "Admit septic arthritis; IV ATB; ortho consult"
+      },
+      "ipd": {
+        "core": "IV ATB, joint drainage/washout, analgesia, ID/ortho input",
+        "serial": "Joint exam, temperature, CRP/WBC, cultures, renal function",
+        "dc_gate": "Afebrile, joint improved, cultures guided, oral ATB/ULT follow-up"
+      }
+    }
   },
   {
     "id": "lbp",
@@ -1377,7 +1997,7 @@
     ],
     "latest_update": "2026-12-10 · ACP & NICE Low Back Pain and Sciatica Guidelines",
     "latest_url": "https://europepmc.org/search?query=low+back+pain+sciatica+guideline",
-    "def_dx_gold": "Non-specific LBP = ไม่มี red flags; 4-6 สัปดาห์แรกไม่ต้อง X-ray/MRI. ตรวจ SLR, motor (L4/L5 EHL/S1), sensation, perianal sensation/sphincter tone",
+    "def_dx_gold": "ACP / NICE: Non-specific LBP = ไม่มี red flags; 4-6 สัปดาห์แรกไม่ต้อง X-ray/MRI. ตรวจ SLR, motor (L4/L5 EHL/S1), sensation, perianal sensation/sphincter tone",
     "stat_exam_order": [
       "ประคบอุ่น/ยืดกล้ามเนื้อ/กายภาพ/ปรับท่านั่งยกของ; เลี่ยง bed rest >1-2 วัน",
       "EHL = L5, plantarflexion/ankle jerk = S1 คัดกรอง radiculopathy"
@@ -1386,7 +2006,27 @@
     "surface_dx_pearls": [
       "EHL + ankle jerk ใช้ <30 วินาที คัดกรอง radiculopathy ได้ดี",
       "สูงอายุ/steroid นาน + ปวดหลังหลังล้มเบา → X-ray ตัดกระดูกยุบ; ไข้/มะเร็ง/ฉีดยาเส้น → ตัด abscess/discitis/metastasis"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "None routine; ESR/CRP if red flags",
+        "img": "X-ray/MRI if red flags",
+        "rx": "NSAID ± muscle relaxant; gabapentinoid for radiculopathy; stay active",
+        "return_gate": "Return immediately if saddle anesthesia, bladder/bowel dysfunction, bilateral weakness"
+      },
+      "er": {
+        "gate": "Cauda equina, fever + spine pain, cancer history, neuro deficit",
+        "stat_labs": "CBC, ESR/CRP, BMP",
+        "stat_img": "Urgent MRI spine; X-ray",
+        "orders": "Analgesia; MRI + spine surgery consult if CES; IV ATB if epidural abscess",
+        "dispo": "Emergent surgery if CES; admit if abscess/fracture/malignancy"
+      },
+      "ipd": {
+        "core": "Analgesia, neuro checks, imaging per red flags, PT/mobility",
+        "serial": "Neuro/vitals, pain score, bladder function, MRI/follow-up",
+        "dc_gate": "Pain controlled, safe ambulation, neuro stable, PT + red-flag return plan"
+      }
+    }
   },
   {
     "id": "gerd_dyspepsia",
@@ -1418,7 +2058,7 @@
     ],
     "latest_update": "2026-12-10 · ACG Clinical Guideline for GERD & Dyspepsia",
     "latest_url": "https://europepmc.org/search?query=GERD+dyspepsia+ACG+guideline",
-    "def_dx_gold": "ไม่มี ALARM + อายุ <50-55: empirical 4-8 สัปดาห์ได้. ไม่ดีขึ้น 4 สัปดาห์ → H. pylori test (หยุด PPI ≥2 สัปดาห์ก่อนตรวจ). มี ALARM หรือ ≥50-55 ห้ามยืด empirical โดยไม่ส่องกล้อง",
+    "def_dx_gold": "ACG / สมาคมแพทย์ระบบทางเดินอาหารฯ: ไม่มี ALARM + อายุ <50-55: empirical 4-8 สัปดาห์ได้. ไม่ดีขึ้น 4 สัปดาห์ → H. pylori test (หยุด PPI ≥2 สัปดาห์ก่อนตรวจ). มี ALARM หรือ ≥50-55 ห้ามยืด empirical โดยไม่ส่องกล้อง",
     "stat_exam_order": [
       "งดมื้อดึก ≥3h, ยกหัวเตียง 6-8 นิ้วถ้ากลางคืน, ลดน้ำหนัก/บุหรี่/กาแฟ/เผ็ดมัน",
       "ทบทวน NSAID/ASA/steroid/bisphosphonate ที่ระคายกระเพาะ"
@@ -1427,7 +2067,27 @@
     "surface_dx_pearls": [
       "PPI กินก่อนอาหาร 30-60 นาทีให้ทำงานตอนปั๊มกรดทำงาน",
       "จุกแน่นลิ้นปี่แบบกรดไหลย้อน โดยเฉพาะสูงอายุ/เบาหวานใน ER: ECG ตัด ACS ก่อนทุกครั้ง"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "H. pylori test, CBC if alarm",
+        "img": "EGD if alarm/age ≥50-55",
+        "rx": "PPI 4-8 wk; H. pylori eradication if positive",
+        "return_gate": "Return if dysphagia, weight loss, bleeding, anemia"
+      },
+      "er": {
+        "gate": "Hematemesis/melena, dysphagia, chest pain (rule out ACS)",
+        "stat_labs": "CBC, BMP, troponin if chest pain",
+        "stat_img": "ECG; EGD",
+        "orders": "PPI IV; resuscitate if bleed; ECG first",
+        "dispo": "Admit bleed/alarm; OPD EGD"
+      },
+      "ipd": {
+        "core": "IV PPI, NPO if bleed, EGD, H. pylori plan, stop culprit drugs",
+        "serial": "Hb/Hct, vitals, melena, pain; BMP",
+        "dc_gate": "No bleeding, tolerating diet, oral PPI, H. pylori/EGD follow-up"
+      }
+    }
   },
   {
     "id": "headache",
@@ -1461,7 +2121,7 @@
     ],
     "latest_update": "2026-12-10 · American Headache Society Acute & Preventive Migraine Guidelines",
     "latest_url": "https://europepmc.org/search?query=migraine+acute+treatment+guideline",
-    "def_dx_gold": "คัดกรอง SNOOP4: systemic/นิวโร deficit/thunderclap/อายุ >50/pattern เปลี่ยน-papilledema. Thunderclap → CT brain + CTA/LP ตัด SAH/RCVS/CVT",
+    "def_dx_gold": "AHS / IHS: คัดกรอง SNOOP4: systemic/นิวโร deficit/thunderclap/อายุ >50/pattern เปลี่ยน-papilledema. Thunderclap → CT brain + CTA/LP ตัด SAH/RCVS/CVT SNOOP4 + headache diary (อดนอน/แสง/เครียด/รอบเดือน) คัด secondary ก่อน",
     "stat_exam_order": [
       "SNOOP4 + headache diary (อดนอน/แสง/เครียด/รอบเดือน) ก่อนติดป้าย migraine",
       "ปวด+ไข้+คอแข็ง/ซึม → ตัด meningitis; ปวดตาข้างเดียว+ตาแดง+เห็นรุ้ง → วัด IOP"
@@ -1470,7 +2130,27 @@
     "surface_dx_pearls": [
       "Triptan ห้ามใน CAD/stroke-TIA/HTN คุมไม่ได้/PVD/basilar-hemiplegic; ห้ามคู่ ergot ภายใน 24h",
       "ER: metoclopramide 10 mg IV + ketorolac 30 mg IV + NSS ดีและปลอดภัยกว่า opioid มาก"
-    ]
+    ],
+    "order_pack": {
+      "opd": {
+        "labs": "None routine; ESR/CRP if older, CBC",
+        "img": "MRI/CT if red flags",
+        "rx": "NSAID/triptan; prophylaxis if ≥4 days/mo",
+        "return_gate": "Return if thunderclap, fever/stiff neck, neuro deficit"
+      },
+      "er": {
+        "gate": "Thunderclap, fever + stiff neck, focal deficit, papilledema",
+        "stat_labs": "CBC, BMP, ESR/CRP, coag",
+        "stat_img": "CT brain ± CTA; LP if meningitis/SAH",
+        "orders": "Analgesia (metoclopramide + ketorolac); treat cause; antibiotics if meningitis",
+        "dispo": "Admit SAH/meningitis/stroke; ICU if severe"
+      },
+      "ipd": {
+        "core": "Treat cause; analgesia; neuro monitoring; antibiotics/antiviral if indicated",
+        "serial": "Neuro checks, vitals, pain score, imaging/LP follow-up",
+        "dc_gate": "Headache controlled, neuro stable, cause treated, prevention/return plan"
+      }
+    }
   }
 ]
 >>>>>>> 870b65a (feat: polish Def. Dx Cockpit copy, high-contrast modal headers (cache v8))

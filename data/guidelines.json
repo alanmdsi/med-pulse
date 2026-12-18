@@ -51,19 +51,22 @@
         "labs": "FPG + HbA1c, eGFR/Cr, urine ACR, lipid",
         "img": "Fundus + foot exam; no routine imaging",
         "rx": "Metformin 500 mg BID → 1 g BID; add SGLT2i/GLP-1 if ASCVD/CKD/HF",
-        "return_gate": "F/U 3 mo HbA1c; return if glucose <70 or >300, vomiting, foot ulcer"
+        "return_gate": "F/U 3 mo HbA1c; return if glucose <70 or >300, vomiting, foot ulcer",
+        "guard": "Check allergy/renal/pregnancy; red flag: vomiting, glucose <70/>300, foot ulcer → ER"
       },
       "er": {
         "gate": "DKA/HHS: glucose >250/>600 + ketones/pH <7.3/AMS; hypoglycemia with AMS",
         "stat_labs": "BMP, VBG/pH, ketones, osmolality, HbA1c",
         "stat_img": "ECG; CXR if dyspnea/sepsis",
         "orders": "0.9% NSS 1-2 L, insulin infusion 0.1 U/kg/h, K replacement; D50 25-50 mL if <70",
-        "dispo": "ICU if pH <7.0, K deranged, AMS; otherwise admit"
+        "dispo": "ICU if pH <7.0, K deranged, AMS; otherwise admit",
+        "guard": "STAT: glucose/ketones; conditional: CXR if dyspnea; recheck glucose/K 1-2h post-insulin"
       },
       "ipd": {
         "core": "Basal-bolus SC or IV insulin protocol; hourly glucose until stable",
         "serial": "Glucose q1h (IV) → q6h; BMP q12-24h; ketones until clear",
-        "dc_gate": "Glucose 140-180, no acidosis/ketones, eating, education + follow-up"
+        "dc_gate": "Glucose 140-180, no acidosis/ketones, eating, education + follow-up",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: check foot/labs, no implant"
       }
     }
   },
@@ -114,19 +117,22 @@
         "labs": "BMP (Na/K/Cr), lipid, HbA1c, urine ACR, TSH if indicated",
         "img": "ECG; echo if HF/suspected LVH",
         "rx": "ACEi/ARB or CCB ± thiazide; target <130/80",
-        "return_gate": "F/U 2-4 wk; return if BP ≥180/120, chest pain, dyspnea, neuro deficit"
+        "return_gate": "F/U 2-4 wk; return if BP ≥180/120, chest pain, dyspnea, neuro deficit",
+        "guard": "Check allergy/renal/pregnancy; red flag: chest pain, dyspnea, neuro deficit, BP ≥180/120 → ER"
       },
       "er": {
         "gate": "≥180/120 + chest pain/dyspnea/neuro deficit/AKI/papilledema",
         "stat_labs": "BMP, Cr, troponin, glucose, urinalysis",
         "stat_img": "ECG, CXR, CT brain if neuro deficit",
         "orders": "IV labetalol/nicardipine; lower MAP ≤25% in 1-2 h (except ischemic stroke)",
-        "dispo": "ICU/CCU if emergency; admit; asymptomatic → oral rx + OPD"
+        "dispo": "ICU/CCU if emergency; admit; asymptomatic → oral rx + OPD",
+        "guard": "STAT: BMP/troponin; conditional: CXR/CT brain if symptoms; recheck BP/MAP 15-30min post-IV"
       },
       "ipd": {
         "core": "IV titratable antihypertensive; arterial/BP monitoring; treat organ injury",
         "serial": "BP q15-30min during titration then q1-2h; BMP daily",
-        "dc_gate": "BP <160/100 stable 24h, oral regimen, cause/outpatient plan"
+        "dc_gate": "BP <160/100 stable 24h, oral regimen, cause/outpatient plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: BP/labs log, no implant"
       }
     }
   },
@@ -177,19 +183,22 @@
         "labs": "Fasting lipid panel, ALT, CK if myalgia",
         "img": "None routine; ABI if PAD suspected",
         "rx": "Atorvastatin 40-80 or rosuvastatin 20-40; add ezetimibe if not at goal",
-        "return_gate": "F/U 6-8 wk lipid; return if muscle pain/dark urine"
+        "return_gate": "F/U 6-8 wk lipid; return if muscle pain/dark urine",
+        "guard": "Check allergy/renal/pregnancy; red flag: muscle pain/dark urine, severe abdominal pain → ER"
       },
       "er": {
         "gate": "TG >1000 with abdominal pain (pancreatitis); rhabdomyolysis (CK >10x, dark urine)",
         "stat_labs": "Lipid, lipase, CK, Cr, electrolytes",
         "stat_img": "CT abdomen if pancreatitis",
         "orders": "NPO, IV fluids, fibrate + statin; stop statin if rhabdo and hydrate",
-        "dispo": "Admit pancreatitis/rhabdo; lipid clinic if LDL ≥190"
+        "dispo": "Admit pancreatitis/rhabdo; lipid clinic if LDL ≥190",
+        "guard": "STAT: lipase/CK/Cr; conditional: CT abdomen if pancreatitis; recheck lipase/CK 6-12h"
       },
       "ipd": {
         "core": "NPO + IV fluids for pancreatitis; fibrate + statin; stop statin if rhabdo",
         "serial": "Lipase, CK, Cr, electrolytes, glucose daily",
-        "dc_gate": "Pain resolved, tolerating low-fat diet, TG trending down, follow-up plan"
+        "dc_gate": "Pain resolved, tolerating low-fat diet, TG trending down, follow-up plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: lipid/lipase/CK, no implant"
       }
     }
   },
@@ -240,19 +249,22 @@
         "labs": "BMI/waist, HbA1c, lipid, TSH, LFT",
         "img": "None routine; sleep study if OSA suspected",
         "rx": "Lifestyle ± GLP-1 RA / orlistat; treat comorbidity",
-        "return_gate": "F/U 4-12 wk; refer bariatric if BMI ≥40 + comorbidity"
+        "return_gate": "F/U 4-12 wk; refer bariatric if BMI ≥40 + comorbidity",
+        "guard": "Check allergy/renal/pregnancy; red flag: weight loss, dyspnea, somnolence → ER"
       },
       "er": {
         "gate": "Obesity hypoventilation/OSA respiratory failure; severe dehydration",
         "stat_labs": "ABG, glucose, electrolytes, TSH",
         "stat_img": "CXR; ECG",
         "orders": "O2/NIV, treat precipitant; avoid sedatives",
-        "dispo": "ICU if hypercapnic failure; admit; else OPD"
+        "dispo": "ICU if hypercapnic failure; admit; else OPD",
+        "guard": "STAT: ABG/glucose/electrolytes; conditional: CXR if hypoxic; recheck ABG/SpO2 post-NIV"
       },
       "ipd": {
         "core": "Treat respiratory failure (NIV), VTE prophylaxis, mobility",
         "serial": "ABG/SpO2, glucose, electrolytes; weight daily",
-        "dc_gate": "Stable on room air/NIV, ambulating, diet/weight plan documented"
+        "dc_gate": "Stable on room air/NIV, ambulating, diet/weight plan documented",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: labs/weight, no implant"
       }
     }
   },
@@ -303,19 +315,22 @@
         "labs": "TSH, CBC if indicated; screen depression/OSA/RLS",
         "img": "None",
         "rx": "CBT-I first; zolpidem 5-10 mg short-term / melatonin",
-        "return_gate": "Reassess 2-4 wk; return if suicidal ideation/psychosis"
+        "return_gate": "Reassess 2-4 wk; return if suicidal ideation/psychosis",
+        "guard": "Check allergy/renal/pregnancy; red flag: suicidal ideation, psychosis, overdose → ER"
       },
       "er": {
         "gate": "Suicidal ideation, psychosis, overdose, delirium, severe withdrawal",
         "stat_labs": "Glucose, electrolytes, tox screen, UPT",
         "stat_img": "ECG if overdose",
         "orders": "Safety/observation, psych consult; avoid routine flumazenil",
-        "dispo": "Psych admit if risk; ICU if overdose unstable"
+        "dispo": "Psych admit if risk; ICU if overdose unstable",
+        "guard": "STAT: glucose/electrolytes/tox/UPT; conditional: ECG if overdose; recheck mental status/withdrawal score"
       },
       "ipd": {
         "core": "Safety, sleep hygiene, treat withdrawal/delirium, psych consult",
         "serial": "Mental status, vitals, withdrawal score; sleep diary",
-        "dc_gate": "No suicidal risk, sleep plan, outpatient CBT/psych follow-up"
+        "dc_gate": "No suicidal risk, sleep plan, outpatient CBT/psych follow-up",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: tox/sleep labs, no implant"
       }
     }
   },
@@ -367,19 +382,22 @@
         "labs": "Stool exam/culture if bloody/fever; BMP if dehydrated",
         "img": "None routine",
         "rx": "ORS ± zinc (child); loperamide if non-bloody; azithro if dysentery",
-        "return_gate": "Return if blood, fever >3d, dehydration, diarrhea >7d"
+        "return_gate": "Return if blood, fever >3d, dehydration, diarrhea >7d",
+        "guard": "Check allergy/renal/pregnancy; red flag: blood, fever >3d, dehydration, >7d → ER"
       },
       "er": {
         "gate": "Severe dehydration/shock, bloody stool, toxic appearance",
         "stat_labs": "BMP, CBC, stool culture, lactate if sepsis",
         "stat_img": "None; AXR if obstruction suspected",
         "orders": "IV crystalloid bolus, correct K, IV ATB if invasive; antiemetic",
-        "dispo": "Admit if unable to hydrate, toxic, immunocompromised, pregnancy"
+        "dispo": "Admit if unable to hydrate, toxic, immunocompromised, pregnancy",
+        "guard": "STAT: BMP/CBC/stool culture; conditional: AXR if obstruction; recheck K/volume 2-4h"
       },
       "ipd": {
         "core": "IV fluid rehydration, electrolyte replacement, diet advancement, ATB if indicated",
         "serial": "Stool output, intake/output, BMP, weight daily",
-        "dc_gate": "Tolerating oral fluids, no fever/blood, electrolytes normal, stable weight"
+        "dc_gate": "Tolerating oral fluids, no fever/blood, electrolytes normal, stable weight",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: stool culture/electrolytes, no implant"
       }
     }
   },
@@ -430,19 +448,22 @@
         "labs": "SpO2, PEF; ABG if severe",
         "img": "CXR if fever/pneumonia suspected",
         "rx": "ICS-formoterol MART; salbutamol PRN; prednisolone 40-50 mg x5d if exacerbation",
-        "return_gate": "F/U 1-2 wk; return if PEF <70%, nocturnal symptoms, SABA overuse"
+        "return_gate": "F/U 1-2 wk; return if PEF <70%, nocturnal symptoms, SABA overuse",
+        "guard": "Check allergy/renal/pregnancy; red flag: PEF <70%, nocturnal symptoms, SABA overuse → return/ER"
       },
       "er": {
         "gate": "Cannot speak, cyanosis, SpO2 <90%, silent chest, PEF <50%",
         "stat_labs": "ABG, CBC, electrolytes",
         "stat_img": "CXR if pneumonia/pneumothorax suspected",
         "orders": "O2 to SpO2 93-95%, salbutamol+ipratropium neb x3, prednisolone 40-50 mg IV/PO",
-        "dispo": "Admit if poor response or PaCO2 normal-high; ICU if exhaustion/silent chest"
+        "dispo": "Admit if poor response or PaCO2 normal-high; ICU if exhaustion/silent chest",
+        "guard": "STAT: ABG/SpO2/PEF; conditional: CXR if pneumonia/pneumothorax; recheck PEF/SpO2 1h post-neb"
       },
       "ipd": {
         "core": "O2 target 93-95%, nebulized SABA/SAMA, systemic steroid, controller start",
         "serial": "SpO2, PEF, work of breathing; ABG if deteriorating",
-        "dc_gate": "PEF >70%, stable >1h, inhaler technique + action plan, steroid taper"
+        "dc_gate": "PEF >70%, stable >1h, inhaler technique + action plan, steroid taper",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: sputum if indicated, no implant"
       }
     }
   },
@@ -493,19 +514,22 @@
         "labs": "None routine; rapid strep if pharyngitis",
         "img": "None",
         "rx": "Paracetamol/ibuprofen; penicillin V x10d if strep",
-        "return_gate": "Return if dyspnea, SpO2 <94%, fever >3d, stiff neck, AMS"
+        "return_gate": "Return if dyspnea, SpO2 <94%, fever >3d, stiff neck, AMS",
+        "guard": "Check allergy/renal/pregnancy; red flag: dyspnea, SpO2 <94%, fever >3d, stiff neck → ER"
       },
       "er": {
         "gate": "Dyspnea, SpO2 <94%, stridor, chest pain, sepsis",
         "stat_labs": "CBC, BMP, blood culture if toxic",
         "stat_img": "CXR; lateral neck if epiglottitis",
         "orders": "O2, IV fluids, airway assessment, IV ATB if bacterial",
-        "dispo": "Admit epiglottitis/abscess/pneumonia/sepsis; ICU if airway threat"
+        "dispo": "Admit epiglottitis/abscess/pneumonia/sepsis; ICU if airway threat",
+        "guard": "STAT: CBC/BMP/culture if toxic; conditional: CXR/neck if epiglottitis; recheck SpO2/airway 1-2h"
       },
       "ipd": {
         "core": "IV ATB per source, O2, fluids, airway monitoring",
         "serial": "SpO2, temperature, WBC, cultures; airway exam",
-        "dc_gate": "Afebrile 24-48h, SpO2 >94% room air, tolerating PO, oral ATB plan"
+        "dc_gate": "Afebrile 24-48h, SpO2 >94% room air, tolerating PO, oral ATB plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: blood/sputum culture, no implant"
       }
     }
   },
@@ -556,19 +580,22 @@
         "labs": "CBC, BMP, LFT, TSH, HbA1c, CRP",
         "img": "CXR; GI imaging if alarm symptoms",
         "rx": "Treat cause; ONS 2-3/day; megestrol/mirtazapine if indicated",
-        "return_gate": "Return if weight loss >10%/6mo, dysphagia, GI bleed"
+        "return_gate": "Return if weight loss >10%/6mo, dysphagia, GI bleed",
+        "guard": "Check allergy/renal/pregnancy; red flag: weight loss >10%, dysphagia, GI bleed → ER"
       },
       "er": {
         "gate": "Severe dehydration, GI bleed, electrolyte disturbance, refeeding risk",
         "stat_labs": "BMP, Mg/Phos, CBC, glucose",
         "stat_img": "CXR; CT if malignancy suspected",
         "orders": "IV fluids, correct electrolytes, NG/ONS if safe",
-        "dispo": "Admit severe malnutrition/refeeding risk; else OPD nutrition"
+        "dispo": "Admit severe malnutrition/refeeding risk; else OPD nutrition",
+        "guard": "STAT: BMP/Mg/Phos/CBC; conditional: CXR/CT if malignancy; recheck K/Phos/Mg 24h refeeding"
       },
       "ipd": {
         "core": "Treat cause, nutrition support/ONS, thiamine before feeding if risk",
         "serial": "Weight, intake, electrolytes (K/Phos/Mg) daily x3-5d",
-        "dc_gate": "Weight stable/improving, PO intake adequate, electrolyte safe, dietitian plan"
+        "dc_gate": "Weight stable/improving, PO intake adequate, electrolyte safe, dietitian plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: labs/weight, no implant"
       }
     }
   },
@@ -619,19 +646,22 @@
         "labs": "ABG/VBG, glucose, electrolytes; rule out organic cause",
         "img": "CXR; ECG",
         "rx": "Reassurance, controlled breathing, CBT/SSRI",
-        "return_gate": "Return if SpO2 <94%, chest pain, syncope, neuro deficit"
+        "return_gate": "Return if SpO2 <94%, chest pain, syncope, neuro deficit",
+        "guard": "Check allergy/renal/pregnancy; red flag: SpO2 <94%, chest pain, syncope, neuro deficit → ER"
       },
       "er": {
         "gate": "Hypoxia, PE, ACS, DKA, sepsis, pneumothorax, asthma",
         "stat_labs": "ABG, glucose, troponin, D-dimer if PE suspected",
         "stat_img": "ECG, CXR; CTPA if PE suspected",
         "orders": "Treat cause; O2 if hypoxic; controlled breathing; avoid routine sedative",
-        "dispo": "Admit if organic cause; OPD if anxiety after workup"
+        "dispo": "Admit if organic cause; OPD if anxiety after workup",
+        "guard": "STAT: ABG/glucose/troponin; conditional: CXR/CTPA if PE; recheck SpO2/ABG post-treatment"
       },
       "ipd": {
         "core": "Treat underlying cause; anxiety counselling; avoid routine sedatives",
         "serial": "SpO2, RR, ABG/VBG, vitals",
-        "dc_gate": "Organic causes excluded/treated, SpO2 normal, breathing control plan"
+        "dc_gate": "Organic causes excluded/treated, SpO2 normal, breathing control plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: ABG/ECG, no implant"
       }
     }
   },
@@ -682,19 +712,22 @@
         "labs": "BMP, Mg, Ca, CK if severe",
         "img": "None",
         "rx": "Stretch; Mg 300-400 mg/day; replace electrolytes",
-        "return_gate": "Return if dark urine, weakness, CK high"
+        "return_gate": "Return if dark urine, weakness, CK high",
+        "guard": "Check allergy/renal/pregnancy; red flag: dark urine, weakness, CK high → ER"
       },
       "er": {
         "gate": "Rhabdomyolysis (dark urine, CK >10x), compartment syndrome, weakness",
         "stat_labs": "CK, BMP, Mg, Ca, urinalysis",
         "stat_img": "None; compartment pressure if suspected",
         "orders": "IV fluids, correct electrolytes, target urine output",
-        "dispo": "Admit if rhabdo/AKI/compartment syndrome; else OPD"
+        "dispo": "Admit if rhabdo/AKI/compartment syndrome; else OPD",
+        "guard": "STAT: CK/BMP/Mg/Ca; conditional: compartment pressure if suspected; recheck CK/K 6-12h"
       },
       "ipd": {
         "core": "IV hydration, electrolyte replacement, monitor for AKI/compartment",
         "serial": "CK, BMP, urine output/color daily",
-        "dc_gate": "CK trending down, normal electrolytes, urine clear, pain controlled"
+        "dc_gate": "CK trending down, normal electrolytes, urine clear, pain controlled",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: CK/BMP, no implant"
       }
     }
   },
@@ -746,19 +779,22 @@
         "labs": "BMP repeat, ECG; check hemolysis",
         "img": "ECG",
         "rx": "Stop K-raisers; low-K diet; K binder if mild",
-        "return_gate": "Return if K ≥6.0 or ECG change; recheck 1-2d"
+        "return_gate": "Return if K ≥6.0 or ECG change; recheck 1-2d",
+        "guard": "Check allergy/renal/pregnancy; red flag: K ≥6.0, ECG change, weakness → ER"
       },
       "er": {
         "gate": "K ≥6.5, ECG changes (peaked T, wide QRS, sine wave), oliguria/ESRD",
         "stat_labs": "BMP, glucose, ABG, Mg/Ca",
         "stat_img": "ECG continuous",
         "orders": "Ca gluconate 10-20 mL IV, insulin 10 U + D50, salbutamol neb; furosemide/binder",
-        "dispo": "ICU/dialysis if refractory; admit; telemetry"
+        "dispo": "ICU/dialysis if refractory; admit; telemetry",
+        "guard": "STAT: K/glucose/ABG/Mg; conditional: ECG continuous, no imaging; recheck K/glucose q1-2h post-insulin"
       },
       "ipd": {
         "core": "Stop K-raisers, IV calcium if ECG change, insulin/glucose, binder, dialysis if ESRD",
         "serial": "K/glucose q1-2h after insulin then q4-6h; ECG monitoring",
-        "dc_gate": "K <5.5 stable, ECG normal, off culprit/on binder, renal follow-up"
+        "dc_gate": "K <5.5 stable, ECG normal, off culprit/on binder, renal follow-up",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: K/ECG, no implant"
       }
     }
   },
@@ -810,19 +846,22 @@
         "labs": "BMP, Mg, ECG; urine K if renal loss",
         "img": "ECG",
         "rx": "KCl PO 20-40 mEq q4-6h; Mg replacement",
-        "return_gate": "Return if weakness, palpitations, K <2.5"
+        "return_gate": "Return if weakness, palpitations, K <2.5",
+        "guard": "Check allergy/renal/pregnancy; red flag: weakness, palpitations, K <2.5 → ER"
       },
       "er": {
         "gate": "K <2.5, arrhythmia, paralysis, respiratory weakness, digoxin",
         "stat_labs": "BMP, Mg, ABG, digoxin level",
         "stat_img": "ECG monitor",
         "orders": "IV KCl ≤10-20 mEq/h (peripheral ≤40 mEq/L), MgSO4 2 g; monitor",
-        "dispo": "ICU if arrhythmia/severe; admit; telemetry"
+        "dispo": "ICU if arrhythmia/severe; admit; telemetry",
+        "guard": "STAT: K/Mg/ABG/digoxin; conditional: ECG monitor, no imaging; recheck K q2-4h on IV KCl"
       },
       "ipd": {
         "core": "IV/oral KCl with Mg correction; monitor ECG/IV site",
         "serial": "K q2-4h during IV then q6-12h; Mg, urine output",
-        "dc_gate": "K ≥3.5 stable, Mg normal, no arrhythmia, oral replacement/plan"
+        "dc_gate": "K ≥3.5 stable, Mg normal, no arrhythmia, oral replacement/plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: K/Mg, no implant"
       }
     }
   },
@@ -874,19 +913,22 @@
         "labs": "Serum/urine osm, urine Na, TSH, cortisol",
         "img": "None; CXR if SIADH workup",
         "rx": "Fluid restrict; treat cause; salt/urea",
-        "return_gate": "Return if seizure, confusion, vomiting"
+        "return_gate": "Return if seizure, confusion, vomiting",
+        "guard": "Check allergy/renal/pregnancy; red flag: seizure, confusion, vomiting → ER"
       },
       "er": {
         "gate": "Seizure/coma/obtundation (symptomatic hyponatremia)",
         "stat_labs": "BMP, serum/urine osm, urine Na, glucose",
         "stat_img": "CT brain if AMS",
         "orders": "3% NaCl 100-150 mL over 10-20 min; target +4-6 mEq/L; DDAVP if overcorrection",
-        "dispo": "ICU if symptomatic; correct ≤8-10 mEq/L/24h"
+        "dispo": "ICU if symptomatic; correct ≤8-10 mEq/L/24h",
+        "guard": "STAT: Na/osm/glucose/urine Na; conditional: CT brain if AMS; recheck Na q2-4h, avoid overcorrection"
       },
       "ipd": {
         "core": "Fluid restriction/cause; hypertonic saline if symptomatic; D5W/DDAVP if overcorrection",
         "serial": "Na q2-4h in first 24h, then q6-12h; urine output/osm",
-        "dc_gate": "Na stable 130-135, asymptomatic, cause addressed, oral plan"
+        "dc_gate": "Na stable 130-135, asymptomatic, cause addressed, oral plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: Na/osm, no implant"
       }
     }
   },
@@ -936,19 +978,22 @@
         "labs": "BMP, urine osm/Na; assess volume",
         "img": "None",
         "rx": "Free water PO/NG; hypotonic fluid",
-        "return_gate": "Return if AMS, seizure, Na >155"
+        "return_gate": "Return if AMS, seizure, Na >155",
+        "guard": "Check allergy/renal/pregnancy; red flag: AMS, seizure, Na >155 → ER"
       },
       "er": {
         "gate": "Na >160, AMS/seizure, shock/severe dehydration, DI",
         "stat_labs": "BMP, glucose, urine osm/Na",
         "stat_img": "CT brain if AMS",
         "orders": "NSS if shock then hypotonic fluid; correct ≤8-10 mEq/L/24h",
-        "dispo": "Admit/ICU if severe or DI; monitor Na q4-6h"
+        "dispo": "Admit/ICU if severe or DI; monitor Na q4-6h",
+        "guard": "STAT: Na/glucose/urine osm; conditional: CT brain if AMS; recheck Na q4-6h, rate ≤8-10/24h"
       },
       "ipd": {
         "core": "Hypotonic fluid/free water; correct rate ≤8-10 mEq/L/24h; treat cause/DI",
         "serial": "Na q4-6h, urine output, weight, neuro status",
-        "dc_gate": "Na <150 stable, neuro normal, tolerating enteral water, cause plan"
+        "dc_gate": "Na <150 stable, neuro normal, tolerating enteral water, cause plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: Na/osm, no implant"
       }
     }
   },
@@ -999,19 +1044,22 @@
         "labs": "Corrected Ca, albumin, PTH, PTHrP, 25-OH D, Cr",
         "img": "None routine; bone scan if malignancy",
         "rx": "HyperCa: hydration ± calcitonin/bisphosphonate; HypoCa: oral Ca + calcitriol",
-        "return_gate": "Return if Ca >14 or tetany/seizure"
+        "return_gate": "Return if Ca >14 or tetany/seizure",
+        "guard": "Check allergy/renal/pregnancy; red flag: Ca >14, tetany, seizure → ER"
       },
       "er": {
         "gate": "Ca >14, AMS, AKI, arrhythmia; tetany/laryngospasm/seizure/QTc >500",
         "stat_labs": "Ionized Ca, albumin, Mg, Phos, Cr, PTH",
         "stat_img": "ECG",
         "orders": "HyperCa: NSS 200-300 mL/h + calcitonin; HypoCa: Ca gluconate IV",
-        "dispo": "Admit severe; ICU if arrhythmia/laryngospasm"
+        "dispo": "Admit severe; ICU if arrhythmia/laryngospasm",
+        "guard": "STAT: ionized Ca/Mg/Phos/Cr/PTH; conditional: ECG, imaging if malignancy; recheck Ca q6-12h post-IV"
       },
       "ipd": {
         "core": "IV fluids + calcitonin/bisphosphonate for hyperCa; IV/oral Ca for hypoCa",
         "serial": "Ionized Ca q6-12h; Mg/Phos, Cr, ECG monitoring",
-        "dc_gate": "Ca 8.5-10 stable, no tetany/arrhythmia, oral maintenance plan"
+        "dc_gate": "Ca 8.5-10 stable, no tetany/arrhythmia, oral maintenance plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: Ca/Mg/ECG, no implant"
       }
     }
   },
@@ -1064,19 +1112,22 @@
         "labs": "ECG within 10 min, troponin, CBC, BMP, lipid, glucose",
         "img": "ECG; CXR; echo",
         "rx": "ASA + P2Y12 + statin; refer ER if ACS",
-        "return_gate": "Any chest pain → ER; stable angina f/u cardiology"
+        "return_gate": "Any chest pain → ER; stable angina f/u cardiology",
+        "guard": "Check allergy/renal/pregnancy; red flag: chest pain, dyspnea, syncope → ER"
       },
       "er": {
         "gate": "ST elevation/new LBBB, ongoing pain, shock, arrhythmia",
         "stat_labs": "Serial troponin, CBC, BMP, glucose, lipid, coagulation",
         "stat_img": "12-lead ECG 10 min, CXR, echo",
         "orders": "ASA 162-325 chew + ticagrelor 180 + atorvastatin 80; PCI ≤90 min; enoxaparin/UFH; NTG SL",
-        "dispo": "Cath lab/CCU; fibrinolytic if PCI >120 min; ICU if shock"
+        "dispo": "Cath lab/CCU; fibrinolytic if PCI >120 min; ICU if shock",
+        "guard": "STAT: ECG 10min/troponin; conditional: CXR/echo; recheck ECG/troponin/BP post-ASA/anticoag"
       },
       "ipd": {
         "core": "DAPT + high-intensity statin + anticoagulant; PCI/CABG plan; monitor rhythm",
         "serial": "Troponin, ECG, vitals, CBC/BMP, bleeding/access site",
-        "dc_gate": "Pain-free, hemodynamically stable, DAPT/statin, cardiac rehab + f/u"
+        "dc_gate": "Pain-free, hemodynamically stable, DAPT/statin, cardiac rehab + f/u",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: troponin/ECG, stent if PCI"
       }
     }
   },
@@ -1128,19 +1179,22 @@
         "labs": "Glucose, CBC, BMP, coagulation, lipid",
         "img": "CT brain; CTA if LVO suspected",
         "rx": "ASA if ischemic after ICH excluded; control risk factors",
-        "return_gate": "BEFAST → ER; TIA clinic"
+        "return_gate": "BEFAST → ER; TIA clinic",
+        "guard": "Check allergy/renal/pregnancy; red flag: BEFAST, TIA, neuro deficit → ER"
       },
       "er": {
         "gate": "BEFAST + LKW ≤4.5h (LVO ≤24h)",
         "stat_labs": "DTX, CBC, BMP, coagulation, troponin",
         "stat_img": "Non-contrast CT ≤25 min; CTA",
         "orders": "Alteplase 0.9 mg/kg if ≤4.5h and BP <185/110; ASA if no thrombolysis",
-        "dispo": "Stroke unit/ICU; thrombectomy if LVO; neurosurgery if hemorrhage"
+        "dispo": "Stroke unit/ICU; thrombectomy if LVO; neurosurgery if hemorrhage",
+        "guard": "STAT: DTX/coags/CBC; conditional: CT ≤25min/CTA; recheck NIHSS/BP post-lysis, CT if decline"
       },
       "ipd": {
         "core": "Stroke unit care, swallow screen, DAPT/anticoagulant plan, BP control, rehab",
         "serial": "NIHSS, BP, glucose, neuro checks, swallowing; repeat imaging if decline",
-        "dc_gate": "Stable neuro, swallow safe, BP controlled, rehab + secondary prevention plan"
+        "dc_gate": "Stable neuro, swallow safe, BP controlled, rehab + secondary prevention plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: swallow/coags, no implant"
       }
     }
   },
@@ -1192,19 +1246,22 @@
         "labs": "Lactate, CBC, BMP, cultures if unstable",
         "img": "CXR; source imaging",
         "rx": "Refer ER; do not delay antibiotics",
-        "return_gate": "qSOFA ≥2 or lactate >2 → ER now"
+        "return_gate": "qSOFA ≥2 or lactate >2 → ER now",
+        "guard": "Check allergy/renal/pregnancy; red flag: qSOFA ≥2, lactate >2, hypotension → ER"
       },
       "er": {
         "gate": "qSOFA ≥2, lactate >2, hypotension, mottling, oliguria",
         "stat_labs": "Lactate, 2 blood cultures, CBC, BMP, LFT, coag, urinalysis",
         "stat_img": "CXR, US/CT source",
         "orders": "Broad IV ATB ≤1h; crystalloid 30 mL/kg if lactate ≥4/shock; norepinephrine MAP ≥65",
-        "dispo": "ICU if shock; source control ≤6-12h; admit"
+        "dispo": "ICU if shock; source control ≤6-12h; admit",
+        "guard": "STAT: lactate/blood cultures; conditional: CXR/US/CT source; recheck lactate/MAP post-fluids/ATB"
       },
       "ipd": {
         "core": "IV ATB + fluid/vasopressor, source control, organ support",
         "serial": "Lactate, vitals/MAP, urine output, cultures, BMP/LFT q12-24h",
-        "dc_gate": "Afebrile, off vasopressors, lactate normal, source controlled, oral plan"
+        "dc_gate": "Afebrile, off vasopressors, lactate normal, source controlled, oral plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: cultures/source, check lines/devices"
       }
     }
   },
@@ -1255,19 +1312,22 @@
         "labs": "CBC + Hct daily day 3-6, NS1/dengue serology",
         "img": "US if plasma leak suspected",
         "rx": "Paracetamol only; ORS; avoid NSAID/aspirin",
-        "return_gate": "Daily review; return if warning signs"
+        "return_gate": "Daily review; return if warning signs",
+        "guard": "Check allergy/renal/pregnancy; red flag: warning signs, shock, bleeding → ER"
       },
       "er": {
         "gate": "Warning signs, shock, narrow pulse pressure, bleeding",
         "stat_labs": "CBC/Hct serial, platelet, LFT, Cr, coag",
         "stat_img": "US chest/abdomen if leak/effusion",
         "orders": "NSS/RLS 5-7 mL/kg/h titrate; bolus 10-20 mL/kg if shock; monitor UO",
-        "dispo": "Admit DHF/DSS; ICU if shock/bleeding"
+        "dispo": "Admit DHF/DSS; ICU if shock/bleeding",
+        "guard": "STAT: Hct/platelet/CBC; conditional: US if leak/effusion; recheck Hct/UO q4-6h"
       },
       "ipd": {
         "core": "IV fluid titration per critical phase, monitor leak/bleeding, avoid NSAID",
         "serial": "Hct/platelet q4-6h, urine output, vitals, perfusion; LFT/Cr",
-        "dc_gate": "Afebrile >24-48h, Hct stable, platelets recovering, oral intake, warning review"
+        "dc_gate": "Afebrile >24-48h, Hct stable, platelets recovering, oral intake, warning review",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: Hct/platelet, no implant"
       }
     }
   },
@@ -1318,19 +1378,22 @@
         "labs": "BNP, BMP, CBC, TSH, LFT",
         "img": "CXR; echo",
         "rx": "Optimize GDMT; diuretic; fluid/salt restriction",
-        "return_gate": "Return if dyspnea at rest, SpO2 <90%, weight ↑"
+        "return_gate": "Return if dyspnea at rest, SpO2 <90%, weight ↑",
+        "guard": "Check allergy/renal/pregnancy; red flag: dyspnea at rest, SpO2 <90%, weight ↑ → ER"
       },
       "er": {
         "gate": "Wet & cold, SBP <90, lactate high, SpO2 <90, pulmonary edema",
         "stat_labs": "BNP, BMP, troponin, CBC, lactate, LFT",
         "stat_img": "CXR, ECG, bedside echo",
         "orders": "Furosemide IV ± NTG; NIV if pulmonary edema; O2",
-        "dispo": "ICU if shock/resp failure; admit; daily weight/urine"
+        "dispo": "ICU if shock/resp failure; admit; daily weight/urine",
+        "guard": "STAT: BNP/BMP/troponin/lactate; conditional: CXR/echo; recheck urine output/weight 2h post-diuretic"
       },
       "ipd": {
         "core": "IV diuretic ± vasodilator, fluid/salt restriction, GDMT optimization",
         "serial": "Weight, strict intake/output, BMP, SpO2, orthostatic vitals daily",
-        "dc_gate": "Euvolemic, K/Cr safe, tolerating oral diuretic, GDMT, daily weight plan"
+        "dc_gate": "Euvolemic, K/Cr safe, tolerating oral diuretic, GDMT, daily weight plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: BNP/BMP, check lines/devices"
       }
     }
   },
@@ -1381,19 +1444,22 @@
         "labs": "TSH, BMP, CBC",
         "img": "ECG; echo",
         "rx": "Rate control beta-blocker/diltiazem; DOAC if CHA2DS2-VA ≥2",
-        "return_gate": "Return if palpitations + syncope/chest pain/dyspnea"
+        "return_gate": "Return if palpitations + syncope/chest pain/dyspnea",
+        "guard": "Check allergy/renal/pregnancy; red flag: syncope, chest pain, dyspnea → ER"
       },
       "er": {
         "gate": "Unstable: hypotension, chest pain, pulmonary edema, AMS; HR >150 with SBP <90",
         "stat_labs": "BMP, Mg, TSH, troponin, CBC",
         "stat_img": "ECG, CXR, echo",
         "orders": "Synchronized cardioversion if unstable; adenosine for stable SVT; rate control",
-        "dispo": "ICU if unstable; telemetry; admit; anticoagulation plan"
+        "dispo": "ICU if unstable; telemetry; admit; anticoagulation plan",
+        "guard": "STAT: ECG/BMP/Mg/troponin; conditional: CXR/echo; recheck ECG/HR/BP post-rate control"
       },
       "ipd": {
         "core": "Rate/rhythm control, anticoagulation per risk, treat precipitant",
         "serial": "Telemetry/ECG, HR/BP, BMP/Mg, TSH; bleeding check",
-        "dc_gate": "Rate <110 stable, anticoagulation planned, cause treated, follow-up echo"
+        "dc_gate": "Rate <110 stable, anticoagulation planned, cause treated, follow-up echo",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: telemetry/BMP, device if pacemaker"
       }
     }
   },
@@ -1444,19 +1510,22 @@
         "labs": "SpO2, ABG if severe, CBC",
         "img": "CXR",
         "rx": "SABA/SAMA; ICS-formoterol; prednisolone; ATB if purulent",
-        "return_gate": "Return if SpO2 <88%, AMS, increased dyspnea/sputum"
+        "return_gate": "Return if SpO2 <88%, AMS, increased dyspnea/sputum",
+        "guard": "Check allergy/renal/pregnancy; red flag: SpO2 <88%, AMS, worse dyspnea/sputum → ER"
       },
       "er": {
         "gate": "SpO2 <88% despite O2, AMS (CO2 narcosis), pH <7.25-7.30, unstable",
         "stat_labs": "ABG, CBC, BMP, sputum culture",
         "stat_img": "CXR; ECG",
         "orders": "Controlled O2 SpO2 88-92%, salbutamol+ipratropium neb, prednisolone, ATB, NIV",
-        "dispo": "ICU if NIV failure/intubation; admit; smoking cessation"
+        "dispo": "ICU if NIV failure/intubation; admit; smoking cessation",
+        "guard": "STAT: ABG/CBC/BMP; conditional: CXR/ECG; recheck ABG/pH post-NIV"
       },
       "ipd": {
         "core": "Controlled O2 88-92%, nebulizers, steroid, ATB, NIV as needed",
         "serial": "ABG/VBG, SpO2, work of breathing, sputum; BMP",
-        "dc_gate": "SpO2 88-92% on minimal O2, pH normalized, inhaler/action plan, quit support"
+        "dc_gate": "SpO2 88-92% on minimal O2, pH normalized, inhaler/action plan, quit support",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: sputum/ABG, no implant"
       }
     }
   },
@@ -1507,19 +1576,22 @@
         "labs": "CBC, BMP, CRP; sputum if TB suspected",
         "img": "CXR",
         "rx": "Amoxicillin/doxycycline (CURB-65 0-1); amox-clav + azithro if comorbid",
-        "return_gate": "Return if CURB-65 ≥2, SpO2 <92%, worsening"
+        "return_gate": "Return if CURB-65 ≥2, SpO2 <92%, worsening",
+        "guard": "Check allergy/renal/pregnancy; red flag: CURB-65 ≥2, SpO2 <92%, worsening → ER"
       },
       "er": {
         "gate": "CURB-65 ≥2, SpO2 <92%, multilobar/effusion, sepsis",
         "stat_labs": "CBC, BMP, blood culture, lactate, CRP",
         "stat_img": "CXR; US/CT if effusion",
         "orders": "Ceftriaxone + azithromycin IV; O2; fluids",
-        "dispo": "Admit; ICU if CURB-65 ≥3/ventilator/vasopressor; TB workup if chronic"
+        "dispo": "Admit; ICU if CURB-65 ≥3/ventilator/vasopressor; TB workup if chronic",
+        "guard": "STAT: CBC/BMP/culture/lactate; conditional: CXR/US/CT effusion; recheck SpO2/WBC/CRP 24-48h"
       },
       "ipd": {
         "core": "IV/oral ATB per severity, O2, fluids, VTE prophylaxis",
         "serial": "SpO2, temperature, WBC/CRP, BMP; repeat CXR if poor response",
-        "dc_gate": "Afebrile 24-48h, SpO2 stable, able to take PO, oral ATB completion"
+        "dc_gate": "Afebrile 24-48h, SpO2 stable, able to take PO, oral ATB completion",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: blood/sputum culture, check lines"
       }
     }
   },
@@ -1570,19 +1642,22 @@
         "labs": "Glucose, electrolytes, AED levels, tox if indicated",
         "img": "CT brain if new/focal",
         "rx": "Optimize AED; rescue benzodiazepine plan",
-        "return_gate": "Any seizure >5 min → ER"
+        "return_gate": "Any seizure >5 min → ER",
+        "guard": "Check allergy/renal/pregnancy; red flag: seizure >5min or repeated → ER"
       },
       "er": {
         "gate": "Seizure ≥5 min or repeated without recovery",
         "stat_labs": "DTX, BMP, Mg, Ca, CBC, AED levels, tox, cultures",
         "stat_img": "CT brain; CXR if aspiration",
         "orders": "BZD → levetiracetam/valproate/phenytoin → intubate + anesthetic drip",
-        "dispo": "ICU; admit; neuro consult; meningitis coverage if febrile"
+        "dispo": "ICU; admit; neuro consult; meningitis coverage if febrile",
+        "guard": "STAT: DTX/BMP/AED levels/cultures; conditional: CT brain, CXR if aspiration; recheck EEG/neuro/AED post-load"
       },
       "ipd": {
         "core": "Anesthetic infusion/EEG monitoring, AED load, treat cause, airway",
         "serial": "EEG, vitals/SpO2, AED levels, BMP, neuro status",
-        "dc_gate": "Seizure-free ≥24-48h, awake, oral AED regimen, neuro follow-up"
+        "dc_gate": "Seizure-free ≥24-48h, awake, oral AED regimen, neuro follow-up",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: EEG/cultures, check lines"
       }
     }
   },
@@ -1632,19 +1707,22 @@
         "labs": "Urinalysis + culture, CBC, BMP; pregnancy test",
         "img": "US KUB if stones/obstruction",
         "rx": "Cystitis: nitrofurantoin/fosfomycin; pyelo: cipro/cefixime after ceftriaxone",
-        "return_gate": "Return if fever >48h, vomiting, flank pain worsening"
+        "return_gate": "Return if fever >48h, vomiting, flank pain worsening",
+        "guard": "Check allergy/renal/pregnancy; red flag: fever >48h, vomiting, flank pain → ER"
       },
       "er": {
         "gate": "Obstructive pyelonephritis, sepsis, pregnancy, unable to eat, elderly/DM uncontrolled",
         "stat_labs": "Urinalysis, urine culture, CBC, BMP, lactate",
         "stat_img": "US KUB/CT if obstruction suspected",
         "orders": "IV ATB; drainage (PCN/stent) if obstructed; fluids",
-        "dispo": "Admit; urology if obstruction; ICU if sepsis"
+        "dispo": "Admit; urology if obstruction; ICU if sepsis",
+        "guard": "STAT: urine culture/CBC/BMP; conditional: US/CT if obstruction; recheck temp/BP/UO 24-48h"
       },
       "ipd": {
         "core": "IV ATB, hydration, cultures, relieve obstruction if present",
         "serial": "Temperature, urine output, WBC/BMP, repeat culture",
-        "dc_gate": "Afebrile 24-48h, tolerating PO, cultures guided, oral ATB plan"
+        "dc_gate": "Afebrile 24-48h, tolerating PO, cultures guided, oral ATB plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: urine/blood culture, check stent/catheter"
       }
     }
   },
@@ -1694,19 +1772,22 @@
         "labs": "CBC, BMP, LFT, bilirubin, urine, serology",
         "img": "CXR",
         "rx": "Doxycycline 100 mg BID x7d; azithro child/pregnancy",
-        "return_gate": "Return if jaundice, dyspnea, hemoptysis, oliguria"
+        "return_gate": "Return if jaundice, dyspnea, hemoptysis, oliguria",
+        "guard": "Check allergy/renal/pregnancy; red flag: jaundice, dyspnea, hemoptysis, oliguria → ER"
       },
       "er": {
         "gate": "Pulmonary hemorrhage, Weil disease (jaundice + AKI), shock",
         "stat_labs": "CBC, BMP, LFT, bilirubin, coag, lactate, serology",
         "stat_img": "CXR; US if AKI",
         "orders": "IV ceftriaxone/penicillin; fluids; watch Jarisch-Herxheimer",
-        "dispo": "ICU if severe; admit; dialysis if renal failure"
+        "dispo": "ICU if severe; admit; dialysis if renal failure",
+        "guard": "STAT: LFT/Cr/CBC/coag/serology; conditional: CXR/US if AKI; recheck LFT/Cr/CXR 24-48h"
       },
       "ipd": {
         "core": "IV beta-lactam ± doxycycline, fluids, renal/pulmonary support",
         "serial": "LFT/bilirubin, Cr/BMP, CBC, CXR, urine output, bleeding",
-        "dc_gate": "Afebrile, LFT/Cr improving, off organ support, oral completion plan"
+        "dc_gate": "Afebrile, LFT/Cr improving, off organ support, oral completion plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: serology/cultures, no implant"
       }
     }
   },
@@ -1758,19 +1839,22 @@
         "labs": "CBC, BMP, LFT, coag, type & screen",
         "img": "None; EGD outpatient if low risk",
         "rx": "PPI; stop NSAID/anticoagulant",
-        "return_gate": "Return if hematemesis, melena, syncope"
+        "return_gate": "Return if hematemesis, melena, syncope",
+        "guard": "Check allergy/renal/pregnancy; red flag: hematemesis, melena, syncope → ER"
       },
       "er": {
         "gate": "Hematemesis, massive melena, SBP <90, HR >100, Hb drop",
         "stat_labs": "CBC, BMP, LFT, coag, type & crossmatch, lactate",
         "stat_img": "None; EGD after resuscitation",
         "orders": "IV 16-18G x2, crystalloid, PRC Hb <7(<8 CAD); PPI infusion; octreotide+ceftriaxone if variceal",
-        "dispo": "Admit ICU/ward; urgent EGD; intubate if massive hematemesis"
+        "dispo": "Admit ICU/ward; urgent EGD; intubate if massive hematemesis",
+        "guard": "STAT: CBC/coags/type-cross/lactate; conditional: EGD after resuscitation; recheck Hb/Hct q6-12h, rebleed check"
       },
       "ipd": {
         "core": "PPI infusion/bolus, NPO until EGD, transfusion threshold, variceal prophylaxis",
         "serial": "Hemoglobin/Hct q6-12h, vitals, melena/stool, urine output",
-        "dc_gate": "No rebleeding ≥24-48h, Hb stable, tolerating diet, oral PPI + EGD plan"
+        "dc_gate": "No rebleeding ≥24-48h, Hb stable, tolerating diet, oral PPI + EGD plan",
+        "guard": "VTE ppx (hold if bleeding), IV→PO, daily stop-review; specimen/implant: Hb/coags, check lines/endoclip"
       }
     }
   },
@@ -1822,19 +1906,22 @@
         "labs": "Lipase, LFT, BMP, TG, Ca",
         "img": "US RUQ; CT if severe",
         "rx": "Analgesia; low-fat diet; treat cause",
-        "return_gate": "Return if persistent vomiting, fever, worsening pain"
+        "return_gate": "Return if persistent vomiting, fever, worsening pain",
+        "guard": "Check allergy/renal/pregnancy; red flag: persistent vomiting, fever, worse pain → ER"
       },
       "er": {
         "gate": "Diagnostic 2/3 criteria, severe pain, SIRS, organ failure",
         "stat_labs": "Lipase, LFT, BMP, CBC, TG, Ca, lactate",
         "stat_img": "US RUQ; CT/MRCP if cholangitis/severe",
         "orders": "RLS 1.5 mL/kg/h, analgesia, antiemetic; ERCP if cholangitis",
-        "dispo": "Admit; ICU if severe/organ failure; early enteral diet"
+        "dispo": "Admit; ICU if severe/organ failure; early enteral diet",
+        "guard": "STAT: lipase/LFT/BMP/TG/Ca; conditional: US RUQ, CT/MRCP if severe; recheck BUN/Cr/Hct/UO 24h"
       },
       "ipd": {
         "core": "Goal-directed RLS, analgesia, antiemetic, nutrition, treat cause",
         "serial": "BUN/Hct/Cr, lipase, LFT, glucose, urine output; CT if decline",
-        "dc_gate": "Pain controlled, tolerating low-fat diet, enzymes trending down, cause plan"
+        "dc_gate": "Pain controlled, tolerating low-fat diet, enzymes trending down, cause plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: labs/amylase, check drains/lines"
       }
     }
   },
@@ -1887,19 +1974,22 @@
         "labs": "None acute; tryptase if diagnosis unclear",
         "img": "None",
         "rx": "Adrenaline IM autoinjector; refer allergy",
-        "return_gate": "Return if any respiratory/CV symptoms → ER"
+        "return_gate": "Return if any respiratory/CV symptoms → ER",
+        "guard": "Check allergy/renal/pregnancy; red flag: any respiratory/CV symptoms → ER"
       },
       "er": {
         "gate": "Airway compromise, wheeze, SBP <90, skin + resp/CV/GI symptoms",
         "stat_labs": "None delay; tryptase later",
         "stat_img": "None",
         "orders": "Adrenaline 0.01 mg/kg IM thigh q5-15min, supine legs up, O2, NSS 20 mL/kg",
-        "dispo": "Observe 4-6h (12-24h if severe); admit if biphasic risk"
+        "dispo": "Observe 4-6h (12-24h if severe); admit if biphasic risk",
+        "guard": "STAT: clinical, tryptase later; conditional: none, ABC first; recheck airway/BP/SpO2 4-6h post-adrenaline"
       },
       "ipd": {
         "core": "Observe, repeat adrenaline if biphasic, H1/H2 ± steroid, asthma care",
         "serial": "Vitals, SpO2, airway/stridor, recurrence symptoms",
-        "dc_gate": "Symptom-free ≥4-6h (longer if severe), adrenaline autoinjector + allergy f/u"
+        "dc_gate": "Symptom-free ≥4-6h (longer if severe), adrenaline autoinjector + allergy f/u",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: tryptase, check lines"
       }
     }
   },
@@ -1950,19 +2040,22 @@
         "labs": "Uric acid, BMP, CRP, CBC",
         "img": "X-ray if trauma; US",
         "rx": "NSAID/colchicine/steroid; ULT after flare",
-        "return_gate": "Return if fever, single hot joint, unable to move"
+        "return_gate": "Return if fever, single hot joint, unable to move",
+        "guard": "Check allergy/renal/pregnancy; red flag: fever, single hot joint, pseudoparalysis → ER"
       },
       "er": {
         "gate": "Fever + acute monoarthritis (septic), pseudoparalysis",
         "stat_labs": "Joint fluid cell count/Gram/C&S/crystals, blood culture, CBC, BMP, CRP",
         "stat_img": "X-ray; US",
         "orders": "Arthrocentesis; empiric IV ATB (cefazolin/ceftriaxone ± vancomycin); ortho washout",
-        "dispo": "Admit septic arthritis; IV ATB; ortho consult"
+        "dispo": "Admit septic arthritis; IV ATB; ortho consult",
+        "guard": "STAT: joint fluid/blood culture/CBC/CRP; conditional: X-ray/US; recheck joint/CRP 24-48h post-drainage"
       },
       "ipd": {
         "core": "IV ATB, joint drainage/washout, analgesia, ID/ortho input",
         "serial": "Joint exam, temperature, CRP/WBC, cultures, renal function",
-        "dc_gate": "Afebrile, joint improved, cultures guided, oral ATB/ULT follow-up"
+        "dc_gate": "Afebrile, joint improved, cultures guided, oral ATB/ULT follow-up",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: joint/blood cultures, check implant/prosthesis"
       }
     }
   },
@@ -2012,19 +2105,22 @@
         "labs": "None routine; ESR/CRP if red flags",
         "img": "X-ray/MRI if red flags",
         "rx": "NSAID ± muscle relaxant; gabapentinoid for radiculopathy; stay active",
-        "return_gate": "Return immediately if saddle anesthesia, bladder/bowel dysfunction, bilateral weakness"
+        "return_gate": "Return immediately if saddle anesthesia, bladder/bowel dysfunction, bilateral weakness",
+        "guard": "Check allergy/renal/pregnancy; red flag: saddle anesthesia, bladder/bowel, bilateral weakness → ER"
       },
       "er": {
         "gate": "Cauda equina, fever + spine pain, cancer history, neuro deficit",
         "stat_labs": "CBC, ESR/CRP, BMP",
         "stat_img": "Urgent MRI spine; X-ray",
         "orders": "Analgesia; MRI + spine surgery consult if CES; IV ATB if epidural abscess",
-        "dispo": "Emergent surgery if CES; admit if abscess/fracture/malignancy"
+        "dispo": "Emergent surgery if CES; admit if abscess/fracture/malignancy",
+        "guard": "STAT: CBC/ESR/CRP/BMP; conditional: urgent MRI spine/X-ray; recheck neuro/bladder post-MRI"
       },
       "ipd": {
         "core": "Analgesia, neuro checks, imaging per red flags, PT/mobility",
         "serial": "Neuro/vitals, pain score, bladder function, MRI/follow-up",
-        "dc_gate": "Pain controlled, safe ambulation, neuro stable, PT + red-flag return plan"
+        "dc_gate": "Pain controlled, safe ambulation, neuro stable, PT + red-flag return plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: MRI, check spinal hardware"
       }
     }
   },
@@ -2073,19 +2169,22 @@
         "labs": "H. pylori test, CBC if alarm",
         "img": "EGD if alarm/age ≥50-55",
         "rx": "PPI 4-8 wk; H. pylori eradication if positive",
-        "return_gate": "Return if dysphagia, weight loss, bleeding, anemia"
+        "return_gate": "Return if dysphagia, weight loss, bleeding, anemia",
+        "guard": "Check allergy/renal/pregnancy; red flag: dysphagia, weight loss, bleeding, anemia → ER"
       },
       "er": {
         "gate": "Hematemesis/melena, dysphagia, chest pain (rule out ACS)",
         "stat_labs": "CBC, BMP, troponin if chest pain",
         "stat_img": "ECG; EGD",
         "orders": "PPI IV; resuscitate if bleed; ECG first",
-        "dispo": "Admit bleed/alarm; OPD EGD"
+        "dispo": "Admit bleed/alarm; OPD EGD",
+        "guard": "STAT: CBC/BMP/ECG if chest pain; conditional: EGD, ECG first; recheck Hb/Hct post-bleed care"
       },
       "ipd": {
         "core": "IV PPI, NPO if bleed, EGD, H. pylori plan, stop culprit drugs",
         "serial": "Hb/Hct, vitals, melena, pain; BMP",
-        "dc_gate": "No bleeding, tolerating diet, oral PPI, H. pylori/EGD follow-up"
+        "dc_gate": "No bleeding, tolerating diet, oral PPI, H. pylori/EGD follow-up",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: Hb/coags, check endoclip"
       }
     }
   },
@@ -2136,19 +2235,22 @@
         "labs": "None routine; ESR/CRP if older, CBC",
         "img": "MRI/CT if red flags",
         "rx": "NSAID/triptan; prophylaxis if ≥4 days/mo",
-        "return_gate": "Return if thunderclap, fever/stiff neck, neuro deficit"
+        "return_gate": "Return if thunderclap, fever/stiff neck, neuro deficit",
+        "guard": "Check allergy/renal/pregnancy; red flag: thunderclap, fever/stiff neck, neuro deficit → ER"
       },
       "er": {
         "gate": "Thunderclap, fever + stiff neck, focal deficit, papilledema",
         "stat_labs": "CBC, BMP, ESR/CRP, coag",
         "stat_img": "CT brain ± CTA; LP if meningitis/SAH",
         "orders": "Analgesia (metoclopramide + ketorolac); treat cause; antibiotics if meningitis",
-        "dispo": "Admit SAH/meningitis/stroke; ICU if severe"
+        "dispo": "Admit SAH/meningitis/stroke; ICU if severe",
+        "guard": "STAT: CBC/BMP/ESR/coags; conditional: CT/CTA, LP if meningitis/SAH; recheck neuro/headache post-treatment"
       },
       "ipd": {
         "core": "Treat cause; analgesia; neuro monitoring; antibiotics/antiviral if indicated",
         "serial": "Neuro checks, vitals, pain score, imaging/LP follow-up",
-        "dc_gate": "Headache controlled, neuro stable, cause treated, prevention/return plan"
+        "dc_gate": "Headache controlled, neuro stable, cause treated, prevention/return plan",
+        "guard": "VTE ppx, IV→PO, daily stop-review; specimen/implant: LP/CT, no implant"
       }
     }
   }

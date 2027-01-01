@@ -8,6 +8,7 @@
     "title_en": "Diabetes Mellitus",
     "title_th": "โรคเบาหวาน",
     "abbr": "DM",
+    "search_query": "diabetes mellitus",
     "updated": "2026-12-07",
     "source": "ADA 2025",
     "first_line_rx": [
@@ -76,6 +77,7 @@
     "title_en": "Hypertension",
     "title_th": "ความดันโลหิตสูง",
     "abbr": "HT",
+    "search_query": "hypertension",
     "updated": "2026-12-07",
     "source": "ESC/ESH 2024",
     "first_line_rx": [
@@ -142,6 +144,7 @@
     "title_en": "Dyslipidemia",
     "title_th": "ไขมันในเลือดผิดปกติ",
     "abbr": "DLP",
+    "search_query": "dyslipidemia",
     "updated": "2026-12-07",
     "source": "ESC/EAS 2025",
     "first_line_rx": [
@@ -208,6 +211,7 @@
     "title_en": "Obesity",
     "title_th": "โรคอ้วน",
     "abbr": "OB",
+    "search_query": "obesity",
     "updated": "2026-12-07",
     "source": "ADA/AACE 2025",
     "first_line_rx": [
@@ -274,6 +278,7 @@
     "title_en": "Insomnia",
     "title_th": "นอนไม่หลับ",
     "abbr": "INS",
+    "search_query": "insomnia",
     "updated": "2026-12-07",
     "source": "AASM 2024",
     "first_line_rx": [
@@ -340,6 +345,7 @@
     "title_en": "Acute Diarrhea",
     "title_th": "ท้องเสียเฉียบพลัน",
     "abbr": "DIAR",
+    "search_query": "acute diarrhea",
     "updated": "2026-12-07",
     "source": "WGO/ACG 2024",
     "first_line_rx": [
@@ -407,6 +413,7 @@
     "title_en": "Asthma",
     "title_th": "โรคหอบหืด",
     "abbr": "AST",
+    "search_query": "asthma",
     "updated": "2026-12-07",
     "source": "GINA 2025",
     "first_line_rx": [
@@ -473,6 +480,7 @@
     "title_en": "Upper Respiratory Infection",
     "title_th": "ติดเชื้อทางเดินหายใจส่วนบน",
     "abbr": "URI",
+    "search_query": "upper respiratory infection",
     "updated": "2026-12-07",
     "source": "NICE/WHO",
     "first_line_rx": [
@@ -539,6 +547,7 @@
     "title_en": "Anorexia (Appetite Loss)",
     "title_th": "เบื่ออาหาร",
     "abbr": "ANR",
+    "search_query": "anorexia cachexia",
     "updated": "2026-12-07",
     "source": "WHO/ESPEN",
     "first_line_rx": [
@@ -605,6 +614,7 @@
     "title_en": "Hyperventilation Syndrome",
     "title_th": "ภาวะหายใจเร็วเกิน",
     "abbr": "HVS",
+    "search_query": "hyperventilation syndrome",
     "updated": "2026-12-07",
     "source": "NICE/WHO",
     "first_line_rx": [
@@ -671,6 +681,7 @@
     "title_en": "Muscle Cramps",
     "title_th": "ตะคริวกล้ามเนื้อ",
     "abbr": "MC",
+    "search_query": "muscle cramps",
     "updated": "2026-12-07",
     "source": "AAFP/NICE",
     "first_line_rx": [
@@ -737,6 +748,7 @@
     "title_en": "Hyperkalemia",
     "title_th": "ภาวะโพแทสเซียมในเลือดสูง",
     "abbr": "HYPERK",
+    "search_query": "hyperkalemia",
     "updated": "2026-12-10",
     "source": "KDIGO / AHA 2024",
     "first_line_rx": [
@@ -804,6 +816,7 @@
     "title_en": "Hypokalemia",
     "title_th": "ภาวะโพแทสเซียมในเลือดต่ำ",
     "abbr": "HYPOK",
+    "search_query": "hypokalemia",
     "updated": "2026-12-10",
     "source": "KDIGO / UpToDate",
     "first_line_rx": [
@@ -871,6 +884,7 @@
     "title_en": "Hyponatremia",
     "title_th": "ภาวะโซเดียมในเลือดต่ำ",
     "abbr": "HYPONA",
+    "search_query": "hyponatremia",
     "updated": "2026-12-10",
     "source": "ESE / ESICM 2024",
     "first_line_rx": [
@@ -938,6 +952,7 @@
     "title_en": "Hypernatremia",
     "title_th": "ภาวะโซเดียมในเลือดสูง",
     "abbr": "HYPERNA",
+    "search_query": "hypernatremia",
     "updated": "2026-12-10",
     "source": "NEJM / UpToDate",
     "first_line_rx": [
@@ -1003,6 +1018,7 @@
     "title_en": "Hypercalcemia & Hypocalcemia",
     "title_th": "ภาวะแคลเซียมในเลือดผิดปกติ",
     "abbr": "CA",
+    "search_query": "hypercalcemia hypocalcemia",
     "updated": "2026-12-10",
     "source": "Endocrine Society 2024",
     "first_line_rx": [
@@ -1069,6 +1085,7 @@
     "title_en": "Acute Coronary Syndrome (STEMI & NSTE-ACS)",
     "title_th": "ภาวะกล้ามเนื้อหัวใจขาดเลือดเฉียบพลัน",
     "abbr": "ACS",
+    "search_query": "acute coronary syndrome",
     "updated": "2026-12-10",
     "source": "ESC 2023 / ACC-AHA",
     "first_line_rx": [
@@ -1137,6 +1154,7 @@
     "title_en": "Acute Ischemic & Hemorrhagic Stroke",
     "title_th": "โรคหลอดเลือดสมองเฉียบพลัน",
     "abbr": "STROKE",
+    "search_query": "acute stroke",
     "updated": "2026-12-10",
     "source": "AHA/ASA 2024 / Thai Stroke",
     "first_line_rx": [
@@ -1204,6 +1222,7 @@
     "title_en": "Sepsis & Septic Shock",
     "title_th": "ภาวะติดเชื้อในกระแสเลือดและช็อก",
     "abbr": "SEPSIS",
+    "search_query": "sepsis",
     "updated": "2026-12-10",
     "source": "Surviving Sepsis 2021/2024",
     "first_line_rx": [
@@ -1271,6 +1290,7 @@
     "title_en": "Dengue Fever / DHF / DSS",
     "title_th": "โรคไข้เลือดออกเดงกี",
     "abbr": "DENGUE",
+    "search_query": "dengue",
     "updated": "2026-12-10",
     "source": "WHO / กรมการแพทย์ ไทย",
     "first_line_rx": [
@@ -1337,6 +1357,7 @@
     "title_en": "Acute Decompensated Heart Failure",
     "title_th": "ภาวะหัวใจล้มเหลวเฉียบพลัน",
     "abbr": "ADHF",
+    "search_query": "acute decompensated heart failure",
     "updated": "2026-12-10",
     "source": "ESC 2023 / ACC-AHA",
     "first_line_rx": [
@@ -1403,6 +1424,7 @@
     "title_en": "Atrial Fibrillation & SVT",
     "title_th": "ภาวะหัวใจเต้นผิดจังหวะ AF และ SVT",
     "abbr": "AF",
+    "search_query": "atrial fibrillation",
     "updated": "2026-12-10",
     "source": "ESC 2024 / ACC-AHA",
     "first_line_rx": [
@@ -1469,6 +1491,7 @@
     "title_en": "COPD Exacerbation",
     "title_th": "โรคปอดอุดกั้นเรื้อรังกำเริบเฉียบพลัน",
     "abbr": "COPD",
+    "search_query": "COPD exacerbation",
     "updated": "2026-12-10",
     "source": "GOLD 2025",
     "first_line_rx": [
@@ -1535,6 +1558,7 @@
     "title_en": "Community-Acquired Pneumonia",
     "title_th": "โรคปอดอักเสบชุมชน",
     "abbr": "CAP",
+    "search_query": "community acquired pneumonia",
     "updated": "2026-12-10",
     "source": "ATS/IDSA / สมาคมอุรเวชช์ฯ",
     "first_line_rx": [
@@ -1601,6 +1625,7 @@
     "title_en": "Status Epilepticus",
     "title_th": "ภาวะชักต่อเนื่อง",
     "abbr": "SE",
+    "search_query": "status epilepticus",
     "updated": "2026-12-10",
     "source": "AES / Neurocritical Care",
     "first_line_rx": [
@@ -1667,6 +1692,7 @@
     "title_en": "Acute Pyelonephritis & Uncomplicated UTI",
     "title_th": "กรวยไตอักเสบเฉียบพลันและกระเพาะปัสสาวะอักเสบ",
     "abbr": "UTI",
+    "search_query": "acute pyelonephritis urinary tract infection",
     "updated": "2026-12-10",
     "source": "IDSA / EAU 2024",
     "first_line_rx": [
@@ -1732,6 +1758,7 @@
     "title_en": "Leptospirosis & Scrub Typhus",
     "title_th": "โรคฉี่หนูและไข้รากสาดใหญ่",
     "abbr": "LEPTO",
+    "search_query": "leptospirosis scrub typhus",
     "updated": "2026-12-10",
     "source": "กรมควบคุมโรค / WHO",
     "first_line_rx": [
@@ -1797,6 +1824,7 @@
     "title_en": "Acute Upper GI Bleeding",
     "title_th": "ภาวะเลือดออกในทางเดินอาหารส่วนบน",
     "abbr": "UGIB",
+    "search_query": "upper gastrointestinal bleeding",
     "updated": "2026-12-10",
     "source": "ACG / ESGE 2024",
     "first_line_rx": [
@@ -1864,6 +1892,7 @@
     "title_en": "Acute Pancreatitis",
     "title_th": "ตับอ่อนอักเสบเฉียบพลัน",
     "abbr": "AP",
+    "search_query": "acute pancreatitis",
     "updated": "2026-12-10",
     "source": "ACG 2024",
     "first_line_rx": [
@@ -1931,6 +1960,7 @@
     "title_en": "Anaphylaxis",
     "title_th": "ภาวะแพ้รุนแรงเฉียบพลัน",
     "abbr": "ANAPH",
+    "search_query": "anaphylaxis",
     "updated": "2026-12-10",
     "source": "WAO / AAAAI 2024",
     "first_line_rx": [
@@ -1999,6 +2029,7 @@
     "title_en": "Acute Gout Flare & Septic Arthritis",
     "title_th": "ข้ออักเสบเกาต์เฉียบพลันและข้ออักเสบติดเชื้อ",
     "abbr": "GOUT",
+    "search_query": "gout septic arthritis",
     "updated": "2026-12-10",
     "source": "ACR / EULAR",
     "first_line_rx": [
@@ -2065,6 +2096,7 @@
     "title_en": "Acute Low Back Pain & Radiculopathy",
     "title_th": "ปวดหลังส่วนล่างเฉียบพลันและหมอนรองกระดูกทับเส้น",
     "abbr": "LBP",
+    "search_query": "low back pain radiculopathy",
     "updated": "2026-12-10",
     "source": "ACP / NICE",
     "first_line_rx": [
@@ -2130,6 +2162,7 @@
     "title_en": "GERD & Uninvestigated Dyspepsia",
     "title_th": "กรดไหลย้อนและอาการปวดท้องอาหารไม่ย่อย",
     "abbr": "GERD",
+    "search_query": "GERD dyspepsia",
     "updated": "2026-12-10",
     "source": "ACG / สมาคมแพทย์ระบบทางเดินอาหารฯ",
     "first_line_rx": [
@@ -2194,6 +2227,7 @@
     "title_en": "Migraine & Secondary Headache Triage",
     "title_th": "ปวดศีรษะไมเกรนและการคัดกรองปวดศีรษะอันตราย",
     "abbr": "HA",
+    "search_query": "migraine headache",
     "updated": "2026-12-10",
     "source": "AHS / IHS",
     "first_line_rx": [

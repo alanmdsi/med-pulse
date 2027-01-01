@@ -95,9 +95,14 @@ function tokensOf(q){q=String(q||"").trim().toLowerCase();return q?q.split(/\s+/
 function hit(text,tokens){return tokens.every(function(t){return text.indexOf(t)>-1;});}
 function inFilter(d){if(FILTER==="saved")return false;if(FILTER==="ncd")return/ncd/i.test(d.category);if(FILTER==="er")return/acute|opd|er/i.test(d.category);return true;}
 function epmcLink(it,q){if(it.pmid)return"https://europepmc.org/article/MED/"+encodeURIComponent(it.pmid);if(it.doi)return"https://doi.org/"+encodeURIComponent(it.doi);return"https://europepmc.org/search?query="+encodeURIComponent(it.title||q);}
-function refs(title,abbr){
+function conciseQuery(title,query){
+  var s=String(query||"").trim();
+  if(s)return s;
+  return String(title||"").replace(/\([^)]*\)/g," ").replace(/&/g," ").replace(/\s+/g," ").trim();
+}
+function refs(title,abbr,searchQuery){
   var q=encodeURIComponent((abbr||title||"").trim());
-  var t=encodeURIComponent(title||"");
+  var t=encodeURIComponent(conciseQuery(title,searchQuery));
   return'<div class="refs">'+
     '<a class="xapp" href="'+RX_URL+'?q='+q+'" target="_blank" rel="noopener noreferrer">RxPulse ↗</a>'+
     '<a class="xapp" href="'+ORTHO_URL+'?q='+q+'" target="_blank" rel="noopener noreferrer">OrthoPulse ↗</a>'+
@@ -109,7 +114,7 @@ function refs(title,abbr){
 function sec(label,arr,cls,hcls){var a=asArr(arr);if(!a.length)return"";return'<section><h4'+(hcls?' class="'+hcls+'"':"")+'>'+label+'</h4><ul class="list '+(cls||"")+'">'+a.map(function(i){return"<li>"+esc(i)+"</li>";}).join("")+"</ul></section>";}
 function latestHtml(d){if(!d.latest_update)return"";var url=d.latest_url&&String(d.latest_url).indexOf("https://")===0?String(d.latest_url):"";var text=url?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(d.latest_update)+" ↗</a>":esc(d.latest_update);return'<div class="latest"><span>Latest update</span>'+text+"</div>";}
 function compactCard(d,idx){
-  var rxFirst=asArr(d.first_line_rx)[0]||"";
+  var rxFirst=asArr(d.first_line_rx)[0]||((d.order_pack&&d.order_pack.opd&&d.order_pack.opd.rx)||"");
   return'<article class="card" data-open-idx="'+idx+'"><div class="card-head"><h3>'+esc(d.title_en)+'</h3><span class="abbr">'+esc(d.abbr)+'</span></div>'+'<div class="th">'+esc(d.title_th)+'</div>'+(rxFirst?'<div class="preview">'+esc(rxFirst)+'</div>':"")+'<div class="meta"><span>'+esc(d.updated)+'</span><span>'+esc(d.source)+'</span></div></article>';
 }
 function compactSavedCard(c,sIdx){
@@ -212,7 +217,7 @@ function openConditionModal(d){
   var tab=PACK_TAB||packDefaultTab(d);
   var html='<div class="th" style="margin-top:0;margin-bottom:6px">'+esc(d.title_th)+'</div>'+
     '<div class="meta" style="margin-top:0;margin-bottom:14px"><span>'+esc(d.abbr)+'</span><span>'+esc(d.updated)+'</span><span>'+esc(d.source)+'</span></div>'+
-    dxCockpit(d)+packBoxHtml(d,tab)+(VIEW==="cockpit"?"":'<div class="body">'+sec("First-line Rx",d.first_line_rx,"","h-green")+sec("Contraindications",d.contraindications,"","h-orange")+sec("Non-pharm",d.non_pharm,"","h-purple")+sec("Red flags / Admit",d.red_flags,"red","h-rose")+sec("Clinical pearls",d.pearls,"","h-amber")+latestHtml(d)+"</div>")+refs(d.title_en,d.abbr);
+    dxCockpit(d)+packBoxHtml(d,tab)+(VIEW==="cockpit"?"":'<div class="body">'+sec("First-line Rx",d.first_line_rx,"","h-green")+sec("Contraindications",d.contraindications,"","h-orange")+sec("Non-pharm",d.non_pharm,"","h-purple")+sec("Red flags / Admit",d.red_flags,"red","h-rose")+sec("Clinical pearls",d.pearls,"","h-amber")+latestHtml(d)+"</div>")+refs(d.title_en,d.abbr,d.search_query);
   openModal(d.title_en,html);
   syncNav();
 }
